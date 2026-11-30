@@ -1,8 +1,17 @@
 # Social posting: Instagram + Facebook
 
-Every post is built from site content, rendered here, hosted at
-`https://thepreconmarket.ca/social/<file>.jpg`, and scheduled in GHL Social Planner
-to the Precon Market Instagram and Facebook page together.
+Every post is built from site content, rendered here into `public/social/`, uploaded to the
+GHL media library by `ghl-schedule.py`, and scheduled in GHL Social Planner to the Precon Market
+Instagram and Facebook page together. Posting never needs a site deploy.
+
+## Deploys: Tuesdays and Sundays only
+
+Netlify build credits are limited, so every automated commit ends its message with
+`[skip netlify]`. `/Users/jordanbuttarazzi/Documents/site_precon/deploy/deploy-twice-weekly.sh`
+runs on Tuesdays and Sundays (scheduled task `sites-deploy-twice-weekly`) and deploys whatever
+website changes have piled up. A new project page therefore goes live at the next Tuesday or
+Sunday; until then `ghl-schedule.py` gives Facebook `https://thepreconmarket.ca/vip` in place of
+the page link.
 
 ## Weekly cadence (7 feed posts, one a day)
 
@@ -70,9 +79,10 @@ files `<id>-v<n>-<slide>.jpg` so GHL never serves a cached old image.
 
 1. Write `scripts/social/queue/<monday-date>.json` (copy the last one).
 2. `python3 scripts/social/render.py scripts/social/queue/<monday-date>.json`
-3. Commit and push. Netlify publishes the images under `/social/`.
-4. `python3 scripts/social/ghl-schedule.py --go scripts/social/queue/<file>.json` schedules each
-   post on Instagram and Facebook and records the ids in `scheduled.json`.
+3. `python3 scripts/social/ghl-schedule.py --go scripts/social/queue/<file>.json` uploads the
+   images to GHL, schedules each post on Instagram and Facebook, and records the ids and image
+   URLs in `scheduled.json`.
+4. Commit with `[skip netlify]` in the message and push.
 
 Slide types and the `*highlight*` syntax are documented at the top of `render.py`.
 Fonts in `fonts/` are converted from the site's own Inter and JetBrains Mono.
