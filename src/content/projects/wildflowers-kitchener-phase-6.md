@@ -16,10 +16,10 @@ launchDate: "2026-10-22"
 occupancy: "2027"
 shortAnswer: >-
   Wildflowers Kitchener Phase 6 is a townhome community by Mattamy Homes at 243 Rosenberg Way in
-  Rosenberg, Kitchener. Freehold homes from 1,342 to 1,644 sq ft priced $516,805 to $639,990 across
+  Rosenberg, Kitchener. Freehold homes from 1,342 to 1,644 sq ft priced $507,956 to $600,876 across
   3 floor plans. Launched October 22nd, 2026.
-priceFrom: 516805
-priceTo: 639990
+priceFrom: 507956
+priceTo: 600876
 sizeFrom: 1342
 sizeTo: 1644
 floorPlanCount: 3
@@ -49,7 +49,7 @@ projectFaq:
       Wildflowers Kitchener Phase 6 is being built by Mattamy Homes in Rosenberg, Kitchener.
   - q: "How much do homes at Wildflowers Kitchener Phase 6 cost?"
     a: >-
-      Listed prices run $516,805 to $639,990 across 3 floor plans covering 1,342 to 1,644 sq ft. Lot
+      Listed prices run $507,956 to $600,876 across 3 floor plans covering 1,342 to 1,644 sq ft. Lot
       premiums, elevation upgrades and optional layouts are quoted separately.
   - q: "What is the deposit structure at Wildflowers Kitchener Phase 6?"
     a: >-
@@ -59,8 +59,8 @@ projectFaq:
     a: >-
       Wildflowers Kitchener Phase 6 can qualify. The Ontario Enhanced New Housing Rebate covers
       agreements signed between April 1, 2026 and March 31, 2027, pays up to $80,000 of the
-      provincial HST and has no first-time buyer test. At $516,805 the Ontario rebate is worth about
-      $41,344, and a first-time buyer could add roughly $25,840 federally. The home must be the
+      provincial HST and has no first-time buyer test. At $507,956 the Ontario rebate is worth about
+      $40,636, and a first-time buyer could add roughly $25,398 federally. The home must be the
       primary residence of the buyer or a relation, and CRA determines eligibility. The advertised
       prices here are already net of that rebate, so a buyer who does not qualify pays the
       difference at closing.
@@ -78,7 +78,7 @@ relatedFaq:
   - development-charges-levies-cap
   - lot-premiums-explained
 order: 30
-updated: 2026-11-10
+updated: 2026-11-30
 ---
 Two things to read closely here.
 
@@ -90,12 +90,12 @@ The detached and traditional-town product in the same community is [Wildflowers 
 
 ## Pricing and your rebate position
 
-Listed prices run **$516,805 to $639,990** across 3 floor plans. Assuming you qualify, here is what the current programs are worth at each end:
+Listed prices run **$507,956 to $600,876** across 3 floor plans. Assuming you qualify, here is what the current programs are worth at each end:
 
-| | At $516,805 | At $639,990 |
+| | At $507,956 | At $600,876 |
 | --- | --- | --- |
-| Ontario ENHR (no first-time buyer test) | **$41,344** | **$51,199** |
-| Federal rebate (first-time buyers only) | **$25,840** | **$31,999** |
+| Ontario ENHR (no first-time buyer test) | **$40,636** | **$48,070** |
+| Federal rebate (first-time buyers only) | **$25,398** | **$30,044** |
 
 **Read the price list carefully.** The advertised prices are stated net of the enhanced HST rebate, meaning they assume you qualify and assign the rebate to the vendor at closing. If you do not qualify, or the rebate is reduced, you are responsible for the difference at closing in certified funds. [How net-of-rebate pricing works](/faq/price-net-of-hst-rebate-meaning).
 
