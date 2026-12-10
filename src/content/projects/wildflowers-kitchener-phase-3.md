@@ -16,9 +16,9 @@ launchDate: "2026-06-12"
 occupancy: "2027"
 shortAnswer: >-
   Wildflowers Kitchener Phase 3 is a detached, townhome community by Mattamy Homes at Fischer-
-  Hallman Road in Rosenberg, Kitchener. Freehold homes from 1,342 to 2,712 sq ft priced $600,876 to
+  Hallman Road in Rosenberg, Kitchener. Freehold homes from 1,342 to 2,712 sq ft priced $583,177 to
   $1,055,990 across 26 floor plans. Launched June 12th, 2026.
-priceFrom: 600876
+priceFrom: 583177
 priceTo: 1055990
 sizeFrom: 1342
 sizeTo: 2712
@@ -53,7 +53,7 @@ projectFaq:
       Wildflowers Kitchener Phase 3 is being built by Mattamy Homes in Rosenberg, Kitchener.
   - q: "How much do homes at Wildflowers Kitchener Phase 3 cost?"
     a: >-
-      Listed prices run $600,876 to $1,055,990 across 26 floor plans covering 1,342 to 2,712 sq ft.
+      Listed prices run $583,177 to $1,055,990 across 26 floor plans covering 1,342 to 2,712 sq ft.
       Lot premiums, elevation upgrades and optional layouts are quoted separately.
   - q: "What is the deposit structure at Wildflowers Kitchener Phase 3?"
     a: >-
@@ -63,8 +63,8 @@ projectFaq:
     a: >-
       Wildflowers Kitchener Phase 3 can qualify. The Ontario Enhanced New Housing Rebate covers
       agreements signed between April 1, 2026 and March 31, 2027, pays up to $80,000 of the
-      provincial HST and has no first-time buyer test. At $600,876 the Ontario rebate is worth about
-      $48,070, and a first-time buyer could add roughly $30,043 federally. The home must be the
+      provincial HST and has no first-time buyer test. At $583,177 the Ontario rebate is worth about
+      $46,654, and a first-time buyer could add roughly $29,159 federally. The home must be the
       primary residence of the buyer or a relation, and CRA determines eligibility. The advertised
       prices here are already net of that rebate, so a buyer who does not qualify pays the
       difference at closing.
@@ -82,9 +82,9 @@ relatedFaq:
   - development-charges-levies-cap
   - lot-premiums-explained
 order: 30
-updated: 2026-11-10
+updated: 2026-12-10
 ---
-The deepest release on this site outside the GTA. Twenty-six plans spanning detached and traditional towns means the price band here, $600,876 to $1,055,990, **straddles the $1,000,000 line** where the rebate structure changes. Two buyers in the same phase can land in different rebate positions. [What happens at $1M](/faq/hst-rebate-over-1-5-million).
+The deepest release on this site outside the GTA. Twenty-six plans spanning detached and traditional towns means the price band here, $583,177 to $1,055,990, **straddles the $1,000,000 line** where the rebate structure changes. Two buyers in the same phase can land in different rebate positions. [What happens at $1M](/faq/hst-rebate-over-1-5-million).
 
 Prices are quoted net of the enhanced rebate, so confirm your own eligibility before you treat the list price as your price.
 
@@ -94,12 +94,12 @@ The townhouse-only release in the same community is [Wildflowers Phase 6](/proje
 
 ## Pricing and your rebate position
 
-Listed prices run **$600,876 to $1,055,990** across 26 floor plans. Assuming you qualify, here is what the current programs are worth at each end:
+Listed prices run **$583,177 to $1,055,990** across 26 floor plans. Assuming you qualify, here is what the current programs are worth at each end:
 
-| | At $600,876 | At $1,055,990 |
+| | At $583,177 | At $1,055,990 |
 | --- | --- | --- |
-| Ontario ENHR (no first-time buyer test) | **$48,070** | **$80,000** |
-| Federal rebate (first-time buyers only) | **$30,043** | **$44,401** |
+| Ontario ENHR (no first-time buyer test) | **$46,654** | **$80,000** |
+| Federal rebate (first-time buyers only) | **$29,159** | **$44,401** |
 
 **Read the price list carefully.** The advertised prices are stated net of the enhanced HST rebate, meaning they assume you qualify and assign the rebate to the vendor at closing. If you do not qualify, or the rebate is reduced, you are responsible for the difference at closing in certified funds. [How net-of-rebate pricing works](/faq/price-net-of-hst-rebate-meaning).
 
