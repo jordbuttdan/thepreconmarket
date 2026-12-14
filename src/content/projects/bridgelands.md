@@ -95,12 +95,13 @@ projectFaq:
       sits outside warranty coverage.
   - q: Does Bridgelands qualify for the Ontario HST rebate?
     a: >-
-      A purchase at Bridgelands can qualify, because the launch falls inside the
+      [[enhr-open: A purchase at Bridgelands can qualify, because the launch falls inside the
       Ontario Enhanced New Housing Rebate window for agreements signed between
-      April 1, 2026 and March 31, 2027. The rebate pays up to $80,000 of the
+      April 1, 2026 and {{ENHR_DEADLINE}}. The rebate pays up to $80,000 of the
       provincial HST and has no first-time buyer test, but it requires the home
       to be the primary residence of the buyer or a relation. Eligibility is
-      determined by CRA on your own circumstances.
+      determined by CRA on your own circumstances.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Bridgelands now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: Where is Bridgelands located?
     a: >-
       Bridgelands is at Weston Road and Teston Road in Woodbridge, Vaughan, in the
@@ -153,7 +154,7 @@ Be realistic about what that means day to day. This is a car-dependent location 
 
 This is the most consequential thing about buying here in November 2026.
 
-Bridgelands sits inside the **Ontario Enhanced New Housing Rebate window**, which requires an agreement of purchase and sale signed between **April 1, 2026 and March 31, 2027**. Signing date, not closing date. [The deadline](/faq/hst-rebate-deadline-march-2027).
+[[enhr-open: Bridgelands sits inside the **Ontario Enhanced New Housing Rebate window**, which requires an agreement of purchase and sale signed between **April 1, 2026 and {{ENHR_DEADLINE}}**. Signing date, not closing date.]][[enhr-closed: The **Ontario Enhanced New Housing Rebate window** covered agreements of purchase and sale signed between **April 1, 2026 and {{ENHR_DEADLINE}}**. That window has closed, so a new agreement at Bridgelands does not get it.]] [The deadline](/faq/hst-rebate-deadline-march-2027).
 
 Launch pricing runs **$711,496 to $1,724,990**, and that band crosses every line in the rebate structure. Here is what the two ends are actually worth:
 

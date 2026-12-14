@@ -4,8 +4,7 @@ region: Niagara Region
 shortAnswer: >-
   New freehold low-rise in Grimsby currently runs roughly $356,000 to $789,000 across
   detached homes, townhomes and semis. Supply is thin. Active builders include Rosehaven
-  Homes, DeSantis Homes, Losani Homes. The Ontario HST rebate window closes March 31,
-  2027 on the signing date.
+  Homes, DeSantis Homes, Losani Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Grimsby
   - Grimsby Beach

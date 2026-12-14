@@ -4,8 +4,7 @@ region: Simcoe County
 shortAnswer: >-
   New freehold low-rise in Barrie currently runs roughly $694,000 to $1,594,000 across
   detached homes, townhomes and semis. Supply is strong. Active builders include Sorbara
-  Group, Aspen Ridge Homes, Pace Developments. The Ontario HST rebate window closes
-  March 31, 2027 on the signing date.
+  Group, Aspen Ridge Homes, Pace Developments. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - South Barrie
   - Painswick

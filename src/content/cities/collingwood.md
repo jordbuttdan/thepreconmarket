@@ -4,8 +4,7 @@ region: Simcoe County
 shortAnswer: >-
   New freehold low-rise in Collingwood currently runs roughly $457,000 to $1,040,000
   across detached homes, townhomes and semis. Supply is moderate. Active builders
-  include Eden Oak, Streetcar Developments, MacPherson Master Builders. The Ontario HST
-  rebate window closes March 31, 2027 on the signing date.
+  include Eden Oak, Streetcar Developments, MacPherson Master Builders. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Collingwood
   - Blue Mountain

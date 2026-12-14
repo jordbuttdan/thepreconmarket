@@ -2,13 +2,19 @@
 title: The Ontario new home HST rebate guide
 question: How do the Ontario and federal new home HST rebates actually work?
 shortAnswer: >-
-  Three programs currently overlap: the federal first-time buyer GST rebate of up to
+  [[enhr-open: Four programs currently overlap: the federal first-time buyer GST rebate of up to
   $50,000, the Ontario Enhanced New Housing Rebate of up to $80,000 which has no
-  first-time buyer test, and an Ontario 5% top-up of up to $50,000 reduced by any
-  federal rebate claimed. Combined relief reaches roughly $130,000.
+  first-time buyer test, the Ontario first-time home buyers' rebate of up to $80,000,
+  which shares that $80,000 cap, and an Ontario 5% top-up of up to $50,000 reduced by any
+  federal rebate claimed. Combined relief reaches roughly $130,000.]][[enhr-closed: The
+  Ontario Enhanced New Housing Rebate and the Ontario 5% top-up covered only agreements
+  signed by {{ENHR_DEADLINE}}. On an agreement signed now, a first-time buyer can still
+  combine the federal first-time buyer GST rebate of up to $50,000 with the Ontario
+  first-time home buyers' rebate of up to $80,000, up to roughly $130,000 in all. A buyer who
+  has owned before gets the standard Ontario rebate of up to $24,000.]]
 order: 2
 readMinutes: 14
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: CRA, Ontario enhanced new housing rebate (Notice 346)
     url: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html
@@ -18,6 +24,10 @@ sources:
     url: https://www.pwc.com/ca/en/services/tax/publications/tax-insights/gst-relief-first-time-home-buyers-2025.html
   - label: CRA, GST/HST new housing rebate
     url: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-housing-rebate.html
+  - label: CRA, first-time home buyers' GST/HST rebate
+    url: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html
+  - label: CRA, GST/HST new housing rebate (guide RC4028)
+    url: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4028/gst-hst-new-housing-rebate.html
 relatedFaq:
   - how-much-hst-rebate-new-home-ontario
   - do-i-have-to-be-first-time-buyer-ontario-rebate
@@ -55,7 +65,7 @@ The big one, and the temporary one.
 
 - **Rebates:** the 8% provincial portion
 - **Maximum:** $80,000
-- **Window:** agreements signed **April 1, 2026 – March 31, 2027**
+- **Window:** agreements signed **April 1, 2026 – {{ENHR_DEADLINE}}**
 - **First-time buyer:** **not required**
 
 | Price | ENHR |
@@ -73,9 +83,22 @@ Two things people get wrong here.
 
 What it *does* require: an individual buyer, the home as **primary place of residence** for you or a relation, and you as the **first occupant**. [Primary residence](/faq/hst-rebate-primary-residence-requirement).
 
-## Program 3. The Ontario 5% top-up
+## Program 3, Ontario first-time home buyers' rebate
 
-A provincial payment equivalent to the 5% federal portion, up to $50,000, for buyers who **receive the ENHR**, reduced by any federal GST rebate claimed. [More](/faq/ontario-new-home-affordability-payment).
+The provincial counterpart to Program 1.
+
+- **Rebates:** the 8% provincial portion
+- **Maximum:** $80,000, shared with the ENHR
+- **Full rebate:** up to $1,000,000
+- **Phase-out:** reduced from $1,000,000, but not below $24,000, and nothing at $1,500,000 or more, where the [standard $24,000](/faq/hst-rebate-24000-standard) applies
+- **Window:** the same as the federal rebate, agreements signed on or after March 20, 2025 and before January 1, 2031
+- **First-time buyer:** required, the same test as Program 1
+
+It does not stack with the ENHR. A buyer who qualifies for both can claim either or both, but the total for the 8% provincial portion cannot exceed $80,000, or the provincial HST itself if that is lower. Inside the ENHR window it therefore adds nothing on top. Its value comes after the window closes, when a first-time buyer can still recover up to $80,000 of the provincial HST.
+
+## Program 4. The Ontario 5% top-up
+
+Officially the Ontario new home affordability payment (ONHAP). A provincial payment equivalent to the 5% federal portion, up to $50,000, for buyers who **receive the ENHR**, reduced by any federal GST rebate claimed. [More](/faq/ontario-new-home-affordability-payment).
 
 Its effect is to equalise the outcome for buyers who are not first-time buyers.
 
@@ -102,10 +125,12 @@ The combined maximum lands near **$130,000** around a $1,000,000 price. Above th
 
 **3. The price cliffs.** $1,500,000 federally and $1,850,000 provincially. [Lot premiums and upgrades](/faq/lot-premiums-explained) can push you across one without you noticing. [The cliffs](/faq/hst-rebate-over-1-5-million).
 
-## The deadline that is actually urgent
+## The deadline that is [[enhr-open: actually urgent]][[enhr-closed: now behind us]]
 
-The ENHR window closes **March 31, 2027**, on the **signing date**, not the closing date.
+[[enhr-open: The ENHR window closes **{{ENHR_DEADLINE}}**, on the **signing date**, not the closing date.]][[enhr-closed: The ENHR window closed on **{{ENHR_DEADLINE}}**. It ran on the **signing date**, so an agreement signed after it does not get the ENHR or the top-up, whenever it closes.]]
 
-On a $1.2M low-rise home, signing inside the window versus outside it is a difference of roughly **$56,000** in provincial relief alone. In low-rise that matters more than it sounds, because you cannot sign for a lot that has not been released yet, and desirable phases release on the builder's schedule, not yours.
+It matters most to buyers who have owned before. For them there is no fallback: [[enhr-open: on a $1.2M low-rise home, signing inside the window versus outside it is a difference of roughly **$56,000** in provincial relief alone.]][[enhr-closed: on a $1.2M low-rise home, an agreement signed now gets the standard $24,000, roughly **$56,000** less than inside the window.]] [[enhr-open: A first-time buyer may have longer.]][[enhr-closed: A first-time buyer may still qualify.]] The Ontario first-time home buyers' rebate follows the federal window, so at the same $1.2M price it still pays about $48,000, and the full 8% on a home up to $1,000,000.
+
+[[enhr-open: In low-rise the deadline matters more than it sounds, because you cannot sign for a lot that has not been released yet, and desirable phases release on the builder's schedule, not yours.]]
 
 [Estimate your own position](/hst-rebate/checker), then confirm it with your accountant before you waive anything.

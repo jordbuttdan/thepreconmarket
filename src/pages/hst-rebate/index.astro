@@ -1,4 +1,6 @@
 ---
+import TimeText from '../../components/TimeText.astro';
+import EnhrWindow from '../../components/EnhrWindow.astro';
 import { longDate } from '../../lib/dates';
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -40,6 +42,14 @@ const sources = [
     url: 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-housing-rebate.html',
   },
   {
+    label: "CRA, first-time home buyers' GST/HST rebate",
+    url: 'https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html',
+  },
+  {
+    label: 'CRA, GST/HST new housing rebate (guide RC4028)',
+    url: 'https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4028/gst-hst-new-housing-rebate.html',
+  },
+  {
     label: 'PwC, GST relief for first-time home buyers',
     url: 'https://www.pwc.com/ca/en/services/tax/publications/tax-insights/gst-relief-first-time-home-buyers-2025.html',
   },
@@ -48,14 +58,14 @@ const sources = [
 
 <Base
   title="Ontario new home HST & GST rebates, up to $130,000"
-  description="How the Ontario Enhanced New Housing Rebate ($80,000), the federal First-Time Home Buyers' GST Rebate ($50,000) and the Ontario 5% top-up work together on a new Ontario home. Deadlines, price bands and eligibility traps."
+  description="How the Ontario Enhanced New Housing Rebate ($80,000), the Ontario first-time home buyers' rebate, the federal First-Time Home Buyers' GST Rebate ($50,000) and the Ontario 5% top-up (the Ontario new home affordability payment) work together on a new Ontario home. Deadlines, price bands and eligibility traps."
   updated={updated}
   breadcrumbs={[{ name: 'Home', href: '/' }, { name: 'HST rebate', href: '/hst-rebate' }]}
   faq={faqSchema}
   article={{
     headline: 'Ontario new home HST and GST rebates',
     description:
-      'The three overlapping programs offering up to roughly $130,000 of relief on a new Ontario home, their price bands and their deadlines.',
+      'The four overlapping programs offering up to roughly $130,000 of relief on a new Ontario home, their price bands and their deadlines.',
     dateModified: updated,
   }}
 >
@@ -65,9 +75,15 @@ const sources = [
       Up to <span class="figure whitespace-nowrap text-accent">$130,000</span> in new home tax rebates
     </h1>
 
-    <p class="lede mt-6 max-w-[64ch]">
-      Three programs overlap on a new Ontario home. Together they can return roughly $130,000.
-    </p>
+    <EnhrWindow as="p" class="lede mt-6 max-w-[64ch]">
+      <Fragment slot="open">
+        Four programs overlap on a new Ontario home. Together they can return roughly $130,000.
+      </Fragment>
+      <Fragment slot="closed">
+        The Ontario enhanced rebate window closed on {longDate(ON_ENHR.WINDOW_CLOSES)}. A first-time
+        buyer signing now can still get back roughly $130,000.
+      </Fragment>
+    </EnhrWindow>
 
     <div class="mt-8 flex flex-wrap gap-3">
       <a href="/hst-rebate/checker" class="btn text-sm">Check your eligibility</a>
@@ -76,12 +92,12 @@ const sources = [
       </a>
     </div>
 
-    <!-- The three programs, as a reference table rather than prose. -->
+    <!-- The four programs, as a reference table rather than prose. -->
     <section aria-labelledby="programs" class="mt-16 border-t border-rule-dark pt-8">
-      <p class="section-label">02 / The three programs</p>
+      <p class="section-label">02 / The four programs</p>
       <h2 id="programs" class="mt-3 text-2xl font-semibold">What each one pays</h2>
 
-      <div class="mt-6 grid gap-4 lg:grid-cols-3">
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <div class="tick-corners card p-5">
           <p class="section-label">Federal</p>
           <h3 class="mt-2 text-[16px] font-semibold leading-snug">
@@ -119,6 +135,7 @@ const sources = [
             <li>Partial to $1,850,000</li>
             <li class="text-ink">No first-time buyer test</li>
             <li>Signed {longDate(ON_ENHR.WINDOW_OPENS)} → {longDate(ON_ENHR.WINDOW_CLOSES)}</li>
+            <EnhrWindow as="li" class="text-ink"><Fragment slot="closed">Window has closed</Fragment></EnhrWindow>
           </ul>
           <a
             href="/faq/ontario-enhanced-new-housing-rebate"
@@ -131,7 +148,28 @@ const sources = [
         <div class="tick-corners card p-5">
           <p class="section-label">Ontario</p>
           <h3 class="mt-2 text-[16px] font-semibold leading-snug">
-            New home affordability payment
+            First-time home buyers' rebate
+          </h3>
+          <p class="figure mt-3 text-2xl text-accent">$80,000</p>
+          <ul class="mt-3 space-y-1 text-[13px] text-ink/70">
+            <li>Full 8% provincial HST to $1,000,000</li>
+            <li>Reduced to $1,500,000, never below $24,000</li>
+            <li class="text-ink">First-time buyers only</li>
+            <li>Shares one $80,000 cap with the ENHR</li>
+            <li>Signed {longDate(FTHB_GST.WINDOW_OPENS)} → before 2031</li>
+          </ul>
+          <a
+            href="/guides/hst-rebate-guide-ontario-new-home"
+            class="mt-4 inline-block text-[13px] text-accent underline underline-offset-2"
+          >
+            How it works →
+          </a>
+        </div>
+
+        <div class="tick-corners card p-5">
+          <p class="section-label">Ontario</p>
+          <h3 class="mt-2 text-[16px] font-semibold leading-snug">
+            New home affordability payment (ONHAP)
           </h3>
           <p class="figure mt-3 text-2xl text-accent">$50,000</p>
           <ul class="mt-3 space-y-1 text-[13px] text-ink/70">
@@ -158,8 +196,9 @@ const sources = [
         What you can claim, and where it stops
       </h2>
       <p class="mt-4 max-w-[68ch] text-[15px] leading-relaxed text-ink/80">
-        The federal rebate is first-time buyers only and gone by $1.5M. The larger Ontario rebate
-        is <span class="text-ink">open to all buyers</span>.
+        The federal rebate is first-time buyers only and gone by $1.5M.<EnhrWindow><Fragment slot="open"> The larger Ontario rebate
+        is <span class="text-ink">open to all buyers</span>.</Fragment><Fragment slot="closed"> The larger Ontario rebate
+        was <span class="text-ink">open to all buyers</span>, but only on agreements signed by {longDate(ON_ENHR.WINDOW_CLOSES)}.</Fragment></EnhrWindow>
       </p>
 
       <RebateBands />
@@ -173,14 +212,24 @@ const sources = [
     <!-- The deadline, given its own block because it is the urgent fact. -->
     <section class="mt-16 border border-caution/30 bg-accent-tint/60 p-5 text-center sm:p-7">
       <p class="section-label">Deadline</p>
-      <h2 class="mt-2 text-xl font-semibold">
-        The Ontario rebate window closes {longDate(ON_ENHR.WINDOW_CLOSES)}
-      </h2>
-      <p class="mx-auto mt-3 max-w-[60ch] text-[15px] leading-relaxed text-ink/80">
-        The <span class="text-ink">signing date</span> counts, not closing. Miss it and the
-        rebate drops to <span class="figure">${ON_STANDARD.MAX_REBATE.toLocaleString('en-CA')}</span>,
-        about <span class="figure">$56,000</span> less on a $1.2M home.
-      </p>
+      <EnhrWindow as="h2" class="mt-2 text-xl font-semibold">
+        <Fragment slot="open">The Ontario rebate window closes {longDate(ON_ENHR.WINDOW_CLOSES)}</Fragment>
+        <Fragment slot="closed">The Ontario rebate window closed {longDate(ON_ENHR.WINDOW_CLOSES)}</Fragment>
+      </EnhrWindow>
+      <EnhrWindow as="p" class="mx-auto mt-3 max-w-[60ch] text-[15px] leading-relaxed text-ink/80">
+        <Fragment slot="open">
+          The <span class="text-ink">signing date</span> counts, not closing. Miss it and a buyer
+          who has owned before drops to <span class="figure">${ON_STANDARD.MAX_REBATE.toLocaleString('en-CA')}</span>,
+          about <span class="figure">$56,000</span> less on a $1.2M home. First-time buyers may have
+          longer, through the Ontario first-time home buyers' rebate.
+        </Fragment>
+        <Fragment slot="closed">
+          It ran on the <span class="text-ink">signing date</span>. A buyer who has owned before and
+          signs now gets <span class="figure">${ON_STANDARD.MAX_REBATE.toLocaleString('en-CA')}</span>,
+          about <span class="figure">$56,000</span> less on a $1.2M home. A first-time buyer may
+          still qualify for the Ontario first-time home buyers' rebate.
+        </Fragment>
+      </EnhrWindow>
       <a
         href="/faq/hst-rebate-deadline-march-2027"
         class="mt-4 inline-block text-[13px] text-accent underline underline-offset-2"
@@ -262,7 +311,7 @@ const sources = [
               <a href={`/guides/${g.id}`} class="text-[15px] font-medium hover:text-accent">
                 {g.data.title}
               </a>
-              <p class="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-ink/70">{g.data.shortAnswer}</p>
+              <p class="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-ink/70"><TimeText text={g.data.shortAnswer} /></p>
             </li>
           ))
         }

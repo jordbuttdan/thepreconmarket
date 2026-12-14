@@ -1,4 +1,6 @@
 ---
+import EnhrWindow from '../components/EnhrWindow.astro';
+import { ENHR_SIGNING_DEADLINE, formatDeadline } from '../config/deadlines';
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 
@@ -100,11 +102,21 @@ const faqSchema = [
     </section>
 
     <section class="mt-14 border border-rule bg-accent-tint/50 p-6 sm:p-7">
-      <h2 class="text-xl font-semibold">Why timing matters right now</h2>
-      <p class="mt-3 text-[15px] leading-relaxed text-ink/80">
-        Up to $80,000 in Ontario HST relief, no first-time buyer test, for agreements signed by
-        March 31, 2027. The signing date counts, not closing.
-      </p>
+      <h2 class="text-xl font-semibold">
+        Why timing matters<EnhrWindow><Fragment slot="open">{' '}right now</Fragment></EnhrWindow>
+      </h2>
+      <EnhrWindow as="p" class="mt-3 text-[15px] leading-relaxed text-ink/80">
+        <Fragment slot="open">
+          Up to $80,000 in Ontario HST relief, no first-time buyer test, for agreements signed by
+          {formatDeadline(ENHR_SIGNING_DEADLINE)}. The signing date counts, not closing.
+        </Fragment>
+        <Fragment slot="closed">
+          The Ontario Enhanced New Housing Rebate, up to $80,000 with no first-time buyer test,
+          covered only agreements signed by {formatDeadline(ENHR_SIGNING_DEADLINE)}, and that window has
+          closed. A first-time buyer may still get up to $80,000 of the provincial HST through the
+          Ontario first-time home buyers' rebate.
+        </Fragment>
+      </EnhrWindow>
       <a href="/hst-rebate" class="mt-4 inline-block text-[13px] text-accent underline underline-offset-2">
         How the rebates work
       </a>

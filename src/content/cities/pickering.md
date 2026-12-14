@@ -4,8 +4,7 @@ region: Durham Region
 shortAnswer: >-
   New freehold low-rise in Pickering currently runs roughly $659,000 to $1,630,000
   across detached homes, townhomes and semis. Supply is strong. Active builders include
-  DECO Homes, Sundial Homes, Fieldgate Homes. The Ontario HST rebate window closes March
-  31, 2027 on the signing date.
+  DECO Homes, Sundial Homes, Fieldgate Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Seaton
   - Whitevale

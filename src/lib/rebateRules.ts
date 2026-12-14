@@ -11,6 +11,8 @@
  * illustration; eligibility is determined by CRA. Ambiguity routes to a call.
  */
 
+import { ENHR_SIGNING_DEADLINE, ENHR_SIGNING_OPENS } from '../config/deadlines';
+
 // ============================================================================
 // EDITABLE CONSTANTS — update these when program rules change, then update
 // LAST_UPDATED. Dates are ISO format: 'YYYY-MM-DD'. Dollar amounts are plain
@@ -50,10 +52,11 @@ export const FTHB_GST = {
  *    window are deemed signed before it.
  */
 export const ON_ENHR = {
-  /** Agreements signed on or after this date qualify. */
-  WINDOW_OPENS: '2026-04-01',
-  /** Agreements signed on or before this date qualify. */
-  WINDOW_CLOSES: '2027-03-31',
+  /** Agreements signed on or after this date qualify. Set in src/config/deadlines.ts. */
+  WINDOW_OPENS: ENHR_SIGNING_OPENS,
+  /** Agreements signed on or before this date qualify. Set in src/config/deadlines.ts,
+   *  the one place the deadline lives, so the site's copy and this engine agree. */
+  WINDOW_CLOSES: ENHR_SIGNING_DEADLINE,
   /** Provincial portion of HST rebated. */
   RATE: 0.08,
   /** Maximum rebate. */

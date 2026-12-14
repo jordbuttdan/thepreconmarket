@@ -4,8 +4,7 @@ region: Hamilton
 shortAnswer: >-
   New freehold low-rise in Ancaster currently runs roughly $849,000 to $1,060,000 across
   detached homes, townhomes and semis. Supply is thin. Active builders include Landmart
-  Homes, Valery Homes, Spallacci Homes. The Ontario HST rebate window closes March 31,
-  2027 on the signing date.
+  Homes, Valery Homes, Spallacci Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Ancaster
   - Meadowlands

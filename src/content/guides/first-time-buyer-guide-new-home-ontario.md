@@ -8,14 +8,18 @@ shortAnswer: >-
   no financing condition.
 order: 7
 readMinutes: 10
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: PwC, GST relief for first-time home buyers
     url: https://www.pwc.com/ca/en/services/tax/publications/tax-insights/gst-relief-first-time-home-buyers-2025.html
   - label: CRA, Ontario enhanced new housing rebate (Notice 346)
     url: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html
+  - label: CRA, first-time home buyers' GST/HST rebate
+    url: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html
   - label: Toronto, Municipal Land Transfer Tax rebate opportunities
     url: https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rebate-opportunities/
+  - label: Ontario e-Laws, O. Reg. 343/26
+    url: https://www.ontario.ca/laws/regulation/r26343
 relatedFaq:
   - first-time-home-buyers-gst-rebate
   - spouse-owned-home-first-time-buyer
@@ -34,9 +38,11 @@ First-time buyers are the most advantaged group in the current Ontario market an
 
 **Federal First-Time Home Buyers' GST Rebate**, up to **$50,000**. Full 5% GST on homes to $1,000,000, phasing out to zero at $1,500,000. [More](/faq/first-time-home-buyers-gst-rebate).
 
-**Ontario Enhanced New Housing Rebate**, up to **$80,000**. Not restricted to first-time buyers, but you get it too. Window: agreements signed April 1, 2026 to March 31, 2027. [More](/faq/ontario-enhanced-new-housing-rebate).
+**Ontario Enhanced New Housing Rebate**, up to **$80,000**. Not restricted to first-time buyers, but you get it too. Window: agreements signed April 1, 2026 to {{ENHR_DEADLINE}}. [More](/faq/ontario-enhanced-new-housing-rebate).
 
-**Ontario 5% top-up**, up to $50,000, but reduced by your federal rebate, so as a first-time buyer it is usually offset. [Why](/faq/ontario-new-home-affordability-payment).
+**Ontario first-time home buyers' rebate**, up to **$80,000** of the provincial HST, under the same conditions as the federal first-time buyer rebate. It shares one $80,000 cap with the ENHR, so inside the ENHR window it adds nothing. Its value is after that window: you may still get it on an agreement signed after {{ENHR_DEADLINE}}. [How it stacks](/guides/hst-rebate-guide-ontario-new-home).
+
+**Ontario 5% top-up**, officially the Ontario new home affordability payment (ONHAP), up to $50,000, but reduced by your federal rebate, so as a first-time buyer it is usually offset. [Why](/faq/ontario-new-home-affordability-payment).
 
 **Land transfer tax rebates**, up to **$4,000** provincially, plus up to **$4,475** in Toronto.
 
@@ -76,7 +82,7 @@ Total beyond the mortgage: realistically **$140,000 to $190,000** spread over se
 
 ## The two risks that matter most to you
 
-**No cooling-off period on freehold.** The agreement binds on acceptance. No ten days, no reconsidering. [Read this](/faq/cooling-off-period-freehold-ontario).
+**No cooling-off period on freehold.** The agreement binds on acceptance. No ten days, no reconsidering. A 10-day period for eligible new freehold homes is scheduled for January 1, 2028, and it will not apply to agreements signed before then. [Read this](/faq/cooling-off-period-freehold-ontario).
 
 **Financing is arranged years later.** Your pre-approval today does not bind any lender to fund a 2030 closing. If the home appraises below your price, you fund the gap in cash. First-time buyers with 10% down are the most exposed to this. [Why](/faq/mortgage-approval-closing-years-later).
 
@@ -87,6 +93,6 @@ Total beyond the mortgage: realistically **$140,000 to $190,000** spread over se
 3. **Get represented before your first sales centre visit.** [It costs you nothing](/faq/does-it-cost-more-to-use-a-realtor-precon).
 4. **Identify a lawyer** who will review the agreement **before** you sign.
 5. **Model the full cash requirement**, not just the deposit.
-6. **Note the March 31, 2027 ENHR deadline**, it runs on the signing date.
+6. [[enhr-open: **Note the {{ENHR_DEADLINE}} ENHR deadline**, it runs on the signing date.]][[enhr-closed: **The ENHR window closed on {{ENHR_DEADLINE}}**, so check the Ontario first-time home buyers' rebate instead.]]
 
 [Start with an honest conversation about the numbers](/book).

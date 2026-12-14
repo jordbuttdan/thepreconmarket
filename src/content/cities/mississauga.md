@@ -8,8 +8,7 @@ description: >-
 shortAnswer: >-
   New freehold low-rise in Mississauga runs from about $769,990 for townhomes to $2,599,990 for
   detached homes. Communities selling now include Derry Lane Towns, The Nine Phase 6, Pier House
-  Towns, Riverbank Place, Meadowvale Brooks, Novella and Abacot Hill. The Ontario HST rebate
-  window closes March 31, 2027 on the signing date.
+  Towns, Riverbank Place, Meadowvale Brooks, Novella and Abacot Hill. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Meadowvale
   - Lakeview

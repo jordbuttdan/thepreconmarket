@@ -4,8 +4,7 @@ region: Wellington County
 shortAnswer: >-
   New freehold low-rise in Guelph currently runs roughly $484,000 to $660,000 across
   detached homes, townhomes and semis. Supply is strong. Active builders include Mattamy
-  Homes, Granite Homes, Marann Homes. The Ontario HST rebate window closes March 31,
-  2027 on the signing date.
+  Homes, Granite Homes, Marann Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Clairfields
   - Westminster Woods

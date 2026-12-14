@@ -8,12 +8,16 @@ shortAnswer: >-
   closing compensation, each subject to limits.
 category: closing-and-occupancy
 order: 5
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
   - label: Tarion, freehold coverage for closing dates and delays
     url: https://www.tarion.com/homeowners/freehold-contract-coverage-closing-dates-delays
+  - label: Tarion, claim forms and timelines
+    url: https://www.tarion.com/claim-forms-timelines
+  - label: Tarion, deposit protection Q&A (notice of purchase within 45 days)
+    url: https://www.tarion.com/node/66087
 related:
   - pre-delivery-inspection-pdi
   - is-my-deposit-protected-freehold-ontario
@@ -36,7 +40,7 @@ Every new home built by a registered Ontario builder carries a statutory warrant
 Tarion coverage starts before occupancy:
 
 - **Deposit protection**, 10% of the price up to $100,000 on freehold homes over $600,000, or $60,000 at or below. [Important detail here](/faq/is-my-deposit-protected-freehold-ontario).
-- **Delayed closing compensation**, up to $7,500 including living expenses at $150 per day, claimed within 180 days. [More](/faq/closing-delays-pre-construction-ontario).
+- **Delayed closing compensation**, up to $7,500 including living expenses at $150 per day. Claim it from the builder within 180 days of closing; if the builder does not pay, claim it from Tarion within the first year of possession. [More](/faq/closing-delays-pre-construction-ontario).
 - **Protection against substitution** of items promised in your agreement.
 
 ## The deadlines are the whole game
@@ -44,7 +48,7 @@ Tarion coverage starts before occupancy:
 Warranty claims are **deadline-driven**, and Tarion applies them strictly.
 
 - Your **pre-delivery inspection form** records the condition at handover. [Do it properly](/faq/pre-delivery-inspection-pdi).
-- A **30-day form** and a **year-end form** are the two main windows for first-year claims, each submitted within its specific period.
+- The warranty starts on your **date of possession**, and the first-year windows count from that date. The **Initial form** is submitted automatically on day 41, the **Mid-Year form** covers day 42 to day 183, and the **Year-End form** covers day 183 to day 365. The Year-End form has a 10-day grace period, but only with written proof that you reported the items to your builder within the first year.
 - Later periods have their own forms and windows.
 
 Miss a window and the item generally stops being a warranty claim. Builders will often still fix things informally, but you have lost the enforceable right, and goodwill varies.
@@ -61,4 +65,4 @@ Diarise the dates at closing. This is the most common way homeowners lose covera
 
 ## Register and confirm
 
-Confirm with **Tarion directly** that your purchase is registered, soon after signing, do not assume the builder has done it, and do not rely on a timeline from a website. Registration affects your deposit protection, and it is a short phone call.
+For freehold agreements signed on or after April 1, 2026, you must **notify Tarion of your purchase within 45 days of signing**. It is free and online, and your lawyer or agent can do it for you. Do not assume the builder has done it. From January 1, 2027, registering late or not at all moves your deposit protection into a separate fund capped at $15 million a year. [Deposit protection](/faq/is-my-deposit-protected-freehold-ontario).

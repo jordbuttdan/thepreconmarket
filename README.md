@@ -26,8 +26,9 @@ top section marked `EDITABLE CONSTANTS`:
 1. Open `src/lib/rebateRules.ts` in any text editor.
 2. Find the constant you need — each program has its own block with comments:
    - `FTHB_GST` — federal first-time buyer rebate (dates, $50,000 max, $1M/$1.5M price limits)
-   - `ON_ENHR` — Ontario enhanced new housing rebate (window dates, $80,000 max,
-     and the $1M / $1.5M / $1.85M price tiers)
+   - `ON_ENHR` — Ontario enhanced new housing rebate ($80,000 max and the
+     $1M / $1.5M / $1.85M price tiers). Its window dates are not set here: they
+     come from `src/config/deadlines.ts` (see below)
    - `ONHAP` — Ontario new home affordability payment, the 5% provincial top-up
      ($50,000 max; `MODELLED_PRICE_LIMIT` is the price above which we decline to
      estimate it and show a flag instead)
@@ -58,6 +59,32 @@ when CRA publishes more detail:
 
 Owner-built homes (construction started in the window) also qualify for the
 ENHR but are not modelled, since the checker is aimed at builder purchases.
+
+### The ENHR deadline and time-sensitive copy
+
+The ENHR signing deadline (March 31, 2027) is set once, in
+**`src/config/deadlines.ts`**. The checker, the `.astro` pages and all
+content read it from there. In markdown and frontmatter, write the date as
+`{{ENHR_DEADLINE}}` rather than typing it.
+
+Copy that only makes sense while the window is open goes in variants:
+
+```
+[[enhr-open: The window closes {{ENHR_DEADLINE}}.]][[enhr-closed: The window closed on {{ENHR_DEADLINE}}.]]
+```
+
+In `.astro` files, use `<EnhrWindow>` with `open` and `closed` slots.
+
+Both variants are built into every page. From midnight on April 1, 2027,
+Toronto time, a script in the page head shows the closed wording, along with
+the closed meta descriptions and structured data, even if nobody rebuilds the
+site. RSS and `llms.txt` are plain text, so they switch on the next build:
+**trigger a Netlify rebuild on or after April 1, 2027**. To preview the site as
+it will look after the deadline, run:
+
+```
+PREVIEW_NOW=2027-04-01T05:00:00Z npm run build
+```
 
 ## GHL embed codes and environment variables
 
@@ -122,6 +149,8 @@ it. Alternatively, delegate the whole domain to Netlify DNS.
 ```
 src/
   config/ghl.ts              GHL embed/webhook URLs (env-driven)
+  config/deadlines.ts        the ENHR signing window, shared by everything
+  lib/timeSensitive.ts       {{ENHR_DEADLINE}} token and open/closed variants
   lib/rebateRules.ts         ALL rebate logic + editable constants
   lib/rebateRules.test.ts    boundary-case tests
   lib/encodeAnswers.ts       shareable /results?d=… encoding (no personal data)

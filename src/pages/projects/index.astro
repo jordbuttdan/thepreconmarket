@@ -1,4 +1,5 @@
 ---
+import EnhrWindow from '../../components/EnhrWindow.astro';
 import { longDate } from '../../lib/dates';
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -38,10 +39,20 @@ const latest = all.length
       <p class="text-[14px] leading-relaxed text-ink/80">
         <span class="section-label">Why timing matters</span>
         <span class="mt-2 block">
-          The Ontario Enhanced New Housing Rebate of up to <span class="figure">$80,000</span>
-          {' '}requires an agreement signed before <span class="figure">{longDate(ON_ENHR.WINDOW_CLOSES)}</span>,
-          and it has no first-time buyer test. It runs on the signing date, not the closing date,
-          so which phase you buy into matters as much as which community.
+          <EnhrWindow>
+            <Fragment slot="open">
+              The Ontario Enhanced New Housing Rebate of up to <span class="figure">$80,000</span>
+              {' '}requires an agreement signed by <span class="figure">{longDate(ON_ENHR.WINDOW_CLOSES)}</span>,
+              and it has no first-time buyer test. It runs on the signing date, not the closing date,
+              so which phase you buy into matters as much as which community.
+            </Fragment>
+            <Fragment slot="closed">
+              The Ontario Enhanced New Housing Rebate of up to <span class="figure">$80,000</span>
+              {' '}covered only agreements signed by <span class="figure">{longDate(ON_ENHR.WINDOW_CLOSES)}</span>,
+              and that window has closed. A first-time buyer may still qualify for the Ontario
+              first-time home buyers' rebate.
+            </Fragment>
+          </EnhrWindow>
           {' '}<a href="/hst-rebate" class="text-accent underline underline-offset-2">How the rebates work</a>.
         </span>
       </p>

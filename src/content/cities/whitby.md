@@ -4,8 +4,7 @@ region: Durham Region
 shortAnswer: >-
   New freehold low-rise in Whitby currently runs roughly $479,000 to $1,134,000 across
   detached homes, townhomes and semis. Supply is strong. Active builders include Mattamy
-  Homes, Madison Group, Treasure Hill Homes. The Ontario HST rebate window closes March
-  31, 2027 on the signing date.
+  Homes, Madison Group, Treasure Hill Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Brooklin
   - Whitby Meadows

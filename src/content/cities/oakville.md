@@ -4,8 +4,7 @@ region: Halton Region
 shortAnswer: >-
   New freehold low-rise in Oakville currently runs roughly $799,000 to $3,940,000 across
   detached homes, townhomes and semis. Supply is strong. Active builders include Mattamy
-  Homes, Caivan Communities, Arista Homes. The Ontario HST rebate window closes March
-  31, 2027 on the signing date.
+  Homes, Caivan Communities, Arista Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Rural Oakville
   - Joshua Creek

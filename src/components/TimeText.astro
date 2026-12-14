@@ -1,0 +1,17 @@
+---
+/**
+ * Renders a frontmatter string that may carry time-sensitive copy:
+ * {{ENHR_DEADLINE}} and [[enhr-open: …]] / [[enhr-closed: …]]. Both variants
+ * are emitted; the stylesheet shows the right one (src/lib/timeSensitive.ts).
+ * Plain strings pass through escaped, exactly as {text} would render them.
+ */
+import { toHtml } from '../lib/timeSensitive';
+
+interface Props {
+  text: string;
+}
+
+const { text } = Astro.props;
+---
+
+<Fragment set:html={toHtml(text)} />

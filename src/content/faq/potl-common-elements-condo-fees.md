@@ -8,10 +8,12 @@ shortAnswer: >-
   fee for the shared parts.
 category: low-rise-specifics
 order: 2
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Condominium Authority of Ontario
     url: https://www.condoauthorityontario.ca/
+  - label: Ontario e-Laws, O. Reg. 290/26
+    url: https://www.ontario.ca/laws/regulation/r26290
 related:
   - what-is-a-freehold-townhome
   - cooling-off-period-freehold-ontario
@@ -55,7 +57,9 @@ Expect roughly **$75 to $250 a month** in most new low-rise communities, conside
 
 This is the one genuinely important legal consequence. Because a POTL purchase includes an interest in a **common elements condominium corporation**, a statutory rescission right **may** be engaged where that interest is acquired from the declarant, unlike a pure freehold purchase, which carries [no cooling-off period at all](/faq/cooling-off-period-freehold-ontario).
 
-Whether it applies to your transaction depends on how it is structured and documented, and this is genuinely nuanced. If your agreement mentions a POTL or a common elements condominium corporation, **ask your lawyer immediately**, if a right exists it is measured in days, and it is the only exit a new low-rise buyer is ever likely to have.
+The new 10-day cooling-off period for freehold homes, scheduled for agreements signed from January 1, 2028, will not help here: homes on a parcel of tied land are excluded from it. That does not rule out a separate right.
+
+Whether one applies to your transaction depends on how it is structured and documented, and this is genuinely nuanced. If your agreement mentions a POTL or a common elements condominium corporation, **ask your lawyer immediately**, if a right exists it is measured in days, and it is the only exit a new low-rise buyer is ever likely to have.
 
 ## Is a POTL a problem?
 

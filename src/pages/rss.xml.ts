@@ -2,6 +2,7 @@ import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
 import { SITE } from '../config/site';
+import { toText } from '../lib/timeSensitive';
 
 /**
  * Site feed.
@@ -22,14 +23,14 @@ export async function GET(context: APIContext) {
   const items = [
     ...guides.map((e) => ({
       title: e.data.title,
-      description: e.data.shortAnswer,
+      description: toText(e.data.shortAnswer),
       link: `/guides/${e.id}`,
       pubDate: e.data.updated,
       categories: ['Guides'],
     })),
     ...faq.map((e) => ({
       title: e.data.question,
-      description: e.data.shortAnswer,
+      description: toText(e.data.shortAnswer),
       link: `/faq/${e.id}`,
       pubDate: e.data.updated,
       categories: ['FAQ'],
@@ -38,7 +39,7 @@ export async function GET(context: APIContext) {
       .filter((e) => e.data.tier === 'featured')
       .map((e) => ({
         title: `${e.data.name}, ${e.data.city}`,
-        description: e.data.shortAnswer,
+        description: toText(e.data.shortAnswer),
         link: `/projects/${e.id}`,
         pubDate: e.data.updated,
         categories: ['Projects', e.data.city],

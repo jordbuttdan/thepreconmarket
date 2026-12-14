@@ -4,8 +4,7 @@ region: Niagara Region
 shortAnswer: >-
   New freehold low-rise in Niagara Falls currently runs roughly $482,000 to $1,049,000
   across detached homes, townhomes and semis. Supply is moderate. Active builders
-  include Mountainview Building Group, Treasure Hill Homes, Silvergate Homes. The
-  Ontario HST rebate window closes March 31, 2027 on the signing date.
+  include Mountainview Building Group, Treasure Hill Homes, Silvergate Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Niagara Falls
   - Chippawa

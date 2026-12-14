@@ -65,10 +65,11 @@ projectFaq:
       POTL, there is no condominium corporation and no monthly fee, so confirm it in the agreement.
   - q: "Does Everstone qualify for the Ontario HST rebate?"
     a: >-
-      It can, for agreements signed between April 1, 2026 and March 31, 2027, where the home is the
+      [[enhr-open: It can, for agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, where the home is the
       primary residence of the buyer or a relation. Cachet's prices are net of HST for principal
       residents, so a buyer who does not qualify, such as an investor, should expect a higher
-      price. CRA determines eligibility.
+      price. CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Everstone now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "What incentives does Everstone offer?"
     a: >-
       A design studio credit of $5,000 on towns and links or $10,000 on detached homes, free central

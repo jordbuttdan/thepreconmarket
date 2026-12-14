@@ -11,6 +11,7 @@ import { getCollection } from 'astro:content';
 import intro from '../llms-intro.txt?raw';
 import { SITE } from '../config/site';
 import { builderIndex } from '../lib/builders';
+import { toText } from '../lib/timeSensitive';
 
 export async function GET(_context: APIContext) {
   const [projects, cities, faq, guides, resources] = await Promise.all([
@@ -24,7 +25,8 @@ export async function GET(_context: APIContext) {
   const money = (n?: number) => (n == null ? null : '$' + n.toLocaleString('en-CA'));
 
   // Keep the hand-written part up to the old section list, then generate.
-  const head = intro.split('## Primary sections')[0].trimEnd();
+  // The key facts carry the ENHR deadline; render them for the build date.
+  const head = toText(intro.split('## Primary sections')[0]).trimEnd();
   const tail = intro.includes('## Attribution') ? '## Attribution' + intro.split('## Attribution')[1] : '';
 
   const featured = projects

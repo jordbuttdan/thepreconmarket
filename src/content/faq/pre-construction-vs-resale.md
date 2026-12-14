@@ -7,7 +7,7 @@ shortAnswer: >-
   a firm commitment with no cooling-off period and financing you cannot lock in today.
 category: buying-process
 order: 5
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
@@ -24,7 +24,7 @@ Honest answer: it depends on your circumstances, and anyone who tells you pre-co
 
 ## Where pre-construction genuinely wins
 
-**The rebates, right now.** An eligible buyer can currently recover up to roughly **$130,000** in combined federal and Ontario relief on a new home, and the [Ontario ENHR window closes March 31, 2027](/faq/hst-rebate-deadline-march-2027). Nothing comparable exists on resale. This is the strongest argument for buying new in the current window, and it is temporary.
+[[enhr-open: **The rebates, right now.** An eligible buyer can currently recover up to roughly **$130,000** in combined federal and Ontario relief on a new home, and the [Ontario ENHR window closes {{ENHR_DEADLINE}}](/faq/hst-rebate-deadline-march-2027). Nothing comparable exists on resale. This is the strongest argument for buying new in the current window, and it is temporary.]][[enhr-closed: **The rebates, now.** The [Ontario ENHR window closed on {{ENHR_DEADLINE}}](/faq/hst-rebate-deadline-march-2027), so a repeat buyer signing now gets the standard rebates only. A first-time buyer can still recover up to roughly **$130,000** through the federal first-time buyer rebate and the Ontario first-time home buyers' rebate. Nothing comparable exists on resale.]]
 
 **Time to assemble funds.** Deposits spread over 12 to 24 months, and closing two to four years out. For a buyer who is saving or expecting an inheritance or a maturing investment, that runway is real.
 

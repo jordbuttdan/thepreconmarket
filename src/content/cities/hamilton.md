@@ -4,8 +4,7 @@ region: Hamilton
 shortAnswer: >-
   New freehold low-rise in Hamilton currently runs roughly $399,000 to $950,000 across
   detached homes, townhomes and semis. Supply is strong. Active builders include Empire
-  Communities, New Horizon Development Group, Losani Homes. The Ontario HST rebate
-  window closes March 31, 2027 on the signing date.
+  Communities, New Horizon Development Group, Losani Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Waterdown
   - Stoney Creek Mountain

@@ -1,4 +1,5 @@
 ---
+import TimeText from '../../components/TimeText.astro';
 import BuilderPlate from '../../components/BuilderPlate.astro';
 import { builderIndex, hasBuilderPage, builderSlug } from '../../lib/builders';
 import { longDate } from '../../lib/dates';
@@ -137,7 +138,7 @@ const specs: { k: string; v: string }[] = [
           ))}
         </p>
 
-        <p class="lede mt-6">{d.shortAnswer}</p>
+        <p class="lede mt-6"><TimeText text={d.shortAnswer} /></p>
 
         {
           d.highlights.length > 0 && (
@@ -145,7 +146,7 @@ const specs: { k: string; v: string }[] = [
               {d.highlights.map((h) => (
                 <li class="flex items-baseline gap-2 border-b border-rule/60 py-2 text-[14px] text-ink/80">
                   <span aria-hidden="true" class="mt-[0.45em] h-px w-2.5 shrink-0 bg-honey" />
-                  <span>{h}</span>
+                  <span><TimeText text={h} /></span>
                 </li>
               ))}
             </ul>
@@ -198,7 +199,7 @@ const specs: { k: string; v: string }[] = [
                     {d.incentives.map((x) => (
                       <li class="flex items-baseline gap-2">
                         <span aria-hidden="true" class="mt-[0.45em] h-px w-2.5 shrink-0 bg-honey" />
-                        <span>{x}</span>
+                        <span><TimeText text={x} /></span>
                       </li>
                     ))}
                   </ul>
@@ -240,8 +241,8 @@ const specs: { k: string; v: string }[] = [
               <dl class="mt-5 space-y-5">
                 {d.projectFaq.map((f) => (
                   <div class="border-l-2 border-honey pl-4">
-                    <dt class="text-[15px] font-semibold text-ink">{f.q}</dt>
-                    <dd class="mt-1.5 text-[14px] leading-relaxed text-ink/80">{f.a}</dd>
+                    <dt class="text-[15px] font-semibold text-ink"><TimeText text={f.q} /></dt>
+                    <dd class="mt-1.5 text-[14px] leading-relaxed text-ink/80"><TimeText text={f.a} /></dd>
                   </div>
                 ))}
               </dl>

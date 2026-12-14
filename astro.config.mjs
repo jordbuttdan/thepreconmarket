@@ -3,6 +3,8 @@ import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import { satteri } from '@astrojs/markdown-satteri';
+import { timeSensitivePlugin, TOKENS } from './src/lib/timeSensitive.ts';
 
 // https://astro.build/config
 export default defineConfig({
@@ -28,6 +30,13 @@ export default defineConfig({
       lastmod: new Date(),
     }),
   ],
+  markdown: {
+    // {{ENHR_DEADLINE}} and [[enhr-open: …]] / [[enhr-closed: …]] in content.
+    // The token values are passed here so a new deadline invalidates Astro's
+    // cache of rendered markdown (the processor's options are part of the
+    // hashed config). See src/config/deadlines.ts.
+    processor: satteri({ hastPlugins: [timeSensitivePlugin(TOKENS)] }),
+  },
   vite: {
     plugins: [tailwindcss()],
   },

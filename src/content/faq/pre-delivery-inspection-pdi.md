@@ -8,10 +8,14 @@ shortAnswer: >-
   do not rush it.
 category: closing-and-occupancy
 order: 6
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
+  - label: Tarion, the pre-delivery inspection
+    url: https://www.tarion.com/homeowners/pre-delivery-inspection
+  - label: Tarion, claim forms and timelines
+    url: https://www.tarion.com/claim-forms-timelines
 related:
   - tarion-warranty-coverage-new-home
   - grading-sodding-driveway-timeline
@@ -68,6 +72,12 @@ Damage or missing items **recorded** on the form are the builder's responsibilit
 
 ## Afterwards
 
-The PDI starts your warranty clock. The **30-day form** and the **year-end form** are your main first-year claim windows, each with its own deadline. [Coverage and deadlines](/faq/tarion-warranty-coverage-new-home).
+The PDI form is the record of the home's condition before you move in. It does not start the warranty: that starts on your **date of possession**. Tarion's first-year claims then run on three forms, each counted from that date:
 
-Diarise both the day you close.
+- **Initial form**, open from the day after possession and submitted automatically on **day 41**.
+- **Mid-Year form**, open from **day 42** and submitted automatically on **day 183**.
+- **Year-End form**, open from **day 183** and submitted automatically on **day 365**. There is a 10-day grace period after that, but a late form has to be submitted manually with written proof that you reported the items to your builder within the first year.
+
+[Coverage and deadlines](/faq/tarion-warranty-coverage-new-home).
+
+Diarise all three the day you close.

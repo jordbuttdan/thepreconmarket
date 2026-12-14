@@ -4,14 +4,19 @@ title: Condo vs freehold rescission
 shortAnswer: >-
   Condominium purchases are governed by the Condominium Act, which grants a 10-day
   rescission period because buyers need time to review the disclosure statement.
-  Freehold homes fall outside that Act, so no equivalent right exists. The difference
-  is which statute applies, not the size of the purchase.
+  Freehold homes fall outside that Act, so no equivalent right exists today. The
+  difference is which statute applies, not the size of the purchase. A 10-day freehold
+  period is scheduled for agreements signed from January 1, 2028.
 category: contracts-and-cooling-off
 order: 2
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Condominium Authority of Ontario
     url: https://www.condoauthorityontario.ca/
+  - label: Ontario e-Laws, O. Reg. 343/26 (cooling-off start moved to January 1, 2028)
+    url: https://www.ontario.ca/laws/regulation/r26343
+  - label: Ontario e-Laws, O. Reg. 290/26 (cooling-off period, exclusions)
+    url: https://www.ontario.ca/laws/regulation/r26290
 related:
   - cooling-off-period-freehold-ontario
   - can-i-cancel-pre-construction-purchase
@@ -35,11 +40,15 @@ A freehold home, detached, semi, or freehold townhome, is not a condominium. The
 
 So there is no disclosure obligation of that kind, and correspondingly no rescission right. Your protection comes from a different place: the agreement itself, Tarion's new home warranty regime, and whatever your lawyer negotiates.
 
+## That gap is scheduled to narrow in 2028
+
+Ontario has legislated a **10-day cooling-off period for eligible new freehold homes**, under the New Home Construction Licensing Act, 2017. Its start was postponed from January 1, 2027 to **January 1, 2028** by O. Reg. 343/26, and it will not apply to agreements signed before that date. Homes on a parcel of tied land (POTL) are excluded from the new rule, but they may have separate rights, so [ask your lawyer](/faq/potl-common-elements-condo-fees) if your agreement mentions one. [The details](/faq/cooling-off-period-freehold-ontario).
+
 ## Is that logical?
 
 Arguably not, from a buyer's point of view. A $1.4M freehold detached home in Kleinburg is a larger financial commitment than a $600,000 condo, is sold with less mandated disclosure, and carries less statutory protection. The difference is historical and structural, not a judgment about risk.
 
-It is simply the law as it stands, and the practical consequence for you is specific: **on freehold, all of your protection has to be built in before you sign.**
+It is simply the law as it stands until 2028, and the practical consequence for you is specific: **on freehold, all of your protection has to be built in before you sign.**
 
 ## What freehold buyers get instead
 

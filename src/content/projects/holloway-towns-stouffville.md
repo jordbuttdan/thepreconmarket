@@ -55,10 +55,11 @@ projectFaq:
       not been published yet, and a 10-day rescission right may apply. Confirm both in the agreement.
   - q: "Does Holloway Towns qualify for the Ontario HST rebate?"
     a: >-
-      It can, for agreements signed between April 1, 2026 and March 31, 2027 where the home is the
+      [[enhr-open: It can, for agreements signed between April 1, 2026 and {{ENHR_DEADLINE}} where the home is the
       primary residence of the buyer or a relation. The Ontario rebate is 8% of the price, about
       $56,800 at $709,900 and about $71,200 at $889,900. Check whether the listed price already
-      includes it. CRA determines eligibility.
+      includes it. CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Holloway Towns now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Who is building Holloway Towns?"
     a: >-
       Holloway Towns is by City Park Homes, part of City Park Group.
@@ -93,7 +94,7 @@ Holloway is listed as **POTL**. You own the home and lot, and a common elements 
 
 ## Rebate
 
-For agreements signed by March 31, 2027, the Ontario enhanced HST rebate is 8% of the price, about **$56,800 at $709,900**. Ask whether the listed prices already include it; if they do and you don't qualify, you pay it back at closing.
+[[enhr-open: For agreements signed by {{ENHR_DEADLINE}}, the Ontario enhanced HST rebate is 8% of the price, about **$56,800 at $709,900**.]][[enhr-closed: The Ontario enhanced HST rebate, 8% of the price or about **$56,800 at $709,900**, covered only agreements signed by {{ENHR_DEADLINE}}. That window has closed, so a new agreement here does not get it.]] [[enhr-open: Ask whether the listed prices already include it; if they do and you don't qualify, you pay it back at closing.]]
 
 ## Approvals
 

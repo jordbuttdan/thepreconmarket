@@ -61,11 +61,12 @@ projectFaq:
       capped at $100,000, so about $30,000 of the deposit is not covered at any price in this release.
   - q: "Does Fifth Avenue Homes Woodbridge qualify for the Ontario HST rebate?"
     a: >-
-      It can. The Ontario Enhanced New Housing Rebate covers agreements signed between April 1, 2026
-      and March 31, 2027 and has no first-time buyer test. Every home here is priced between $1M and
+      [[enhr-open: It can. The Ontario Enhanced New Housing Rebate covers agreements signed between April 1, 2026
+      and {{ENHR_DEADLINE}} and has no first-time buyer test. Every home here is priced between $1M and
       $1.5M, where the Ontario rebate is a flat $80,000. A first-time buyer could add roughly $30,615
       federally at $1,193,850, falling to about $23,005 at $1,269,950. The home must be the primary
-      residence of the buyer or a relation, and CRA determines eligibility.
+      residence of the buyer or a relation, and CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Fifth Avenue Homes Woodbridge now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Where is Fifth Avenue Homes Woodbridge located?"
     a: >-
       The site is at 8487 Islington Avenue in Woodbridge, Vaughan, about a 7-minute drive to Highway

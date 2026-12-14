@@ -4,8 +4,7 @@ region: Hamilton
 shortAnswer: >-
   New freehold low-rise in Stoney Creek currently runs roughly $899,000 to $950,000
   across detached homes, townhomes and semis. Supply is moderate. Active builders
-  include Empire Communities, DeSantis Homes, Losani Homes. The Ontario HST rebate
-  window closes March 31, 2027 on the signing date.
+  include Empire Communities, DeSantis Homes, Losani Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Stoney Creek Mountain
   - Stoney Creek Waterfront

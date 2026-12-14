@@ -8,7 +8,7 @@ shortAnswer: >-
   Rental claims have their own timing.
 category: hst-rebates
 order: 15
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: CRA, GST/HST new housing rebate
     url: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-housing-rebate.html
@@ -33,7 +33,7 @@ For the federal first-time buyer rebate specifically, the guidance is generally 
 
 Two entirely different clocks are in play, and mixing them up is common:
 
-- **The signing window** decides *whether you qualify at all*. The [ENHR requires signing between April 1, 2026 and March 31, 2027](/faq/hst-rebate-deadline-march-2027); the federal rebate requires signing before 2031.
+- **The signing window** decides *whether you qualify at all*. The [ENHR requires signing between April 1, 2026 and {{ENHR_DEADLINE}}](/faq/hst-rebate-deadline-march-2027); the federal rebate requires signing before 2031.
 - **The filing deadline** decides *how long you have to claim* once you do qualify.
 
 You can sign inside the window, close four years later, and still have two years from closing to file. The signing window being shut does not shorten your filing window, but missing the signing window means there is nothing to file.

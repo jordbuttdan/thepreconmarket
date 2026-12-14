@@ -4,8 +4,7 @@ region: Durham Region
 shortAnswer: >-
   New freehold low-rise in Ajax currently runs roughly $559,000 to $1,110,000 across
   detached homes, townhomes and semis. Supply is moderate. Active builders include
-  Lakeview Homes, CedarOak Homes, Haber Homes. The Ontario HST rebate window closes
-  March 31, 2027 on the signing date.
+  Lakeview Homes, CedarOak Homes, Haber Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - North Ajax
   - South Ajax

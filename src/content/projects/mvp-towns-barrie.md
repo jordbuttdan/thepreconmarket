@@ -59,11 +59,12 @@ projectFaq:
       between phases.
   - q: "Does MVP Towns qualify for the Ontario HST rebate?"
     a: >-
-      MVP Towns can qualify. The Ontario Enhanced New Housing Rebate covers agreements signed
-      between April 1, 2026 and March 31, 2027, pays up to $80,000 of the provincial HST and has no
+      [[enhr-open: MVP Towns can qualify. The Ontario Enhanced New Housing Rebate covers agreements signed
+      between April 1, 2026 and {{ENHR_DEADLINE}}, pays up to $80,000 of the provincial HST and has no
       first-time buyer test. At $560,973 the Ontario rebate is worth about $44,877, and a first-time
       buyer could add roughly $28,048 federally. The home must be the primary residence of the buyer
-      or a relation, and CRA determines eligibility.
+      or a relation, and CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at MVP Towns now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Where is MVP Towns located?"
     a: >-
       MVP Towns is at Mapleview Drive East & 20th Sideroad in Mapleview, Barrie, Ontario.

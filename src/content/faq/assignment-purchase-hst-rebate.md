@@ -8,7 +8,7 @@ shortAnswer: >-
   Verify before you pay for the assignment.
 category: hst-rebates
 order: 16
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: CRA, Ontario enhanced new housing rebate (Notice 346)
     url: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html
@@ -23,7 +23,7 @@ Assignments and the enhanced rebates interact badly, and the people selling assi
 
 ## The rule
 
-For the [Ontario ENHR](/faq/ontario-enhanced-new-housing-rebate), the anti-avoidance provisions mean that on an assignment purchase, **both** the original agreement of purchase and sale **and** the assignment agreement generally need to fall within the April 1, 2026 – March 31, 2027 window.
+For the [Ontario ENHR](/faq/ontario-enhanced-new-housing-rebate), the anti-avoidance provisions mean that on an assignment purchase, **both** the original agreement of purchase and sale **and** the assignment agreement generally need to fall within the April 1, 2026 – {{ENHR_DEADLINE}} window.
 
 So if the original purchaser signed with the builder in 2024 and assigns to you in 2026, the original agreement sits outside the window. The ENHR does not attach simply because your assignment is dated inside it.
 

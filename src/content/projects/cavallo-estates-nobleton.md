@@ -63,11 +63,12 @@ projectFaq:
       No POTL or common elements fee is listed, but confirm it in the agreement.
   - q: "Does Cavallo Estates qualify for the Ontario HST rebate?"
     a: >-
-      Homes up to $1,000,000 can qualify for 8% of the price, about $80,000 at $999,900, and homes
+      [[enhr-open: Homes up to $1,000,000 can qualify for 8% of the price, about $80,000 at $999,900, and homes
       from $1,000,000 to $1,500,000 for a flat $80,000, for agreements signed between April 1, 2026
-      and March 31, 2027 where the home is the buyer's or a relation's primary residence. The rebate
+      and {{ENHR_DEADLINE}} where the home is the buyer's or a relation's primary residence. The rebate
       tapers above $1,500,000 and is zero at $1,850,000, so the largest homes here get none. CRA
-      determines eligibility.
+      determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Cavallo Estates now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Who is building Cavallo Estates?"
     a: >-
       Cavallo Estates is being built by Treasure Hill Homes in Nobleton, King Township.
@@ -111,7 +112,7 @@ On Atessa and Manor the deposit is **$20,000 on signing, $20,000 at 60 days, the
 
 ## Rebate
 
-For agreements signed by March 31, 2027, the Ontario enhanced HST rebate is a flat **$80,000** on a primary residence priced from $1,000,000 to $1,500,000. It shrinks above $1,500,000 and is gone at $1,850,000, so the top of this range sees no Ontario rebate. Ask how the builder credits it.
+[[enhr-open: For agreements signed by {{ENHR_DEADLINE}}, the Ontario enhanced HST rebate is a flat **$80,000** on a primary residence priced from $1,000,000 to $1,500,000. It shrinks above $1,500,000 to the standard $24,000 at $1,850,000, so the top of this range gets only the standard Ontario rebate. Ask how the builder credits it.]][[enhr-closed: The Ontario enhanced HST rebate, a flat **$80,000** on a primary residence priced from $1,000,000 to $1,500,000, covered only agreements signed by {{ENHR_DEADLINE}}. That window has closed, so a new agreement here gets at most the standard Ontario rebate of $24,000.]]
 
 ## Location
 

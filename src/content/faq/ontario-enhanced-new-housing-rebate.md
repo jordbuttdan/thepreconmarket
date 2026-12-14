@@ -4,16 +4,18 @@ title: Ontario Enhanced New Housing Rebate
 shortAnswer: >-
   The Ontario Enhanced New Housing Rebate (ENHR) rebates the 8% provincial portion of
   HST on a new home, up to $80,000. It applies to agreements signed between April 1,
-  2026 and March 31, 2027, for a home you or a relation will live in. It is not
+  2026 and {{ENHR_DEADLINE}}, for a home you or a relation will live in. It is not
   limited to first-time buyers.
 category: hst-rebates
 order: 2
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: CRA, Ontario enhanced new housing rebate (Notice 346)
     url: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html
   - label: CRA, Ontario enhanced new housing rebate
     url: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/housing-rebates/ontario-enhanced-new-housing.html
+  - label: CRA, first-time home buyers' GST/HST rebate
+    url: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html
 related:
   - hst-rebate-deadline-march-2027
   - do-i-have-to-be-first-time-buyer-ontario-rebate
@@ -38,7 +40,7 @@ The flat band is the quietly generous part. A $1,000,000 home and a $1,499,000 h
 
 ## The window
 
-The agreement of purchase and sale has to be entered into with the builder **between April 1, 2026 and March 31, 2027**. For owner-built homes, construction has to begin in that same period. The regulations were finalised in late June 2026 and apply retroactively to April 1, 2026.
+The agreement of purchase and sale has to be entered into with the builder **between April 1, 2026 and {{ENHR_DEADLINE}}**. For owner-built homes, construction has to begin in that same period. The regulations were finalised in late June 2026 and apply retroactively to April 1, 2026.
 
 That end date is a hard edge, not a soft one. See [the deadline](/faq/hst-rebate-deadline-march-2027).
 
@@ -51,6 +53,8 @@ The ENHR follows the eligibility conditions of the existing Ontario new housing 
 - You are the first person to occupy it.
 
 Notably absent from that list: any requirement to be a first-time buyer. If you have owned ten homes, you can still claim the ENHR. The federal rebate is the one with the first-time buyer test.
+
+First-time buyers have a second Ontario route: the **Ontario first-time home buyers' rebate**, up to $80,000 of the provincial HST under the federal first-time buyer conditions. It shares one $80,000 cap with the ENHR, so a buyer who qualifies for both does not get more, but it is not tied to the ENHR window. [Do I have to be a first-time buyer?](/faq/do-i-have-to-be-first-time-buyer-ontario-rebate)
 
 ## Anti-avoidance you should know about
 

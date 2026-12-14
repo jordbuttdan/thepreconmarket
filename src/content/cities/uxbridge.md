@@ -4,8 +4,7 @@ region: Durham Region
 shortAnswer: >-
   New freehold low-rise in Uxbridge currently runs roughly $734,000 to $2,725,000 across
   detached homes, townhomes and semis. Supply is thin. Active builders include Oxford
-  Developments, Evendale Developments, Arya Corporation. The Ontario HST rebate window
-  closes March 31, 2027 on the signing date.
+  Developments, Evendale Developments, Arya Corporation. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Uxbridge
   - Goodwood

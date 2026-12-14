@@ -276,3 +276,11 @@ h3 {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* Time-sensitive copy (src/lib/timeSensitive.ts, src/config/deadlines.ts).
+   <html data-enhr> is "open" until the ENHR signing deadline passes, Toronto
+   time, then "closed"; each variant is hidden in the other state. */
+html:not([data-enhr='closed']) [data-ts='enhr-closed'],
+html[data-enhr='closed'] [data-ts='enhr-open'] {
+  display: none !important;
+}

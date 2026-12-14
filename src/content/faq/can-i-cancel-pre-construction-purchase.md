@@ -8,12 +8,14 @@ shortAnswer: >-
   basis risks your deposit and more.
 category: contracts-and-cooling-off
 order: 3
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Condominium Authority of Ontario
     url: https://www.condoauthorityontario.ca/
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
+  - label: Ontario e-Laws, O. Reg. 343/26
+    url: https://www.ontario.ca/laws/regulation/r26343
 related:
   - cooling-off-period-freehold-ontario
   - deposit-lost-if-cannot-close
@@ -27,7 +29,7 @@ The honest answer for a freehold buyer is: usually no, and the exceptions are na
 
 **A condition in your agreement.** If you negotiated a financing or other condition and it has not been waived, you may be able to walk within its terms. Most builder agreements for low-rise contain no such condition unless you asked. [More](/faq/conditional-financing-pre-construction).
 
-**A rescission right, if one applies.** Condominium purchases carry the 10-day statutory right. A [freehold home with a POTL](/faq/potl-common-elements-condo-fees) may engage one depending on how it is structured, ask your lawyer immediately if that is you, because the window is short.
+**A rescission right, if one applies.** Condominium purchases carry the 10-day statutory right. A [freehold home with a POTL](/faq/potl-common-elements-condo-fees) may engage one depending on how it is structured, ask your lawyer immediately if that is you, because the window is short. A 10-day cooling-off period for eligible new freehold homes is scheduled to start on January 1, 2028, but it will not apply to agreements signed before then. [Details](/faq/cooling-off-period-freehold-ontario).
 
 **Builder default.** If the builder fails to meet its obligations, missing critical dates beyond what the agreement and Tarion permit, for instance, you may acquire a right to terminate. This is a legal determination on your documents, not a judgment call you make yourself.
 

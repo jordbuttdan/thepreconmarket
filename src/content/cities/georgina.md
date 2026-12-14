@@ -4,8 +4,7 @@ region: York Region
 shortAnswer: >-
   New freehold low-rise in Georgina currently runs roughly $824,000 to $1,719,000 across
   detached homes, townhomes and semis. Supply is moderate. Active builders include
-  Greenpark Group, Regal Crest Homes, Ballymore Homes. The Ontario HST rebate window
-  closes March 31, 2027 on the signing date.
+  Greenpark Group, Regal Crest Homes, Ballymore Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Keswick
   - Sutton

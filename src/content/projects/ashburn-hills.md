@@ -63,11 +63,12 @@ projectFaq:
       change between phases.
   - q: "Does Ashburn Hills qualify for the Ontario HST rebate?"
     a: >-
-      Ashburn Hills can qualify. The Ontario Enhanced New Housing Rebate applies to agreements
-      signed between April 1, 2026 and March 31, 2027, pays up to $80,000 of the provincial HST and
+      [[enhr-open: Ashburn Hills can qualify. The Ontario Enhanced New Housing Rebate applies to agreements
+      signed between April 1, 2026 and {{ENHR_DEADLINE}}, pays up to $80,000 of the provincial HST and
       has no first-time buyer test. At $700,876 the Ontario rebate is worth about $56,070, and a
       first-time buyer could add roughly $35,043 federally. The home must be the primary residence
-      of the buyer or a relation, and eligibility is determined by CRA.
+      of the buyer or a relation, and eligibility is determined by CRA.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Ashburn Hills now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Where is Ashburn Hills located?"
     a: >-
       Ashburn Hills is at Ashburn Hills, Whitby in Brooklin, Whitby, Ontario.

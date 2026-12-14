@@ -4,8 +4,7 @@ region: Halton Region
 shortAnswer: >-
   New freehold low-rise in Halton Hills currently runs roughly $899,000 to $3,130,000
   across detached homes, townhomes and semis. Supply is moderate. Active builders
-  include Remington Homes, Branthaven Homes, Eden Oak. The Ontario HST rebate window
-  closes March 31, 2027 on the signing date.
+  include Remington Homes, Branthaven Homes, Eden Oak. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Georgetown
   - Acton
