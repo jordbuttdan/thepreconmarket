@@ -1,4 +1,5 @@
 ---
+import TimeText from '../../components/TimeText.astro';
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
@@ -39,7 +40,7 @@ const latest = new Date(
                 {r.data.title}
               </a>
             </h2>
-            <p class="mt-2 grow text-[14px] leading-relaxed text-ink/75">{r.data.shortAnswer}</p>
+            <p class="mt-2 grow text-[14px] leading-relaxed text-ink/75"><TimeText text={r.data.shortAnswer} /></p>
             <p class="mt-4">
               <a
                 href={`/resources/${r.id}`}

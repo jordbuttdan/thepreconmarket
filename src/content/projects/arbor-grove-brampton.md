@@ -44,7 +44,8 @@ projectFaq:
       The launch is announced for November 2026.
   - q: "Does Arbor Grove qualify for the Ontario HST rebate?"
     a: >-
-      An agreement signed at Arbor Grove can qualify if it is signed inside the window. The Ontario Enhanced New Housing Rebate covers agreements signed between April 1, 2026 and March 31, 2027, pays up to $80,000 of the provincial HST and has no first-time buyer test. A release after March 31, 2027 would fall outside it. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility.
+      [[enhr-open: An agreement signed at Arbor Grove can qualify if it is signed inside the window. The Ontario Enhanced New Housing Rebate covers agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, pays up to $80,000 of the provincial HST and has no first-time buyer test. A release after {{ENHR_DEADLINE}} would fall outside it. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Arbor Grove now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
 relatedFaq:
   - cooling-off-period-freehold-ontario
   - hst-rebate-deadline-march-2027
@@ -60,7 +61,7 @@ The builder's early materials quote prices that assume the buyer receives the HS
 
 ## Timing and the rebate
 
-The Ontario rebate of up to $80,000 applies only to agreements signed by **March 31, 2027**, and it runs on the signing date, not the closing date. A November 2026 launch falls inside that window. [The deadline](/faq/hst-rebate-deadline-march-2027).
+[[enhr-open: The Ontario rebate of up to $80,000 applies only to agreements signed by **{{ENHR_DEADLINE}}**, and it runs on the signing date, not the closing date.]][[enhr-closed: The Ontario rebate of up to $80,000 applied only to agreements signed by **{{ENHR_DEADLINE}}**. That window has closed, so a new agreement here does not get it.]] [[enhr-open: A November 2026 launch falls inside that window.]] [The deadline](/faq/hst-rebate-deadline-march-2027).
 
 ## Location
 

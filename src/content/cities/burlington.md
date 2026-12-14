@@ -8,8 +8,7 @@ description: >-
 shortAnswer: >-
   New freehold low-rise in Burlington runs from about $899,000 for townhomes to $2,749,990 for
   detached homes. Supply is thin: the communities selling now are The Ghent Collective (Northern
-  Cardinal Homes, towns) and The Legacy in Millcroft (Hallett Homes, detached). The Ontario HST
-  rebate window closes March 31, 2027 on the signing date.
+  Cardinal Homes, towns) and The Legacy in Millcroft (Hallett Homes, detached). [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Millcroft
   - Brant

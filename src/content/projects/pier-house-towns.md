@@ -60,11 +60,12 @@ projectFaq:
       days; Balance to 10% at 270 days. Terms are set by the builder and change between phases.
   - q: "Does Pier House Towns qualify for the Ontario HST rebate?"
     a: >-
-      Pier House Towns can qualify. The Ontario Enhanced New Housing Rebate covers agreements signed
-      between April 1, 2026 and March 31, 2027, pays up to $80,000 of the provincial HST and has no
+      [[enhr-open: Pier House Towns can qualify. The Ontario Enhanced New Housing Rebate covers agreements signed
+      between April 1, 2026 and {{ENHR_DEADLINE}}, pays up to $80,000 of the provincial HST and has no
       first-time buyer test. At $819,900 the Ontario rebate is worth about $65,592, and a first-time
       buyer could add roughly $40,995 federally. The home must be the primary residence of the buyer
-      or a relation, and CRA determines eligibility.
+      or a relation, and CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Pier House Towns now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Where is Pier House Towns located?"
     a: >-
       Pier House Towns is at 861 Hydro Road in Lakeview, Mississauga, Ontario.

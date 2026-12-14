@@ -4,8 +4,7 @@ region: York Region
 shortAnswer: >-
   New freehold low-rise in Richmond Hill currently runs roughly $699,000 to $2,371,000
   across detached homes, townhomes and semis. Supply is strong. Active builders include
-  CountryWide Homes, Arkfield, Sunny Communities. The Ontario HST rebate window closes
-  March 31, 2027 on the signing date.
+  CountryWide Homes, Arkfield, Sunny Communities. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Oak Ridges
   - Jefferson

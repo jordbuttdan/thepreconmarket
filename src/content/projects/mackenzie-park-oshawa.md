@@ -68,11 +68,12 @@ projectFaq:
       cost not yet published.
   - q: "Does Mackenzie Park qualify for the Ontario HST rebate?"
     a: >-
-      It can, for agreements signed between April 1, 2026 and March 31, 2027, where the home is the
+      [[enhr-open: It can, for agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, where the home is the
       primary residence of the buyer or a relation. The Ontario rebate is 8% of the price, about
       $48,000 at $599,990 and about $76,000 at $949,990. Because the listed prices already include
       it, a buyer who does not qualify should expect to pay it back at closing. CRA determines
-      eligibility.
+      eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Mackenzie Park now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Who is building Mackenzie Park?"
     a: >-
       Mackenzie Park is being built by Brightstone in Central Oshawa, Oshawa.

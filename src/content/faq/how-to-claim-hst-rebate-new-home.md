@@ -8,8 +8,10 @@ shortAnswer: >-
   housing rebate forms.
 category: hst-rebates
 order: 14
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
+  - label: CRA, Ontario enhanced new housing rebate (Notice 346)
+    url: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html
   - label: CRA, GST/HST new housing rebate
     url: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-housing-rebate.html
   - label: CRA, Ontario new housing rebate when purchasing from a builder
@@ -49,7 +51,7 @@ If the rebate was not assigned, less common, but it happens where it was negotia
 Three specific questions, worth asking a week before closing rather than on the day:
 
 1. **Which route am I on?** Assigned or self-claimed.
-2. **What rebate amount is being assumed,** and which programs does it cover, federal, ENHR, and the [5% top-up](/faq/ontario-new-home-affordability-payment)?
+2. **What rebate amount is being assumed,** and which programs does it cover, federal, ENHR, and the [5% top-up](/faq/ontario-new-home-affordability-payment), officially the Ontario new home affordability payment (ONHAP)?
 3. **Was the consent for the Ontario top-up included?** This is the piece most often missed.
 
 ## If you are unsure you qualify

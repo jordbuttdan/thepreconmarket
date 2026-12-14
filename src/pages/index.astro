@@ -1,4 +1,6 @@
 ---
+import EnhrWindow from '../components/EnhrWindow.astro';
+import TimeText from '../components/TimeText.astro';
 import Testimonials from '../components/Testimonials.astro';
 import { longDate } from '../lib/dates';
 import { getCollection } from 'astro:content';
@@ -269,13 +271,23 @@ const homeFaqSchema = heroFaq.map((e) => ({
           </p>
         </div>
         <div class="lg:col-span-7">
-          <p class="text-[16px] leading-[1.75] text-ink/85">
-            The Ontario portion is up to $80,000 and has{' '}
-            <span class="font-medium text-ink">no first-time buyer test</span>, which a lot of
-            move-up buyers do not realise. It requires an agreement signed before{' '}
-            <strong class="font-semibold text-ink">{longDate(ON_ENHR.WINDOW_CLOSES)}</strong>, and it
-            runs on the signing date, not the closing date.
-          </p>
+          <EnhrWindow as="p" class="text-[16px] leading-[1.75] text-ink/85">
+            <Fragment slot="open">
+              The Ontario portion is up to $80,000 and has{' '}
+              <span class="font-medium text-ink">no first-time buyer test</span>, which a lot of
+              move-up buyers do not realise. It requires an agreement signed by{' '}
+              <strong class="font-semibold text-ink">{longDate(ON_ENHR.WINDOW_CLOSES)}</strong>, and it
+              runs on the signing date, not the closing date.
+            </Fragment>
+            <Fragment slot="closed">
+              That figure is now for first-time buyers. The Ontario enhanced rebate, which had{' '}
+              <span class="font-medium text-ink">no first-time buyer test</span>, covered only
+              agreements signed by{' '}
+              <strong class="font-semibold text-ink">{longDate(ON_ENHR.WINDOW_CLOSES)}</strong>. A
+              first-time buyer can still get up to $80,000 of the Ontario portion through the Ontario
+              first-time home buyers' rebate.
+            </Fragment>
+          </EnhrWindow>
           <div class="mt-6 flex flex-wrap gap-3">
             <a href="/hst-rebate/checker" class="btn px-5 text-sm">Check your eligibility</a>
             <a href="/hst-rebate" class="btn-secondary bg-paper-pure px-5 text-sm">
@@ -308,7 +320,7 @@ const homeFaqSchema = heroFaq.map((e) => ({
                 {item!.data.question}
               </a>
             </h3>
-            <p class="mt-2 text-[14px] leading-relaxed text-ink/70">{item!.data.shortAnswer}</p>
+            <p class="mt-2 text-[14px] leading-relaxed text-ink/70"><TimeText text={item!.data.shortAnswer} /></p>
           </li>
         ))
       }

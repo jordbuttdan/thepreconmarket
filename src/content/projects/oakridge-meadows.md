@@ -61,12 +61,13 @@ projectFaq:
       Two further structures by lot width. Terms are set by the builder and change between phases.
   - q: "Does Oakridge Meadows qualify for the Ontario HST rebate?"
     a: >-
-      Oakridge Meadows can qualify. The Ontario Enhanced New Housing Rebate covers agreements signed
-      between April 1, 2026 and March 31, 2027, pays up to $80,000 of the provincial HST and has no
+      [[enhr-open: Oakridge Meadows can qualify. The Ontario Enhanced New Housing Rebate covers agreements signed
+      between April 1, 2026 and {{ENHR_DEADLINE}}, pays up to $80,000 of the provincial HST and has no
       first-time buyer test. At $1,051,990 the Ontario rebate is worth about $80,000, and a first-
       time buyer could add roughly $44,801 federally. The home must be the primary residence of the
       buyer or a relation, and CRA determines eligibility. The advertised prices here are already
-      net of that rebate, so a buyer who does not qualify pays the difference at closing.
+      net of that rebate, so a buyer who does not qualify pays the difference at closing.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Oakridge Meadows now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Where is Oakridge Meadows located?"
     a: >-
       Oakridge Meadows is at 10 William Logan Drive in Oak Ridges, Richmond Hill, Ontario.

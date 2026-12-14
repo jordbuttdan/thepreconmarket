@@ -4,8 +4,7 @@ region: Simcoe County
 shortAnswer: >-
   New freehold low-rise in New Tecumseth currently runs roughly $779,000 to $1,300,000
   across detached homes, townhomes and semis. Supply is moderate. Active builders
-  include Highcastle Homes, Flato Developments, Honeyfield Communities. The Ontario HST
-  rebate window closes March 31, 2027 on the signing date.
+  include Highcastle Homes, Flato Developments, Honeyfield Communities. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Alliston
   - Tottenham

@@ -62,11 +62,12 @@ projectFaq:
       builder and change between phases.
   - q: "Does Union Village Homes Phase 3 qualify for the Ontario HST rebate?"
     a: >-
-      Union Village Homes Phase 3 can qualify. The Ontario Enhanced New Housing Rebate covers
-      agreements signed between April 1, 2026 and March 31, 2027, pays up to $80,000 of the
+      [[enhr-open: Union Village Homes Phase 3 can qualify. The Ontario Enhanced New Housing Rebate covers
+      agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, pays up to $80,000 of the
       provincial HST and has no first-time buyer test. At $1,163,900 the Ontario rebate is worth
       about $80,000, and a first-time buyer could add roughly $33,610 federally. The home must be
-      the primary residence of the buyer or a relation, and CRA determines eligibility.
+      the primary residence of the buyer or a relation, and CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Union Village Homes Phase 3 now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Where is Union Village Homes Phase 3 located?"
     a: >-
       Union Village Homes Phase 3 is at 16th Avenue & Kennedy Road in Unionville, Markham, Ontario.

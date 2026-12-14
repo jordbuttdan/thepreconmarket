@@ -1,4 +1,5 @@
 ---
+import TimeText from '../../components/TimeText.astro';
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
@@ -39,7 +40,7 @@ const latest = guides.map((g) => g.data.updated.getTime()).reduce((a, b) => Math
                 {g.data.title}
               </a>
             </h2>
-            <p class="mt-2 grow text-[14px] leading-relaxed text-ink/70">{g.data.shortAnswer}</p>
+            <p class="mt-2 grow text-[14px] leading-relaxed text-ink/70"><TimeText text={g.data.shortAnswer} /></p>
             <p class="mt-4">
               <a href={`/guides/${g.id}`} class="text-[13px] text-accent underline underline-offset-2">
                 Read the guide →

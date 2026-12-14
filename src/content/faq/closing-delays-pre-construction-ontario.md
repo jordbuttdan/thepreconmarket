@@ -4,16 +4,19 @@ title: Closing delays
 shortAnswer: >-
   Delays are normal and the agreement usually permits the builder to extend. Tarion's
   delayed closing compensation can provide up to $7,500 in total, including living
-  expenses at $150 per day, but the claim must be made to the builder within 180 days
-  and the statutory notice rules must have been met.
+  expenses at $150 per day. Claim it from the builder within 180 days of closing; if
+  the builder does not pay, claim from Tarion within the first year of possession. The
+  statutory notice rules must have been met.
 category: closing-and-occupancy
 order: 4
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Tarion, freehold coverage for closing dates and delays
     url: https://www.tarion.com/homeowners/freehold-contract-coverage-closing-dates-delays
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
+  - label: Tarion, claim forms and timelines
+    url: https://www.tarion.com/claim-forms-timelines
 related:
   - bridge-financing-pre-construction
   - tarion-warranty-coverage-new-home
@@ -39,8 +42,8 @@ Where the builder fails to meet its obligations under the statutory scheme, Tari
 
 Two conditions catch people out:
 
-1. **You must claim to the builder within 180 days.** Miss it and the entitlement is generally gone.
-2. **Keep receipts.** The living-expense component is evidenced, not assumed.
+1. **You must claim to the builder within 180 days** of your closing date, or of the date you terminate the agreement. If the builder does not pay, or you cannot agree on the amount, you can claim from **Tarion within the first year of possession** (or within 365 days of terminating), on its Delayed Closing/Occupancy form. Miss both and the entitlement is generally gone.
+2. **Keep receipts for the extra costs.** Moving, storage and similar costs need receipts. The $150 a day for living expenses does not.
 
 And note the ceiling honestly: **$7,500 does not make you whole** for a six-month delay. It is a contribution, not an indemnity.
 
@@ -61,7 +64,7 @@ And note the ceiling honestly: **$7,500 does not make you whole** for a six-mont
 
 **Keep your lender informed** and understand your rate hold expiry.
 
-**Track your 180 days** from the delay if compensation may be due.
+**Track your 180 days** from closing if compensation may be due, and diarise the one-year Tarion deadline behind it.
 
 ## The thing worth knowing in advance
 

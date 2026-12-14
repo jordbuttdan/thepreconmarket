@@ -5,11 +5,14 @@ shortAnswer: >-
   An eligible Ontario buyer can currently recover up to about $130,000 in combined
   federal and provincial relief on a qualifying new home. That is up to $50,000 from
   the federal first-time buyer GST rebate, up to $80,000 from the Ontario Enhanced
-  New Housing Rebate, plus a provincial top-up. Most buyers qualify for less.
+  New Housing Rebate or the Ontario first-time home buyers' rebate, plus a provincial
+  top-up. Most buyers qualify for less.
 category: hst-rebates
 order: 1
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
+  - label: CRA, first-time home buyers' GST/HST rebate
+    url: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html
   - label: CRA, Ontario enhanced new housing rebate (Notice 346)
     url: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html
   - label: CRA, Ontario enhanced new housing rebate
@@ -27,13 +30,15 @@ The $130,000 headline number is real, but it is the ceiling for a narrow group: 
 
 Here is what actually makes up that figure.
 
-## The three pieces
+## The four pieces
 
 **Federal First-Time Home Buyers' GST Rebate, up to $50,000.** Rebates the full 5% federal GST on a qualifying new home. Full rebate up to $1,000,000, then a straight-line phase-out to zero at $1,500,000. First-time buyers only.
 
 **Ontario Enhanced New Housing Rebate (ENHR), up to $80,000.** Rebates the 8% provincial portion of HST. Full 8% up to $1,000,000, a flat $80,000 between $1,000,000 and $1,500,000, a partial rebate up to $1,850,000, and nothing above that. **This one is not restricted to first-time buyers**, a point most buyers get wrong.
 
-**The Ontario top-up.** A provincial payment equivalent to the 5% federal portion, up to $50,000, available to buyers who actually receive the ENHR. It is reduced by whatever federal rebate you claim, so it does not simply stack on top.
+**Ontario first-time home buyers' rebate, up to $80,000.** Also rebates the 8% provincial portion, under the federal first-time buyer conditions. It shares one $80,000 cap with the ENHR, so the two never add up to more than $80,000. It matters most once the ENHR window has closed.
+
+**The Ontario top-up**, officially the Ontario new home affordability payment (ONHAP). A provincial payment equivalent to the 5% federal portion, up to $50,000, available to buyers who actually receive the ENHR. It is reduced by whatever federal rebate you claim, so it does not simply stack on top.
 
 ## What this looks like in practice
 

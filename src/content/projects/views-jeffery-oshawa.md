@@ -61,10 +61,11 @@ projectFaq:
       in the agreement.
   - q: "Does Views qualify for the Ontario HST rebate?"
     a: >-
-      It can, for agreements signed between April 1, 2026 and March 31, 2027, where the home is the
+      [[enhr-open: It can, for agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, where the home is the
       primary residence of the buyer or a relation. The Ontario rebate is about $69,000 at $861,938
       and a flat $80,000 above $1,000,000. Because the listed prices already include it, a buyer who
-      does not qualify should expect to pay it back at closing. CRA determines eligibility.
+      does not qualify should expect to pay it back at closing. CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Views now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Who is building Views?"
     a: >-
       Views is being built by Jeffery Homes, a Durham Region builder in its third generation, with a

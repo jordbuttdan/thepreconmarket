@@ -8,10 +8,12 @@ shortAnswer: >-
   you waited.
 category: contracts-and-cooling-off
 order: 7
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
+  - label: Tarion, deposit protection Q&A (notice of purchase within 45 days)
+    url: https://www.tarion.com/node/66087
 related:
   - is-my-deposit-protected-freehold-ontario
   - closing-delays-pre-construction-ontario
@@ -36,16 +38,16 @@ Those are the figures to check against your own deposit schedule, because they m
 
 ## The 45-day registration point
 
-Freehold buyers are expected to **register the purchase with Tarion within 45 days of signing**. Reporting on the timing of this requirement has not been entirely consistent, and the consequence of missing the window is described as reduced protection rather than none.
+For freehold agreements signed on or after April 1, 2026, buyers must **notify Tarion of the purchase within 45 days of signing**. It is free and online, and your lawyer or agent can do it for you. Tarion deferred the effect on deposit coverage to January 1, 2027. After that, a buyer who registers late or not at all still has protection, but from a separate fund capped at $15 million a year, which can mean a reduced, proportional payout in a bad year.
 
-Because the detail matters and the sources disagree, confirm your registration directly with **Tarion** and with your lawyer shortly after you sign. Do not assume the builder has handled it, and do not take a web page's word for the deadline, including this one. It is a short phone call that protects a six-figure deposit.
+Do not assume the builder has handled it; the notice is the buyer's. Keep the confirmation and have your lawyer check it. It is a few minutes online that protects a six-figure deposit.
 
 ## What you do not get back
 
 Your deposit returns. These do not:
 
 - **The market.** If you signed at $1,050,000 in 2026 and the project dies in 2029, the replacement home is priced in 2029 dollars.
-- **Your rebate window.** If the cancellation pushes your next purchase past [March 31, 2027](/faq/hst-rebate-deadline-march-2027), the ENHR is gone, up to $80,000.
+- [[enhr-open: **Your rebate window.** If the cancellation pushes your next purchase past [{{ENHR_DEADLINE}}](/faq/hst-rebate-deadline-march-2027), the ENHR is gone, up to $80,000.]]
 - **Your rate hold**, your time, and your plans.
 - **Interest**, in most cases, beyond anything the agreement provides.
 

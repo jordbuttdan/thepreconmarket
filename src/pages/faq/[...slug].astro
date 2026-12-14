@@ -1,4 +1,5 @@
 ---
+import TimeText from '../../components/TimeText.astro';
 import type { GetStaticPaths } from 'astro';
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -53,7 +54,7 @@ const related = [...explicit, ...fallback].slice(0, 5);
 
       <!-- The answer-first block. Self-contained, quotable, and the first
            prose on the page. This is what AI search engines cite. -->
-      <p class="lede mt-6">{d.shortAnswer}</p>
+      <p class="lede mt-6"><TimeText text={d.shortAnswer} /></p>
 
       <div class="prose-precon mt-8">
         <Content />

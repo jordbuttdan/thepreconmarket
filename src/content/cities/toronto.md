@@ -4,8 +4,7 @@ region: City of Toronto
 shortAnswer: >-
   New freehold low-rise in Toronto currently runs roughly $929,000 to $1,450,000 across
   detached homes, townhomes and semis. Supply is very thin. Active builders include Icon
-  Homes, Dash Developments, Menkes. The Ontario HST rebate window closes March 31, 2027
-  on the signing date.
+  Homes, Dash Developments, Menkes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Agincourt
   - Newtonbrook

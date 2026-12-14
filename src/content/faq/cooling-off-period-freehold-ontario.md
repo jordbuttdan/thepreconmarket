@@ -5,15 +5,22 @@ shortAnswer: >-
   No. Ontario law gives no statutory cooling-off period on a freehold detached home,
   semi or townhome. The agreement binds you the moment it is signed and accepted. The
   10-day rescission period people have heard about applies to condominium purchases,
-  not freehold ones. The exception to check is a POTL townhome, where a 10-day right may apply.
+  not freehold ones. A 10-day freehold period is scheduled for agreements signed from
+  January 1, 2028. The exception to check is a POTL townhome, where a 10-day right may apply.
 category: contracts-and-cooling-off
 order: 1
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Condominium Authority of Ontario
     url: https://www.condoauthorityontario.ca/
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
+  - label: Ontario e-Laws, O. Reg. 343/26 (cooling-off start moved to January 1, 2028)
+    url: https://www.ontario.ca/laws/regulation/r26343
+  - label: Ontario e-Laws, O. Reg. 290/26 (cooling-off period, exclusions)
+    url: https://www.ontario.ca/laws/regulation/r26290
+  - label: Ontario e-Laws, New Home Construction Licensing Act, 2017, s. 53.2
+    url: https://www.ontario.ca/laws/statute/17n33
 related:
   - condo-vs-freehold-cooling-off
   - can-i-cancel-pre-construction-purchase
@@ -44,6 +51,18 @@ The only ways out are the ones written into the agreement, a financing condition
 Some freehold low-rise homes come with a **POTL**, a parcel of tied land attached to a common elements condominium corporation, which is how shared private roads, visitor parking or park blocks get maintained. [More on POTLs](/faq/potl-common-elements-condo-fees).
 
 Where your purchase includes an interest in a common elements condominium corporation from the declarant, a rescission right **may** be engaged. This is genuinely nuanced and turns on how your specific transaction is structured and documented. It is not something to assume either way from a web page. If your agreement mentions a POTL or a common elements condominium corporation, ask your lawyer directly and promptly, because if a right exists it is measured in days.
+
+The new freehold cooling-off period below will not cover POTL homes: the regulation excludes them. That exclusion does not rule out a separate right, so the advice stays the same. Ask your lawyer.
+
+## What changes in 2028
+
+A statutory cooling-off period for new freehold homes is coming, but not yet. The Homeowner Protection Act, 2024 added a **10-day** right to rescind to the New Home Construction Licensing Act, 2017 for eligible new freehold homes. It was due to start on January 1, 2027. **O. Reg. 343/26 postponed it to January 1, 2028.**
+
+- It applies only to agreements signed **on or after January 1, 2028**. An agreement signed before then gets no statutory cooling-off period, even if it closes after that date.
+- It does **not** apply to a home on a parcel of tied land (POTL) for a common elements condominium, a home on a vacant land condominium unit, or a construction contract.
+- Once it is in force, a buyer who rescinds inside the 10 days gets the money paid back, with interest and without penalty.
+
+Until then, the answer at the top of this page stands: sign today and you are bound today.
 
 ## What to do instead of relying on a cooling-off period
 

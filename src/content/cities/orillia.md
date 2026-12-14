@@ -4,8 +4,7 @@ region: Simcoe County
 shortAnswer: >-
   New freehold low-rise in Orillia currently runs roughly $489,000 to $590,000 across
   detached homes, townhomes and semis. Supply is thin. Active builders include Oakleigh,
-  Kingsmen Group. The Ontario HST rebate window closes March 31, 2027 on the signing
-  date.
+  Kingsmen Group. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Orillia
   - West Ridge

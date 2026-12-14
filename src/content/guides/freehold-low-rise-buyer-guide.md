@@ -7,12 +7,16 @@ shortAnswer: >-
   building outright, maintain everything yourself, and close once rather than twice.
 order: 4
 readMinutes: 10
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Condominium Authority of Ontario
     url: https://www.condoauthorityontario.ca/
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
+  - label: Ontario e-Laws, O. Reg. 343/26
+    url: https://www.ontario.ca/laws/regulation/r26343
+  - label: Ontario e-Laws, O. Reg. 290/26
+    url: https://www.ontario.ca/laws/regulation/r26290
 relatedFaq:
   - what-is-a-freehold-townhome
   - condo-vs-freehold-cooling-off
@@ -49,7 +53,7 @@ Everything is also yours to maintain: roof, windows, cladding, furnace, driveway
 
 ## Where low-rise loses
 
-**No cooling-off period.** This is the big one. Condominium buyers get a 10-day statutory rescission right. Freehold buyers get **none**, the agreement binds on acceptance. [Why the difference](/faq/condo-vs-freehold-cooling-off).
+**No cooling-off period.** This is the big one. Condominium buyers get a 10-day statutory rescission right. Freehold buyers get **none**, the agreement binds on acceptance. A 10-day period for eligible new freehold homes is scheduled for January 1, 2028, and it will not apply to agreements signed before then. [Why the difference](/faq/condo-vs-freehold-cooling-off).
 
 So a condo buyer can sign Saturday and have a lawyer review Monday. You cannot. [Reverse the order](/faq/lawyer-review-agreement-pre-construction).
 
@@ -65,7 +69,7 @@ So a condo buyer can sign Saturday and have a lawyer review Monday. You cannot. 
 
 Many newer low-rise communities are **POTL**, your freehold lot is tied to a small common elements condominium corporation maintaining private laneways, visitor parking or a park block. Expect roughly $75 to $250 a month, far less than a condo fee.
 
-It also has a legal consequence worth knowing: because the purchase includes an interest in a common elements condominium corporation, a rescission right **may** be engaged where that interest comes from the declarant. If your agreement mentions a POTL, ask your lawyer **immediately**, it may be the only exit a low-rise buyer ever gets. [More](/faq/potl-common-elements-condo-fees).
+It also has a legal consequence worth knowing: because the purchase includes an interest in a common elements condominium corporation, a rescission right **may** be engaged where that interest comes from the declarant. POTL homes are also excluded from the freehold cooling-off period scheduled for 2028. If your agreement mentions a POTL, ask your lawyer **immediately**, it may be the only exit a low-rise buyer ever gets. [More](/faq/potl-common-elements-condo-fees).
 
 ## Choosing between the types
 

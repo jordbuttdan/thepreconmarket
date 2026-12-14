@@ -11,12 +11,16 @@ shortAnswer: >-
   There is no cooling-off period on freehold.
 category: buying-process
 order: 4
-updated: 2026-11-25
+updated: 2026-12-14
 sources:
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
   - label: Real Estate Council of Ontario
     url: https://www.reco.on.ca/
+  - label: Tarion, claim forms and timelines
+    url: https://www.tarion.com/claim-forms-timelines
+  - label: Tarion, deposit protection questions and answers
+    url: https://www.tarion.com/node/66087
 related:
   - what-is-platinum-access-pre-construction
   - cooling-off-period-freehold-ontario
@@ -50,7 +54,7 @@ This is the irreversible moment. On freehold there is **[no cooling-off period](
 
 - **Deposit instalments** on the contractual dates. Missing one is a default.
 - **Mortgage pre-qualification letter** to the builder, often within 15 to 30 days.
-- **Confirm Tarion registration**, freehold buyers are expected to register within 45 days of signing, and it affects your deposit protection. Call Tarion; do not assume. [More](/faq/is-my-deposit-protected-freehold-ontario).
+- **Register with Tarion**, mandatory within 45 days of signing for freehold agreements signed on or after April 1, 2026. It is free and online, your lawyer or agent can do it, and it affects your deposit protection. Do not assume the builder did it. [More](/faq/is-my-deposit-protected-freehold-ontario).
 - **Décor appointment.** You select finishes and order upgrades, paid separately. [Are upgrades worth it](/faq/builder-upgrades-worth-it).
 
 ## The build
@@ -69,7 +73,7 @@ Through this period: keep your lender updated annually, avoid new debt, and leav
 
 ## After closing
 
-Diarise your **30-day** and **year-end** Tarion forms immediately. Missing those windows forfeits warranty claims. [Coverage](/faq/tarion-warranty-coverage-new-home).
+Diarise your three first-year Tarion forms immediately, counted from the date of possession: **Initial** (submitted on day 41), **Mid-Year** (day 42 to 183) and **Year-End** (day 183 to 365). Missing those windows forfeits warranty claims. [Coverage](/faq/tarion-warranty-coverage-new-home).
 
 Expect [grading, sodding and the driveway](/faq/grading-sodding-driveway-timeline) to be finished after you move in, sometimes a season or two later.
 

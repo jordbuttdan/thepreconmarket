@@ -57,11 +57,12 @@ projectFaq:
       set by the builder and change between phases.
   - q: "Does Five Oaks qualify for the Ontario HST rebate?"
     a: >-
-      Five Oaks can qualify. The Ontario Enhanced New Housing Rebate applies to agreements signed
-      between April 1, 2026 and March 31, 2027, pays up to $80,000 of the provincial HST and has no
+      [[enhr-open: Five Oaks can qualify. The Ontario Enhanced New Housing Rebate applies to agreements signed
+      between April 1, 2026 and {{ENHR_DEADLINE}}, pays up to $80,000 of the provincial HST and has no
       first-time buyer test. At $799,106 the Ontario rebate is worth about $63,928, and a first-time
       buyer could add roughly $39,955 federally. The home must be the primary residence of the buyer
-      or a relation, and eligibility is determined by CRA.
+      or a relation, and eligibility is determined by CRA.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Five Oaks now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Where is Five Oaks located?"
     a: >-
       Five Oaks is at 1303 Dundas Street West in Rural Oakville, Oakville, Ontario.

@@ -10,6 +10,7 @@
  * project, and `breadcrumbs` on anything nested.
  */
 import { SITE, BROKER } from '../../config/site';
+import { closedAtBuild, toText } from '../../lib/timeSensitive';
 
 interface Breadcrumb {
   name: string;
@@ -89,104 +90,119 @@ const agentNode = {
   ],
 };
 
-const graph: Record<string, unknown>[] = [agentNode];
+/**
+ * Built once per state of the ENHR window, because FAQ answers and article
+ * descriptions can carry time-sensitive copy (src/lib/timeSensitive.ts). The
+ * page ships the state at build time; if the window is still open, the
+ * closed-window graph rides along and Base.astro swaps it in after the
+ * deadline.
+ */
+function buildGraph(closed: boolean) {
+  const txt = (s: string) => toText(s, closed);
+  const graph: Record<string, unknown>[] = [agentNode];
 
-if (isHome) {
-  graph.push({
-    '@type': 'WebSite',
-    '@id': abs('/#website'),
-    url: SITE.url,
-    name: SITE.name,
-    description: SITE.description,
-    publisher: { '@id': abs('/#broker') },
-    inLanguage: 'en-CA',
-  });
+  if (isHome) {
+    graph.push({
+      '@type': 'WebSite',
+      '@id': abs('/#website'),
+      url: SITE.url,
+      name: SITE.name,
+      description: SITE.description,
+      publisher: { '@id': abs('/#broker') },
+      inLanguage: 'en-CA',
+    });
+  }
+
+  if (person) {
+    graph.push({
+      '@type': 'ProfilePage',
+      '@id': new URL(Astro.url.pathname, SITE.url).href + '#profile',
+      name: pageTitle,
+      mainEntity: { '@id': abs('/#broker') },
+      inLanguage: 'en-CA',
+    });
+  }
+
+  if (faq?.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': new URL(Astro.url.pathname, SITE.url).href + '#faq',
+      mainEntity: faq.map((f) => ({
+        '@type': 'Question',
+        name: txt(f.question),
+        acceptedAnswer: { '@type': 'Answer', text: txt(f.answer) },
+      })),
+    });
+  }
+
+  if (article) {
+    graph.push({
+      '@type': 'Article',
+      '@id': new URL(Astro.url.pathname, SITE.url).href + '#article',
+      headline: txt(article.headline),
+      description: txt(article.description),
+      datePublished: (article.datePublished ?? article.dateModified).toISOString(),
+      dateModified: article.dateModified.toISOString(),
+      author: { '@id': abs('/#broker') },
+      publisher: { '@id': abs('/#broker') },
+      inLanguage: 'en-CA',
+      isAccessibleForFree: true,
+    });
+  }
+
+  if (place) {
+    graph.push({
+      '@type': 'Residence',
+      '@id': new URL(Astro.url.pathname, SITE.url).href + '#project',
+      name: place.name,
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: place.intersection,
+        addressLocality: place.city,
+        addressRegion: 'ON',
+        addressCountry: 'CA',
+      },
+      ...(place.lat != null && place.lng != null
+        ? { geo: { '@type': 'GeoCoordinates', latitude: place.lat, longitude: place.lng } }
+        : {}),
+      ...(place.priceFrom != null
+        ? {
+            offers: {
+              '@type': 'AggregateOffer',
+              priceCurrency: 'CAD',
+              lowPrice: place.priceFrom,
+              ...(place.priceTo != null ? { highPrice: place.priceTo } : {}),
+              availability: 'https://schema.org/PreOrder',
+              offeredBy: { '@id': abs('/#broker') },
+            },
+          }
+        : {}),
+    });
+  }
+
+  if (breadcrumbs?.length) {
+    graph.push({
+      '@type': 'BreadcrumbList',
+      itemListElement: breadcrumbs.map((b, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: b.name,
+        item: abs(b.href),
+      })),
+    });
+  }
+
+  return { '@context': 'https://schema.org', '@graph': graph };
 }
 
-if (person) {
-  graph.push({
-    '@type': 'ProfilePage',
-    '@id': new URL(Astro.url.pathname, SITE.url).href + '#profile',
-    name: pageTitle,
-    mainEntity: { '@id': abs('/#broker') },
-    inLanguage: 'en-CA',
-  });
-}
-
-if (faq?.length) {
-  graph.push({
-    '@type': 'FAQPage',
-    '@id': new URL(Astro.url.pathname, SITE.url).href + '#faq',
-    mainEntity: faq.map((f) => ({
-      '@type': 'Question',
-      name: f.question,
-      acceptedAnswer: { '@type': 'Answer', text: f.answer },
-    })),
-  });
-}
-
-if (article) {
-  graph.push({
-    '@type': 'Article',
-    '@id': new URL(Astro.url.pathname, SITE.url).href + '#article',
-    headline: article.headline,
-    description: article.description,
-    datePublished: (article.datePublished ?? article.dateModified).toISOString(),
-    dateModified: article.dateModified.toISOString(),
-    author: { '@id': abs('/#broker') },
-    publisher: { '@id': abs('/#broker') },
-    inLanguage: 'en-CA',
-    isAccessibleForFree: true,
-  });
-}
-
-if (place) {
-  graph.push({
-    '@type': 'Residence',
-    '@id': new URL(Astro.url.pathname, SITE.url).href + '#project',
-    name: place.name,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: place.intersection,
-      addressLocality: place.city,
-      addressRegion: 'ON',
-      addressCountry: 'CA',
-    },
-    ...(place.lat != null && place.lng != null
-      ? { geo: { '@type': 'GeoCoordinates', latitude: place.lat, longitude: place.lng } }
-      : {}),
-    ...(place.priceFrom != null
-      ? {
-          offers: {
-            '@type': 'AggregateOffer',
-            priceCurrency: 'CAD',
-            lowPrice: place.priceFrom,
-            ...(place.priceTo != null ? { highPrice: place.priceTo } : {}),
-            availability: 'https://schema.org/PreOrder',
-            offeredBy: { '@id': abs('/#broker') },
-          },
-        }
-      : {}),
-  });
-}
-
-if (breadcrumbs?.length) {
-  graph.push({
-    '@type': 'BreadcrumbList',
-    itemListElement: breadcrumbs.map((b, i) => ({
-      '@type': 'ListItem',
-      position: i + 1,
-      name: b.name,
-      item: abs(b.href),
-    })),
-  });
-}
-
-const jsonLd = { '@context': 'https://schema.org', '@graph': graph };
+const enhrClosed = closedAtBuild();
+const jsonLd = JSON.stringify(buildGraph(enhrClosed));
+const jsonLdWhenClosed = enhrClosed ? null : JSON.stringify(buildGraph(true));
 ---
 
-<script
-  type="application/ld+json"
-  is:inline
-  set:html={JSON.stringify(jsonLd)}
-/>
+<script id="ld-json" type="application/ld+json" is:inline set:html={jsonLd} />
+{
+  jsonLdWhenClosed && jsonLdWhenClosed !== jsonLd && (
+    <script id="ld-json-enhr-closed" type="application/json" is:inline set:html={jsonLdWhenClosed} />
+  )
+}

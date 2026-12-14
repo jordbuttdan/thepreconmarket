@@ -72,11 +72,12 @@ projectFaq:
       before you rely on it either way.
   - q: "Does Walnut Creek qualify for the Ontario HST rebate?"
     a: >-
-      An agreement signed at Walnut Creek between April 1, 2026 and March 31, 2027 can qualify for
+      [[enhr-open: An agreement signed at Walnut Creek between April 1, 2026 and {{ENHR_DEADLINE}} can qualify for
       the Ontario Enhanced New Housing Rebate, which at these prices is worth up to 8% of the price.
       Because prices are quoted net of HST, the builder is likely counting on receiving that rebate.
       A buyer who does not qualify, for example an investor, may owe it back on closing. The home
-      must be the primary residence of the buyer or a relation, and CRA determines eligibility.
+      must be the primary residence of the buyer or a relation, and CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Walnut Creek now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "When is occupancy at Walnut Creek?"
     a: >-
       First closings at Walnut Creek are tentatively set for September 2028. Builder closing dates
@@ -110,7 +111,7 @@ The back-to-back townhomes ask **$5,000 on signing and $5,000 every 30 days afte
 
 ## Timing and the rebate
 
-The Ontario rebate applies only to agreements signed by **March 31, 2027**, and it runs on the signing date, not the closing date. First closings at Walnut Creek are tentatively set for September 2028. [The deadline](/faq/hst-rebate-deadline-march-2027).
+[[enhr-open: The Ontario rebate applies only to agreements signed by **{{ENHR_DEADLINE}}**, and it runs on the signing date, not the closing date.]][[enhr-closed: The Ontario enhanced rebate applied only to agreements signed by **{{ENHR_DEADLINE}}**. That window has closed, so a new agreement here does not get it.]] First closings at Walnut Creek are tentatively set for September 2028. [The deadline](/faq/hst-rebate-deadline-march-2027).
 
 ## Location
 

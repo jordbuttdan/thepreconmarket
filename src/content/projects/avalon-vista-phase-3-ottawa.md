@@ -58,9 +58,10 @@ projectFaq:
       agreement before you sign.
   - q: "Does Avalon Vista Homes Phase 3 qualify for the Ontario HST rebate?"
     a: >-
-      It can. The Ontario enhanced rebate is 8% on homes up to $1,000,000, for agreements signed
-      between April 1, 2026 and March 31, 2027 on a primary residence. The listing does not say
-      whether prices include it, so ask which way the price is stated. CRA determines eligibility.
+      [[enhr-open: It can. The Ontario enhanced rebate is 8% on homes up to $1,000,000, for agreements signed
+      between April 1, 2026 and {{ENHR_DEADLINE}} on a primary residence. The listing does not say
+      whether prices include it, so ask which way the price is stated. CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Avalon Vista Homes Phase 3 now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Who is building Avalon Vista Homes Phase 3?"
     a: >-
       Avalon Vista Homes Phase 3 is being built by Minto in Orléans, Ottawa.
@@ -104,6 +105,6 @@ The Avenue Townhome deposit is **$50,000 in six payments over 150 days**. Tarion
 
 ## The rebate
 
-The Ontario enhanced HST rebate is **8% on homes up to $1,000,000**, for agreements signed between April 1, 2026 and March 31, 2027. The listing does not say whether the prices above include it. [What a net-of-rebate price means](/faq/price-net-of-hst-rebate-meaning).
+[[enhr-open: The Ontario enhanced HST rebate is **8% on homes up to $1,000,000**, for agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}.]][[enhr-closed: The Ontario enhanced HST rebate, **8% on homes up to $1,000,000**, applied only to agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}. That window has closed, so a new agreement here does not get it.]] The listing does not say whether the prices above include it. [What a net-of-rebate price means](/faq/price-net-of-hst-rebate-meaning).
 
 Details on this page come from the project's listing as reported by Red Bricks, as of December 2, 2026.

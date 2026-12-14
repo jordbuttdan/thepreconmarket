@@ -4,8 +4,7 @@ region: York Region
 shortAnswer: >-
   New freehold low-rise in Markham currently runs roughly $676,000 to $2,530,000 across
   detached homes, townhomes and semis. Supply is very strong. Active builders include
-  Arista Homes, DECO Homes, OPUS Homes. The Ontario HST rebate window closes March 31,
-  2027 on the signing date.
+  Arista Homes, DECO Homes, OPUS Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Angus Glen
   - Cornell

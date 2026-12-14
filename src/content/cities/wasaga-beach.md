@@ -4,8 +4,7 @@ region: Simcoe County
 shortAnswer: >-
   New freehold low-rise in Wasaga Beach currently runs roughly $434,000 to $1,074,000
   across detached homes, townhomes and semis. Supply is strong. Active builders include
-  Stonebridge Building Group, Fernbrook Homes, Zancor Homes. The Ontario HST rebate
-  window closes March 31, 2027 on the signing date.
+  Stonebridge Building Group, Fernbrook Homes, Zancor Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Wasaga Beach
   - River's Edge

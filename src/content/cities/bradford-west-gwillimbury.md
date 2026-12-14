@@ -4,8 +4,7 @@ region: Simcoe County
 shortAnswer: >-
   New freehold low-rise in Bradford West Gwillimbury currently runs roughly $864,000 to
   $1,483,000 across detached homes, townhomes and semis. Supply is moderate. Active
-  builders include Great Gulf, Bayview Wellington Homes, Sundance Homes. The Ontario HST
-  rebate window closes March 31, 2027 on the signing date.
+  builders include Great Gulf, Bayview Wellington Homes, Sundance Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Bradford
   - Bond Head

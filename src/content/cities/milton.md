@@ -4,8 +4,7 @@ region: Halton Region
 shortAnswer: >-
   New freehold low-rise in Milton currently runs roughly $658,000 to $1,782,000 across
   detached homes, townhomes and semis. Supply is strong. Active builders include Mattamy
-  Homes, Branthaven Homes, Trinity Point Developments. The Ontario HST rebate window
-  closes March 31, 2027 on the signing date.
+  Homes, Branthaven Homes, Trinity Point Developments. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Hawthorne Village
   - Ford

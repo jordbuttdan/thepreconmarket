@@ -7,10 +7,12 @@ shortAnswer: >-
   20% deposit on a $1.2 million home therefore leaves a substantial uninsured balance.
 category: deposits-and-financing
 order: 2
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
+  - label: Tarion, deposit protection Q&A (notice of purchase within 45 days)
+    url: https://www.tarion.com/node/66087
 related:
   - typical-deposit-structure-pre-construction-ontario
   - builder-cancels-project-ontario
@@ -49,9 +51,11 @@ Condominium deposits get trust protections under the Condominium Act in addition
 
 ## The 45-day registration requirement
 
-Freehold purchasers are expected to **register the purchase with Tarion within 45 days of signing**, and missing that window is described as reducing deposit protection, potentially to a prorated share of a limited fund rather than the full amount.
+For freehold agreements signed on or after **April 1, 2026**, registration is mandatory: you must **notify Tarion of your purchase within 45 days of signing**. It is free, it is done online, and your lawyer or real estate agent can submit it for you.
 
-Reporting on exactly when this requirement took effect has been inconsistent, so do not rely on a date from any website, this one included. Within a week or two of signing, **call Tarion and confirm your purchase is registered**, and ask your lawyer to confirm it too. Do not assume the builder did it.
+Tarion deferred the effect on deposit coverage to **January 1, 2027**. From then on, buyers who registered on time qualify for the full protection in the table above. Buyers who register late, or not at all, fall under a **separate fund capped at $15 million a year**. If claims against that fund in a year exceed $15 million, each claimant gets a proportional share rather than the full amount.
+
+The notice is yours to give, not the builder's. Do it in the first week or two after signing, keep the confirmation, and ask your lawyer to check it went in.
 
 It is the cheapest protective step in the entire transaction and it protects the largest sum you have at risk.
 

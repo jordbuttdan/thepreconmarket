@@ -4,8 +4,7 @@ region: Niagara Region
 shortAnswer: >-
   New freehold low-rise in St. Catharines currently runs roughly $329,000 to $825,000
   across detached homes, townhomes and semis. Supply is moderate. Active builders
-  include Phelps Homes, Dunsire Developments, Sphere Developments. The Ontario HST
-  rebate window closes March 31, 2027 on the signing date.
+  include Phelps Homes, Dunsire Developments, Sphere Developments. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - St. Catharines
   - Port Dalhousie

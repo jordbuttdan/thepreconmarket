@@ -64,9 +64,10 @@ projectFaq:
       the agreement.
   - q: "Does Cadence qualify for the Ontario HST rebate?"
     a: >-
-      The listed prices already include the Ontario enhanced HST rebate, assigned to the builder.
-      It applies to agreements signed by March 31, 2027 where the home is a primary residence. A
-      buyer who does not qualify should expect to pay it back at closing. CRA determines eligibility.
+      [[enhr-open: The listed prices already include the Ontario enhanced HST rebate, assigned to the builder.
+      It applies to agreements signed by {{ENHR_DEADLINE}} where the home is a primary residence. A
+      buyer who does not qualify should expect to pay it back at closing. CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Cadence now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Who is building Cadence?"
     a: >-
       Cadence is built by Fusion Homes, which broke ground in September 2026.

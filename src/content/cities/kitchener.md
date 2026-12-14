@@ -4,8 +4,7 @@ region: Region of Waterloo
 shortAnswer: >-
   New freehold low-rise in Kitchener currently runs roughly $400,000 to $920,000 across
   detached homes, townhomes and semis. Supply is strong. Active builders include Mattamy
-  Homes, Activa Group, Tofino Builders. The Ontario HST rebate window closes March 31,
-  2027 on the signing date.
+  Homes, Activa Group, Tofino Builders. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Doon South
   - Huron Park

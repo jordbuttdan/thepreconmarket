@@ -4,8 +4,7 @@ region: Peel Region
 shortAnswer: >-
   New freehold low-rise in Caledon currently runs roughly $699,000 to $2,250,000 across
   detached homes, townhomes and semis. Supply is strong. Active builders include Solmar
-  Development Corp, Laurier Homes, Yorkwood Homes. The Ontario HST rebate window closes
-  March 31, 2027 on the signing date.
+  Development Corp, Laurier Homes, Yorkwood Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Caledon East
   - Southfields

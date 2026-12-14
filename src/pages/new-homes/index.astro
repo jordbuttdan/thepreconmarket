@@ -1,4 +1,5 @@
 ---
+import EnhrWindow from '../../components/EnhrWindow.astro';
 import { longDate } from '../../lib/dates';
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -76,8 +77,9 @@ const latest = new Date(
         A $600,000 townhome in Whitby receives the <span class="text-ink">full 8%</span> Ontario
         rebate plus the full federal rebate. A $1.9M detached home in King Township receives
         {' '}<span class="figure">$24,000</span> and nothing federally. Same programs, completely
-        different outcomes, and the Ontario window closes
-        {' '}<span class="figure">{longDate(ON_ENHR.WINDOW_CLOSES)}</span> on the signing date.
+        different outcomes,<EnhrWindow><Fragment slot="open"> and the Ontario window closes
+        {' '}<span class="figure">{longDate(ON_ENHR.WINDOW_CLOSES)}</span> on the signing date.</Fragment><Fragment slot="closed"> and the Ontario enhanced rebate window closed on
+        {' '}<span class="figure">{longDate(ON_ENHR.WINDOW_CLOSES)}</span>.</Fragment></EnhrWindow>
         {' '}<a href="/hst-rebate" class="text-accent underline underline-offset-2">How the rebates work</a>.
       </p>
     </div>

@@ -60,10 +60,11 @@ projectFaq:
       house. No POTL or common elements fee is listed, but confirm it in the agreement.
   - q: "Does YT on Fourth qualify for the Ontario HST rebate?"
     a: >-
-      The Ontario enhanced rebate is 8% up to $1,000,000, a flat $80,000 from $1,000,000 to
+      [[enhr-open: The Ontario enhanced rebate is 8% up to $1,000,000, a flat $80,000 from $1,000,000 to
       $1,500,000, and it tapers to zero at $1,850,000, for agreements signed between April 1, 2026
-      and March 31, 2027 on a primary residence. Here the listed prices already include it, so a buyer
-      who does not qualify should expect to pay it back at closing. CRA determines eligibility.
+      and {{ENHR_DEADLINE}} on a primary residence. Here the listed prices already include it, so a buyer
+      who does not qualify should expect to pay it back at closing. CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at YT on Fourth now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Who is building YT on Fourth?"
     a: >-
       YT on Fourth is being built by York Trafalgar Homes in Milton.

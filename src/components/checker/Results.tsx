@@ -1,4 +1,5 @@
 import { longDate } from '../../lib/dates';
+import { ENHR_SIGNING_DEADLINE, ENHR_SIGNING_OPENS, formatDeadline } from '../../config/deadlines';
 import { useEffect, useMemo, useState } from 'react';
 import {
   assessRebates,
@@ -27,7 +28,7 @@ const FLAG_COPY: Record<RiskFlag, string> = {
   'outside-fthb-window':
     "Your signing date falls outside the federal first-time-buyer rebate window (agreements signed on or after March 20, 2025 and before January 1, 2031).",
   'outside-on-enhanced-window':
-    'Your signing date falls outside the Ontario ENHR window (April 1, 2026 – March 31, 2027), so the standard Ontario rebate (max $24,000) applies instead of the enhanced one (max $80,000). Note that for assignment purchases, CRA requires BOTH the original agreement and the assignment agreement to fall inside that window, and an older agreement amended or re-signed to land inside it is deemed to have been signed before it.',
+    `Your signing date falls outside the Ontario ENHR window (${formatDeadline(ENHR_SIGNING_OPENS)} – ${formatDeadline(ENHR_SIGNING_DEADLINE)}), so the standard Ontario rebate (max $24,000) applies instead of the enhanced one (max $80,000). Note that for assignment purchases, CRA requires BOTH the original agreement and the assignment agreement to fall inside that window, and an older agreement amended or re-signed to land inside it is deemed to have been signed before it.`,
   'enhr-phase-out':
     'Your price sits in the ENHR partial band between $1,500,000 and $1,850,000, where the provincial rebate tapers from $80,000 down toward $24,000. The exact figure in this band comes from the regulations rather than a published table, treat the number above as an approximation and have it confirmed.',
   'enhr-price-cap':

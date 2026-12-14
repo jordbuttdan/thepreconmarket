@@ -38,7 +38,7 @@ Even with no active communities, the programs are worth understanding before you
 
 The [Ontario Enhanced New Housing Rebate](/faq/ontario-enhanced-new-housing-rebate) pays the 8% provincial portion of HST up to **$80,000** on a new home, and it has **no first-time buyer test**. The [federal first-time buyer GST rebate](/faq/first-time-home-buyers-gst-rebate) adds up to **$50,000** on top for those who qualify. Both require a new build, and both require the home to be your primary residence.
 
-The Ontario window closes **March 31, 2027**, and it is the signing date that counts, not the closing date. [The deadline](/faq/hst-rebate-deadline-march-2027).
+[[enhr-open: The Ontario window closes **{{ENHR_DEADLINE}}**, and it is the signing date that counts, not the closing date.]][[enhr-closed: The Ontario enhanced rebate window closed on **{{ENHR_DEADLINE}}**, so a new agreement signed now does not get it.]] [The deadline](/faq/hst-rebate-deadline-march-2027).
 
 ## Land transfer tax
 

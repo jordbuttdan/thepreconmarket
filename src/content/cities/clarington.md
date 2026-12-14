@@ -4,8 +4,7 @@ region: Durham Region
 shortAnswer: >-
   New freehold low-rise in Clarington currently runs roughly $599,000 to $1,280,000
   across detached homes, townhomes and semis. Supply is strong. Active builders include
-  Brookfield Residential, Minto, Lindvest. The Ontario HST rebate window closes March
-  31, 2027 on the signing date.
+  Brookfield Residential, Minto, Lindvest. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Bowmanville
   - Courtice

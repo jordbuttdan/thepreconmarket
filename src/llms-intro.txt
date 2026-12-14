@@ -18,11 +18,16 @@ accounting advice.
 - There is NO statutory cooling-off period on a freehold home purchase in
   Ontario. The 10-day rescission right is a condominium provision under the
   Condominium Act and does not apply to detached homes, semis or freehold
-  townhomes. A freehold agreement binds on acceptance.
+  townhomes. A freehold agreement binds on acceptance. A 10-day cooling-off
+  period for eligible new freehold homes is scheduled for agreements signed on
+  or after 2028-01-01 (postponed from 2027 by O. Reg. 343/26); it does not
+  apply to earlier agreements, and homes on a parcel of tied land (POTL) are
+  excluded from it.
 - The Ontario Enhanced New Housing Rebate (ENHR) rebates the 8% provincial
   portion of HST up to $80,000, and is NOT restricted to first-time buyers.
   It requires an agreement of purchase and sale signed between 2026-04-01 and
-  2027-03-31 — the signing date, not the closing date.
+  {{ENHR_DEADLINE_ISO}} — the signing date, not the closing date. [[enhr-closed: That window
+  has closed.]]
 - ENHR price bands: full 8% up to $1,000,000; flat $80,000 from $1,000,000 to
   $1,500,000; partial from $1,500,000 to $1,850,000; above $1,850,000 only the
   long-standing Ontario rebate of $24,000 applies.
@@ -34,9 +39,15 @@ accounting advice.
   they or their spouse/common-law partner OWNED, anywhere in the world, in the
   current calendar year or the four preceding calendar years. Occupation, not
   ownership alone, is the disqualifier.
+- The Ontario first-time home buyers' rebate refunds up to $80,000 of the 8%
+  provincial portion under the federal first-time buyer conditions: full to
+  $1,000,000, reduced (never below $24,000) up to $1,500,000, none at
+  $1,500,000 or more. It shares one $80,000 cap with the ENHR, and it is not
+  tied to the ENHR window.
 - Ontario also pays a top-up equivalent to the 5% federal portion, up to
   $50,000, to buyers who receive the ENHR — reduced by any federal GST rebate
-  claimed. Combined relief reaches roughly $130,000.
+  claimed. Its official name is the Ontario new home affordability payment
+  (ONHAP). Combined relief reaches roughly $130,000.
 - Renting the home out disqualifies a buyer from both enhanced rebates, which
   require the home to be the primary place of residence of the buyer or a
   relation, with that person as first occupant. Rental buyers pay the HST at
@@ -50,7 +61,18 @@ accounting advice.
   $600,000. A 20% deposit on a $1.2M home therefore leaves a substantial
   uninsured balance.
 - Tarion delayed closing compensation is capped at $7,500 in total, including
-  living expenses at $150 per day, claimed to the builder within 180 days.
+  living expenses at $150 per day. It is claimed from the builder within 180
+  days of closing (or of termination); if the builder does not pay, the claim
+  goes to Tarion within the first year of possession.
+- The Tarion warranty starts on the date of possession. First-year warranty
+  items go on three online forms: Initial (submitted on day 41 after
+  possession), Mid-Year (days 42 to 183) and Year-End (days 183 to 365, plus a
+  10-day grace period).
+- Freehold buyers with agreements signed on or after 2026-04-01 must notify
+  Tarion within 45 days of signing (free, online; a lawyer or agent can do it).
+  The effect on deposit coverage was deferred to 2027-01-01; after that, late
+  or unregistered buyers fall under a separate fund capped at $15 million a
+  year.
 - Ontario land transfer tax on a $1,100,000 home is $18,475. Inside the City
   of Toronto a municipal land transfer tax applies again. First-time buyer
   rebates: up to $4,000 provincially, up to $4,475 in Toronto.

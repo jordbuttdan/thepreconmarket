@@ -50,11 +50,12 @@ projectFaq:
       corner rather than as DECO's release.
   - q: "Does Kleinburg by DECO Homes qualify for the Ontario HST rebate?"
     a: >-
-      An agreement signed here can qualify if it is signed inside the window. The Ontario
+      [[enhr-open: An agreement signed here can qualify if it is signed inside the window. The Ontario
       Enhanced New Housing Rebate covers agreements signed between April 1, 2026 and March 31,
       2027, pays up to $80,000 of the provincial HST and has no first-time buyer test. If the
-      community launches after March 31, 2027, that rebate would not apply. The home must be the
-      primary residence of the buyer or a relation, and CRA determines eligibility.
+      community launches after {{ENHR_DEADLINE}}, that rebate would not apply. The home must be the
+      primary residence of the buyer or a relation, and CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Kleinburg by DECO Homes now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
 relatedFaq:
   - cooling-off-period-freehold-ontario
   - hst-rebate-deadline-march-2027
@@ -76,7 +77,7 @@ Two things in the staff reports are worth knowing before you buy here. Highway 2
 
 ## Timing and the rebate
 
-The Ontario rebate of up to $80,000 applies only to agreements signed by **March 31, 2027**, and it runs on the signing date. With no launch date announced, it is not yet clear whether this community will release inside that window. If it matters to your numbers, that is the first question to ask when the price list comes out. [The deadline](/faq/hst-rebate-deadline-march-2027).
+[[enhr-open: The Ontario rebate of up to $80,000 applies only to agreements signed by **{{ENHR_DEADLINE}}**, and it runs on the signing date.]][[enhr-closed: The Ontario rebate of up to $80,000 applied only to agreements signed by **{{ENHR_DEADLINE}}**. That window has closed, so a new agreement here does not get it.]] [[enhr-open: With no launch date announced, it is not yet clear whether this community will release inside that window.]] [[enhr-open: If it matters to your numbers, that is the first question to ask when the price list comes out.]] [The deadline](/faq/hst-rebate-deadline-march-2027).
 
 ## Location
 

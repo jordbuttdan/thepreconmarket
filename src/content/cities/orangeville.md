@@ -4,8 +4,7 @@ region: Dufferin County
 shortAnswer: >-
   New freehold low-rise in Orangeville currently runs roughly $724,000 to $1,400,000
   across detached homes, townhomes and semis. Supply is thin. Active builders include
-  Great Gulf, Trolleybus Urban Development, Saberwood Homes. The Ontario HST rebate
-  window closes March 31, 2027 on the signing date.
+  Great Gulf, Trolleybus Urban Development, Saberwood Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Orangeville
   - Montgomery Village

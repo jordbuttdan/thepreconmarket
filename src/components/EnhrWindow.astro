@@ -1,0 +1,23 @@
+---
+/**
+ * Copy for .astro pages that depends on the ENHR signing window. Fill the
+ * `open` slot with what to say while the window is open and the `closed` slot
+ * with what to say from the day after the deadline (Toronto time). Either
+ * may be left out. See src/config/deadlines.ts.
+ *
+ *   <EnhrWindow as="p" class="mt-3">
+ *     <Fragment slot="open">Sign by {deadline} to qualify.</Fragment>
+ *     <Fragment slot="closed">That window has closed.</Fragment>
+ *   </EnhrWindow>
+ */
+interface Props {
+  /** Element to wrap each variant in: 'span' for inline copy, or a block tag. */
+  as?: string;
+  class?: string;
+}
+
+const { as: Tag = 'span', class: className } = Astro.props;
+---
+
+{Astro.slots.has('open') && <Tag class={className} data-ts="enhr-open"><slot name="open" /></Tag>}
+{Astro.slots.has('closed') && <Tag class={className} data-ts="enhr-closed"><slot name="closed" /></Tag>}

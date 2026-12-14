@@ -59,11 +59,12 @@ projectFaq:
       Two further structures by product. Terms are set by the builder and change between phases.
   - q: "Does Oakpointe in Upper Joshua Creek Phase 2 qualify for the Ontario HST rebate?"
     a: >-
-      Oakpointe in Upper Joshua Creek Phase 2 can qualify. The Ontario Enhanced New Housing Rebate
-      covers agreements signed between April 1, 2026 and March 31, 2027, pays up to $80,000 of the
+      [[enhr-open: Oakpointe in Upper Joshua Creek Phase 2 can qualify. The Ontario Enhanced New Housing Rebate
+      covers agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, pays up to $80,000 of the
       provincial HST and has no first-time buyer test. At $906,186 the Ontario rebate is worth about
       $72,494, and a first-time buyer could add roughly $45,309 federally. The home must be the
-      primary residence of the buyer or a relation, and CRA determines eligibility.
+      primary residence of the buyer or a relation, and CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Oakpointe in Upper Joshua Creek Phase 2 now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Where is Oakpointe in Upper Joshua Creek Phase 2 located?"
     a: >-
       Oakpointe in Upper Joshua Creek Phase 2 is at 1019 Dundas Street East in Rural Oakville,

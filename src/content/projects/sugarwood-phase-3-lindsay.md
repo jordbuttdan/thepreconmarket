@@ -66,9 +66,10 @@ projectFaq:
       builder about remaining lots or a next release before planning around a model.
   - q: "Does Sugarwood Phase 3 qualify for the Ontario HST rebate?"
     a: >-
-      It can, for agreements signed between April 1, 2026 and March 31, 2027, where the home is the
+      [[enhr-open: It can, for agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, where the home is the
       primary residence of the buyer or a relation. At these prices the Ontario rebate is roughly
-      $39,000 to $47,000. CRA determines eligibility.
+      $39,000 to $47,000. CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Sugarwood Phase 3 now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Where is Sugarwood?"
     a: >-
       Sugarwood is at 230 Colborne Street West on the west side of Lindsay, in the City of Kawartha

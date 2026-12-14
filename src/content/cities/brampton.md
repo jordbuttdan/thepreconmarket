@@ -4,8 +4,7 @@ region: Peel Region
 shortAnswer: >-
   New freehold low-rise in Brampton currently runs roughly $397,000 to $1,810,000 across
   detached homes, townhomes and semis. Supply is strong. Active builders include DiGreen
-  Homes, Rosehaven Homes, Regal Crest Homes. The Ontario HST rebate window closes March
-  31, 2027 on the signing date.
+  Homes, Rosehaven Homes, Regal Crest Homes. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Mayfield Village
   - Castlemore

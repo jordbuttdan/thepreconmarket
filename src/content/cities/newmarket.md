@@ -4,8 +4,7 @@ region: York Region
 shortAnswer: >-
   New freehold low-rise in Newmarket currently runs roughly $610,000 to $899,000 across
   detached homes, townhomes and semis. Supply is thin. Active builders include Sundial
-  Homes, Andrin Homes, Briarwood Development Group. The Ontario HST rebate window closes
-  March 31, 2027 on the signing date.
+  Homes, Andrin Homes, Briarwood Development Group. [[enhr-open: The Ontario HST rebate window closes {{ENHR_DEADLINE}} on the signing date.]][[enhr-closed: The Ontario enhanced HST rebate window closed on {{ENHR_DEADLINE}}.]]
 communities:
   - Glenway
   - Stonehaven

@@ -8,10 +8,14 @@ shortAnswer: >-
   recorded is much harder to claim later.
 downloadName: PDI Checklist
 order: 2
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
+  - label: Tarion, claim forms and timelines
+    url: https://www.tarion.com/claim-forms-timelines
+  - label: Tarion, the pre-delivery inspection
+    url: https://www.tarion.com/homeowners/pre-delivery-inspection
 relatedFaq:
   - pre-delivery-inspection-pdi
   - tarion-warranty-coverage-new-home
@@ -71,8 +75,9 @@ sections:
       - Keep your signed copy with the photos
   - heading: Diarise immediately after
     items:
-      - Your Tarion 30-day form deadline
-      - Your Tarion year-end form deadline
+      - Your Tarion Initial form, submitted on day 41 after possession
+      - Your Tarion Mid-Year form, day 42 to day 183
+      - Your Tarion Year-End form, day 183 to day 365
       - A reminder to chase your grading and sodding deposit refund at 12 months
 ---
 
@@ -86,4 +91,4 @@ If the builder has scheduled 45 minutes, say in advance that you need longer. Do
 
 ## The deadlines that follow
 
-The PDI starts your warranty clock. The **30-day form** and the **year-end form** are your two main windows for first-year claims, each with its own hard deadline, and Tarion applies them strictly. Miss a window and the item generally stops being an enforceable claim. Diarise both on the day you close. [Coverage and deadlines](/faq/tarion-warranty-coverage-new-home).
+The PDI form is the record of the home's condition; the warranty itself starts on your **date of possession**. From that date, three forms cover first-year claims: the **Initial form** (submitted automatically on day 41), the **Mid-Year form** (day 42 to day 183) and the **Year-End form** (day 183 to day 365, plus a 10-day grace period that needs written proof you reported the items to your builder within the year). Tarion applies the deadlines strictly. Miss a window and the item generally stops being an enforceable claim. Diarise all three on the day you close. [Coverage and deadlines](/faq/tarion-warranty-coverage-new-home).

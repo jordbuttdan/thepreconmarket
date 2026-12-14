@@ -9,6 +9,8 @@ import '../styles/global.css';
 import { SITE, BROKER, NAV, SISTER_SITES } from '../config/site';
 import Schema from '../components/seo/Schema.astro';
 import StickyMobileCta from '../components/StickyMobileCta.astro';
+import { ENHR_WINDOW_CLOSES_AT } from '../config/deadlines';
+import { closedAtBuild, isTimeSensitive, toText } from '../lib/timeSensitive';
 
 interface Breadcrumb {
   name: string;
@@ -87,7 +89,14 @@ function metaDescription(text: string): string {
   if (out.trim().length >= 70) return out.trim();
   return t.slice(0, 155).replace(/\s+\S*$/, '') + '…';
 }
-const metaDesc = metaDescription(description);
+// Time-sensitive copy (src/lib/timeSensitive.ts): the build renders the state
+// of the ENHR window at build time; if it is still open, the closed-window
+// description rides along and the head script swaps it in after the deadline.
+const enhrClosed = closedAtBuild();
+const metaDesc = metaDescription(toText(description, enhrClosed));
+const metaDescWhenClosed =
+  !enhrClosed && isTimeSensitive(description) ? metaDescription(toText(description, true)) : undefined;
+const enhrClosesAt = ENHR_WINDOW_CLOSES_AT.getTime();
 const path = Astro.url.pathname;
 const isActive = (href: string) => path === href || path.startsWith(href + '/');
 
@@ -102,12 +111,29 @@ const dateFmt = new Intl.DateTimeFormat('en-CA', {
 ---
 
 <!doctype html>
-<html lang="en-CA">
+<html lang="en-CA" data-enhr={enhrClosed ? 'closed' : 'open'}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Switch time-sensitive copy once the ENHR signing window has closed
+         (midnight, Toronto time). Runs before first paint, so a page built
+         before the deadline never shows stale copy after it. -->
+    <script is:inline define:vars={{ enhrClosesAt }}>
+      var root = document.documentElement;
+      if (Date.now() >= enhrClosesAt && root.getAttribute('data-enhr') !== 'closed') {
+        root.setAttribute('data-enhr', 'closed');
+        document.addEventListener('DOMContentLoaded', function () {
+          document.querySelectorAll('meta[data-enhr-closed]').forEach(function (m) {
+            m.setAttribute('content', m.getAttribute('data-enhr-closed'));
+          });
+          var ld = document.getElementById('ld-json');
+          var alt = document.getElementById('ld-json-enhr-closed');
+          if (ld && alt) ld.textContent = alt.textContent;
+        });
+      }
+    </script>
     <title>{fullTitle}</title>
-    <meta name="description" content={metaDesc} />
+    <meta name="description" content={metaDesc} data-enhr-closed={metaDescWhenClosed} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -124,7 +150,7 @@ const dateFmt = new Intl.DateTimeFormat('en-CA', {
 
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={metaDesc} />
+    <meta property="og:description" content={metaDesc} data-enhr-closed={metaDescWhenClosed} />
     <meta property="og:type" content={article ? 'article' : 'website'} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="en_CA" />
@@ -134,7 +160,7 @@ const dateFmt = new Intl.DateTimeFormat('en-CA', {
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={`${SITE.url}/og.png`} />
     <meta name="twitter:title" content={fullTitle} />
-    <meta name="twitter:description" content={metaDesc} />
+    <meta name="twitter:description" content={metaDesc} data-enhr-closed={metaDescWhenClosed} />
 
     <meta name="author" content={`${BROKER.name}, ${BROKER.title}`} />
     <meta name="geo.region" content="CA-ON" />

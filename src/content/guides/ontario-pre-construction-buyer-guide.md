@@ -8,12 +8,20 @@ shortAnswer: >-
   your maximum because financing is arranged years later.
 order: 1
 readMinutes: 12
-updated: 2026-11-09
+updated: 2026-12-14
 sources:
   - label: Tarion, coverage before you close
     url: https://www.tarion.com/coverage-before-you-close
+  - label: Tarion, claim forms and timelines
+    url: https://www.tarion.com/claim-forms-timelines
+  - label: Tarion, deposit protection questions and answers
+    url: https://www.tarion.com/node/66087
+  - label: Ontario e-Laws, O. Reg. 343/26
+    url: https://www.ontario.ca/laws/regulation/r26343
   - label: CRA, Ontario enhanced new housing rebate (Notice 346)
     url: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html
+  - label: CRA, first-time home buyers' GST/HST rebate
+    url: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html
   - label: Real Estate Council of Ontario
     url: https://www.reco.on.ca/
 relatedFaq:
@@ -36,7 +44,7 @@ This guide covers the decisions that matter, in order. For the mechanics on thei
 
 A freehold pre-construction purchase in Ontario is a **firm, binding, unconditional agreement** from the moment the builder accepts it.
 
-There is **no cooling-off period**. Condominium buyers get a 10-day statutory rescission right under the Condominium Act. Freehold buyers, detached, semi, townhome, get nothing. [Read this first](/faq/cooling-off-period-freehold-ontario).
+There is **no cooling-off period**. Condominium buyers get a 10-day statutory rescission right under the Condominium Act. Freehold buyers, detached, semi, townhome, get nothing. A 10-day freehold period is scheduled for January 1, 2028, and it will not apply to agreements signed before then. [Read this first](/faq/cooling-off-period-freehold-ontario).
 
 There is also generally **no financing condition**. Builders will not grant one on a home closing in three or four years, because no lender will commit that far out. [Why](/faq/conditional-financing-pre-construction).
 
@@ -54,7 +62,8 @@ This is the largest number in the transaction after the price, and the current p
 
 - **Federal First-Time Home Buyers' GST Rebate**, up to $50,000, first-time buyers only.
 - **Ontario Enhanced New Housing Rebate**, up to $80,000, and **not** restricted to first-time buyers.
-- **Ontario 5% top-up**, up to $50,000, reduced by any federal rebate claimed.
+- **Ontario first-time home buyers' rebate**, up to $80,000, first-time buyers only. It shares one $80,000 cap with the ENHR rather than adding to it.
+- **Ontario 5% top-up**, officially the Ontario new home affordability payment (ONHAP), up to $50,000, reduced by any federal rebate claimed.
 
 Combined, up to roughly **$130,000**. [How they fit together](/faq/can-i-claim-both-federal-and-ontario-rebates).
 
@@ -62,7 +71,7 @@ Two things to do now rather than later:
 
 **Confirm you qualify.** The [spousal test](/faq/spouse-owned-home-first-time-buyer) disqualifies more buyers than any other condition, and the consequence of being wrong is a bill from your builder at closing, not merely a missed rebate.
 
-**Note the deadline.** The ENHR requires an agreement signed between **April 1, 2026 and March 31, 2027**. Signing date, not closing date. [The deadline](/faq/hst-rebate-deadline-march-2027).
+**Note the deadline.** [[enhr-open: The ENHR requires an agreement signed between **April 1, 2026 and {{ENHR_DEADLINE}}**. Signing date, not closing date.]][[enhr-closed: The ENHR covered only agreements signed between **April 1, 2026 and {{ENHR_DEADLINE}}**, and that window has closed. A first-time buyer may still qualify for the Ontario first-time home buyers' rebate.]] [The deadline](/faq/hst-rebate-deadline-march-2027).
 
 ## 4. Get the money straight
 
@@ -93,7 +102,7 @@ If one amendment is achievable, make it a **cap on development charges and levie
 ## 7. After you sign
 
 - **Deposit instalments** on the contractual dates. Missing one is a default.
-- **Confirm Tarion registration** within the first weeks, it affects your deposit protection, and freehold protection caps at 10% of price up to $100,000. Call Tarion; do not assume the builder did it. [Deposit protection](/faq/is-my-deposit-protected-freehold-ontario).
+- **Register with Tarion within 45 days of signing.** Mandatory for freehold agreements signed on or after April 1, 2026, free and online, and your lawyer or agent can do it for you. Do not assume the builder did it. Freehold protection caps at 10% of price up to $100,000, and from January 1, 2027 late or missing registrations fall under a separate fund capped at $15 million a year. [Deposit protection](/faq/is-my-deposit-protected-freehold-ontario).
 - **Décor appointment**, [buy rough-ins, think hard about cosmetics](/faq/builder-upgrades-worth-it).
 - **Keep your borrowing capacity intact.** No new car leases. Review with your lender annually.
 
@@ -103,7 +112,7 @@ Expect the date to move. [Delays are normal](/faq/closing-delays-pre-constructio
 
 Do the [pre-delivery inspection](/faq/pre-delivery-inspection-pdi) properly, two to three hours, your specifications in hand, everything written on the form. It is the warranty baseline, and it is the most consequential two hours of the purchase.
 
-Then diarise your **30-day** and **year-end** Tarion forms. Missing those windows forfeits claims you were entitled to.
+Then diarise your three first-year Tarion forms, counted from your date of possession, which is when the warranty starts: **Initial** (submitted on day 41), **Mid-Year** (day 42 to 183) and **Year-End** (day 183 to 365). Missing those windows forfeits claims you were entitled to.
 
 ## The short version
 

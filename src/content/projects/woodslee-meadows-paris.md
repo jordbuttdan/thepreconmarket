@@ -64,10 +64,11 @@ projectFaq:
       Confirm the firm and outside closing dates in your agreement.
   - q: "Does Woodslee Meadows qualify for the Ontario HST rebate?"
     a: >-
-      It can, for agreements signed between April 1, 2026 and March 31, 2027, where the home is the
+      [[enhr-open: It can, for agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, where the home is the
       primary residence of the buyer or a relation. At these prices the Ontario rebate is roughly
       $40,000 to $54,000, and first-time buyers may add up to about $25,000 to $34,000 federally.
-      CRA determines eligibility.
+      CRA determines eligibility.]]
+      [[enhr-closed: Not for the enhanced rebate. The Ontario Enhanced New Housing Rebate covered only agreements signed between April 1, 2026 and {{ENHR_DEADLINE}}, so an agreement signed at Woodslee Meadows now falls outside it. It can still qualify for the standard Ontario new housing rebate of up to $24,000, or, for a first-time buyer on a home priced under $1,500,000, the Ontario first-time home buyers' rebate. The home must be the primary residence of the buyer or a relation, and CRA determines eligibility. If prices here were advertised net of the enhanced rebate, ask the builder how they apply to an agreement signed now.]]
   - q: "Who is building Woodslee Meadows?"
     a: >-
       Woodslee Meadows is being built by Pinevest Homes in Paris, in the County of Brant.
