@@ -61,18 +61,20 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-lead-form]')) {
     // Honeypot and time trap. Report success so a bot gets no signal.
     if (String(data.get('company') ?? '') || Date.now() - mountedAt < MIN_FILL_MS) return show();
 
-    const name = String(data.get('name') ?? '').trim();
-    const [firstName, ...rest] = name.split(/\s+/);
+    const firstName = String(data.get('firstName') ?? '').trim();
+    const lastName = String(data.get('lastName') ?? '').trim();
+    const name = `${firstName} ${lastName}`.trim();
     email = String(data.get('email') ?? '').trim();
     button.disabled = true;
     button.textContent = 'Sending…';
     try {
       await post(cfg.webhookUrl, {
-        firstName: firstName ?? '',
-        lastName: rest.join(' '),
+        firstName,
+        lastName,
         name,
         email,
         phone: String(data.get('phone') ?? '').trim(),
+        consent: data.has('consent'),
         ...base(),
         tags: cfg.tags,
       });

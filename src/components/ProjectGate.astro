@@ -112,10 +112,8 @@ items.push(
     </ul>
 
     <div class="lg:col-span-7">
-      {/* Before pricing exists the ask is smaller: an email, for one alert. */}
       <LeadForm
         webhookUrl={webhookUrl}
-        fields={released ? 'contact' : 'email'}
         intent={released ? 'vip-register' : 'launch-alert'}
         project={slug}
         projectName={name}

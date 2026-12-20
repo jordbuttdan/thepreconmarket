@@ -2,10 +2,11 @@
 /**
  * Lead form. Plain HTML plus one small script, no framework.
  *
- * Step one asks only for what is needed to reply: name, email, phone (or
- * email alone, for alerts and checklist requests). The qualifying questions,
- * home type, budget and timeline, are asked on the confirmation screen, after
- * the lead already exists, and arrive as a second post tagged `lead-details`.
+ * Step one always asks for first name, last name, email, phone and consent —
+ * a lead that can't be called or texted back isn't a lead. The qualifying
+ * questions, home type, budget and timeline, are asked on the confirmation
+ * screen, after the lead already exists, and arrive as a second post tagged
+ * `lead-details`.
  *
  * Posts straight to a GoHighLevel inbound webhook from the browser, so the
  * build stays static with no server and no API key anywhere. Spam defences
@@ -19,8 +20,6 @@ import { slugify } from '../lib/leadTags';
 
 interface Props {
   webhookUrl: string;
-  /** 'contact' asks name, email, phone. 'email' asks email only. */
-  fields?: 'contact' | 'email';
   project?: string;
   projectName?: string;
   builders?: string[];
@@ -41,7 +40,6 @@ interface Props {
 
 const {
   webhookUrl,
-  fields = 'contact',
   project,
   projectName,
   builders = [],
@@ -117,33 +115,49 @@ const two = compact ? 'space-y-4' : 'grid gap-4 sm:grid-cols-2';
       <p class="mt-2 text-[13px] leading-relaxed text-ink/75">
         <strong class="font-semibold">GHL webhook not configured.</strong> Set
         <code class="font-mono text-[12px]">PUBLIC_GHL_VIP_WEBHOOK_URL</code> to activate this
-        form ({fields === 'email' ? 'email only' : 'name, email, phone'}).
+        form (first name, last name, email, phone).
       </p>
     </div>
   ) : (
     <div data-lead-form data-config={config}>
       <form method="post" class="space-y-4" data-step="contact">
-        {fields === 'contact' && (
+        <div class={two}>
           <div>
-            <label class={label} for={`lf-name-${uid}`}>Name</label>
-            <input class={field} id={`lf-name-${uid}`} name="name" type="text" autocomplete="name" required />
+            <label class={label} for={`lf-first-${uid}`}>First name</label>
+            <input class={field} id={`lf-first-${uid}`} name="firstName" type="text" autocomplete="given-name" required />
           </div>
-        )}
-        <div class={fields === 'contact' ? two : ''}>
+          <div>
+            <label class={label} for={`lf-last-${uid}`}>Last name</label>
+            <input class={field} id={`lf-last-${uid}`} name="lastName" type="text" autocomplete="family-name" required />
+          </div>
+        </div>
+        <div class={two}>
           <div>
             <label class={label} for={`lf-email-${uid}`}>Email</label>
             <input class={field} id={`lf-email-${uid}`} name="email" type="email" autocomplete="email" required />
           </div>
-          {fields === 'contact' && (
-            <div>
-              <label class={label} for={`lf-phone-${uid}`}>Phone</label>
-              <input class={field} id={`lf-phone-${uid}`} name="phone" type="tel" autocomplete="tel" required />
-            </div>
-          )}
+          <div>
+            <label class={label} for={`lf-phone-${uid}`}>Phone</label>
+            <input class={field} id={`lf-phone-${uid}`} name="phone" type="tel" autocomplete="tel" required />
+          </div>
         </div>
         <div aria-hidden="true" class="absolute left-[-9999px] h-0 w-0 overflow-hidden">
           <label for={`lf-company-${uid}`}>Company</label>
           <input id={`lf-company-${uid}`} name="company" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+        <div class="flex items-start gap-2.5">
+          <input
+            class="mt-0.5 h-4 w-4 shrink-0 border border-rule-dark bg-paper-pure text-accent focus:outline-none focus:ring-1 focus:ring-honey"
+            id={`lf-consent-${uid}`}
+            name="consent"
+            type="checkbox"
+            required
+          />
+          <label for={`lf-consent-${uid}`} class="text-[13px] leading-relaxed text-ink/75">
+            I agree to be contacted by Jordan Buttarazzi (Valery Real Estate Inc., Brokerage) by phone, text
+            and email about this inquiry, and I've read the{' '}
+            <a href="/privacy" class="text-accent underline underline-offset-2">privacy policy</a>.
+          </label>
         </div>
         <button type="submit" class="btn w-full text-sm disabled:cursor-not-allowed disabled:opacity-60" disabled>
           {submitLabel ?? 'Register for VIP access'}
@@ -152,8 +166,7 @@ const two = compact ? 'space-y-4' : 'grid gap-4 sm:grid-cols-2';
           Something went wrong sending that. Please{' '}<a href="/book" class="underline underline-offset-2">book a call</a> instead.
         </p>
         <p class="text-[12px] leading-relaxed text-ink/55">
-          No spam. You'll hear from Jordan directly. Read the{' '}
-          <a href="/privacy" class="text-accent underline underline-offset-2">privacy policy</a>.
+          No spam. You'll hear from Jordan directly.
         </p>
         <noscript>
           <p class="text-[13px] text-caution">This form needs JavaScript. You can <a href="/book" class="underline">book a call</a> instead.</p>
@@ -165,7 +178,7 @@ const two = compact ? 'space-y-4' : 'grid gap-4 sm:grid-cols-2';
         <h3 class="mt-2 text-lg font-semibold">{heading}</h3>
         <p class="mt-2 text-[14px] leading-relaxed text-ink/75">{body}</p>
 
-        {fields === 'contact' && (
+        {intent === 'vip-register' && (
           <form method="post" data-step="details" class="mt-5 border-t border-rule pt-5">
             <p class="text-[13px] font-medium text-ink/80">
               Optional: four quick answers so I send you the right releases.
