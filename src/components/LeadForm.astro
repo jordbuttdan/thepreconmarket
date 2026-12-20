@@ -3,14 +3,13 @@
  * Lead form. Plain HTML plus one small script, no framework.
  *
  * Step one asks only for what is needed to reply: name, email, phone (or
- * email alone, for alerts and checklist requests). The qualifying questions,
+ * email alone for alerts and checklist requests unless a text is requested). The qualifying questions,
  * home type, budget and timeline, are asked on the confirmation screen, after
  * the lead already exists, and arrive as a second post tagged `lead-details`.
  *
  * Posts straight to a GoHighLevel inbound webhook from the browser, so the
- * build stays static with no server and no API key anywhere. Spam defences
- * are a honeypot and a submit-time trap; both report success so a bot learns
- * nothing. The button stays disabled until the script has attached, and the
+ * build stays static with no server and no API key anywhere. A honeypot
+ * filters bots. The button stays disabled until the script has attached, and the
  * form is method="post", so a submit can never fall through to a GET with
  * the visitor's details in the URL.
  */
@@ -19,7 +18,7 @@ import { slugify } from '../lib/leadTags';
 
 interface Props {
   webhookUrl: string;
-  /** 'contact' asks name, email, phone. 'email' asks email only. */
+  /** 'contact' asks name, email, phone. 'email' asks for a phone only when the visitor requests a text. */
   fields?: 'contact' | 'email';
   project?: string;
   projectName?: string;
@@ -71,6 +70,11 @@ if (resource) tags.push(`resource:${resource}`);
 if (topic) tags.push(`topic:${topic}`);
 for (const b of builders) tags.push(`builder:${slugify(b)}`);
 if (projectStatus) tags.push(`status:${projectStatus}`);
+if (intent === 'launch-alert') {
+  // A project registration is never a subscription to all of that builder's releases.
+  const scope = project ? `project:${project}` : builders.length === 1 ? `builder:${slugify(builders[0])}` : 'all';
+  tags.push(`tpm-alert:${scope}`);
+}
 
 const builderList =
   builders.length === 0
@@ -97,6 +101,7 @@ const body =
 const config = JSON.stringify({
   webhookUrl,
   tags,
+  intent,
   project: project ?? '',
   projectName: projectName ?? '',
   city: city ?? '',
@@ -129,17 +134,24 @@ const two = compact ? 'space-y-4' : 'grid gap-4 sm:grid-cols-2';
             <input class={field} id={`lf-name-${uid}`} name="name" type="text" autocomplete="name" required />
           </div>
         )}
-        <div class={fields === 'contact' ? two : ''}>
+        <div class={fields === 'contact' ? two : 'flex flex-col gap-4'}>
           <div>
             <label class={label} for={`lf-email-${uid}`}>Email</label>
             <input class={field} id={`lf-email-${uid}`} name="email" type="email" autocomplete="email" required />
           </div>
-          {fields === 'contact' && (
-            <div>
-              <label class={label} for={`lf-phone-${uid}`}>Phone</label>
-              <input class={field} id={`lf-phone-${uid}`} name="phone" type="tel" autocomplete="tel" required />
-            </div>
-          )}
+          <div data-phone class={fields === 'email' ? 'order-last' : undefined} hidden={fields === 'email'}>
+            <label class={label} for={`lf-phone-${uid}`}>Phone</label>
+            <input class={field} id={`lf-phone-${uid}`} name="phone" type="tel" autocomplete="tel"
+              required={fields === 'contact'} disabled={fields === 'email'} />
+          </div>
+          <label class="col-span-full flex items-start gap-2 text-[12px] leading-relaxed text-ink/80">
+            <input type="checkbox" name="smsConsent" class="mt-0.5 size-4 shrink-0 accent-accent" />
+            <span>
+              I agree to receive one automated text from Jordan Buttarazzi, Valery Real Estate Inc., Brokerage,
+              confirming my ThePreconMarket.ca request. Optional. Message and data rates may apply.
+              Reply STOP to opt out or HELP for help.
+            </span>
+          </label>
         </div>
         <div aria-hidden="true" class="absolute left-[-9999px] h-0 w-0 overflow-hidden">
           <label for={`lf-company-${uid}`}>Company</label>
@@ -152,8 +164,9 @@ const two = compact ? 'space-y-4' : 'grid gap-4 sm:grid-cols-2';
           Something went wrong sending that. Please{' '}<a href="/book" class="underline underline-offset-2">book a call</a> instead.
         </p>
         <p class="text-[12px] leading-relaxed text-ink/55">
-          No spam. You'll hear from Jordan directly. Read the{' '}
-          <a href="/privacy" class="text-accent underline underline-offset-2">privacy policy</a>.
+          <a href="/privacy" class="text-accent underline underline-offset-2">Privacy policy</a>
+          {' · '}
+          <a href="/privacy#sms-terms" class="text-accent underline underline-offset-2">SMS terms</a>
         </p>
         <noscript>
           <p class="text-[13px] text-caution">This form needs JavaScript. You can <a href="/book" class="underline">book a call</a> instead.</p>
