@@ -11,8 +11,11 @@
  *
  * Offset above the generic mobile CTA bar (StickyMobileCta), which already
  * occupies the very bottom of the screen on phones; sits lower on larger
- * screens, where nothing else is pinned. Hides once #register itself
- * scrolls into view, so it never floats on top of the form it points at.
+ * screens, where nothing else is pinned. Hidden until the reader has
+ * scrolled past the hero and opening paragraph (otherwise it lands right on
+ * top of them on a phone, before anyone has started reading), and hidden
+ * again once #register itself scrolls into view, so it never floats on top
+ * of the form it points at.
  */
 interface Props {
   label: string;
@@ -23,6 +26,7 @@ const { label } = Astro.props;
 <a
   href="#register"
   data-asset-cta
+  hidden
   class="fixed right-4 bottom-24 z-30 flex items-center gap-2 bg-honey px-4 py-3 text-[13px] font-semibold text-ink shadow-[0_4px_16px_rgb(20_22_26/0.25)] ring-1 ring-black/10 transition-all duration-150 hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgb(20_22_26/0.3)] lg:bottom-6"
 >
   <span aria-hidden="true">↓</span>
@@ -31,11 +35,27 @@ const { label } = Astro.props;
 
 <script>
   const cta = document.querySelector<HTMLElement>('[data-asset-cta]');
-  const target = document.getElementById('register');
-  if (cta && target && 'IntersectionObserver' in window) {
-    const io = new IntersectionObserver(([entry]) => {
-      cta.style.display = entry.isIntersecting ? 'none' : '';
-    });
-    io.observe(target);
+
+  if (cta) {
+    let pastIntro = false;
+    let atRegister = false;
+    const update = () => {
+      cta.hidden = !pastIntro || atRegister;
+    };
+
+    const onScroll = () => {
+      pastIntro = window.scrollY > window.innerHeight * 0.6;
+      update();
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    const target = document.getElementById('register');
+    if (target && 'IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        atRegister = entry.isIntersecting;
+        update();
+      }).observe(target);
+    }
   }
 </script>
