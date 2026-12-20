@@ -1,6 +1,5 @@
 [build]
-  # Keep queued project and social content for its scheduled build. Only this build workspace is affected.
-  command = "mkdir -p .tpm-pending && mv src/assets/projects/brooklin-centre-towns src/content/projects/brooklin-centre-towns.md .tpm-pending/ && mv public/social/2026-12-16-brooklin-centre-towns-whitby-1.jpg public/social/2027-02-0[1-7]-*.jpg .tpm-pending/ && npm run build"
+  command = "npm run build"
   publish = "dist"
 
 [build.environment]
