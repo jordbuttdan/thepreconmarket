@@ -27,6 +27,52 @@ function track(event: string, params: Record<string, unknown>) {
   w.gtag?.('event', event, params);
 }
 
+const slug = (v: string) => v.toLowerCase().replace(/[^a-z0-9.]+/g, '-').replace(/^-+|-+$/g, '');
+
+// First-touch ad attribution. Captured once per browser on whichever page a
+// visitor lands on first (every page with a lead form runs this script), so
+// a later conversion on a different page still carries the ad that brought
+// them in, rather than the UTM params getting lost the moment they click
+// through to a second page with no params of its own.
+const ATTRIBUTION_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'fbclid', 'gclid'];
+const ATTRIBUTION_STORE_KEY = 'tpm_attribution';
+
+function captureAttribution(): void {
+  try {
+    if (localStorage.getItem(ATTRIBUTION_STORE_KEY)) return;
+    const params = new URLSearchParams(location.search);
+    const found: Record<string, string> = {};
+    for (const k of ATTRIBUTION_KEYS) {
+      const v = params.get(k);
+      if (v) found[k] = v;
+    }
+    if (Object.keys(found).length) localStorage.setItem(ATTRIBUTION_STORE_KEY, JSON.stringify(found));
+  } catch {
+    /* localStorage unavailable (private browsing, etc.); attribution is best-effort */
+  }
+}
+
+function getAttribution(): Record<string, string> {
+  try {
+    return JSON.parse(localStorage.getItem(ATTRIBUTION_STORE_KEY) ?? '{}');
+  } catch {
+    return {};
+  }
+}
+
+function attributionTags(attr: Record<string, string>): string[] {
+  // Only the human-readable fields become tags, for GHL segmentation. The
+  // click IDs (fbclid, gclid) stay in the payload fields for ad-platform
+  // match-back and aren't useful as tags.
+  return [
+    attr.utm_source && `utm-source:${slug(attr.utm_source)}`,
+    attr.utm_medium && `utm-medium:${slug(attr.utm_medium)}`,
+    attr.utm_campaign && `utm-campaign:${slug(attr.utm_campaign)}`,
+  ].filter((t): t is string => Boolean(t));
+}
+
+captureAttribution();
+
 for (const root of document.querySelectorAll<HTMLElement>('[data-lead-form]')) {
   const cfg = JSON.parse(root.dataset.config ?? '{}');
   const form = root.querySelector<HTMLFormElement>('form[data-step="contact"]');
@@ -49,6 +95,7 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-lead-form]')) {
     sourcePage: location.pathname,
     source: 'thepreconmarket.ca',
     submittedAt: new Date().toISOString(),
+    ...getAttribution(),
   });
 
   form.addEventListener('submit', async (e) => {
@@ -76,7 +123,7 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-lead-form]')) {
         phone: String(data.get('phone') ?? '').trim(),
         consent: data.has('consent'),
         ...base(),
-        tags: cfg.tags,
+        tags: [...cfg.tags, ...attributionTags(getAttribution())],
       });
       track('generate_lead', { intent: cfg.tags[1], project: cfg.project, city: cfg.city, topic: cfg.topic });
       show();
@@ -98,7 +145,6 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-lead-form]')) {
     const timeline = String(data.get('timeline') ?? '');
     // The answers also travel as tags, so they land on the contact without
     // any custom fields having to exist in the CRM.
-    const slug = (v: string) => v.toLowerCase().replace(/[^a-z0-9.]+/g, '-').replace(/^-+|-+$/g, '');
     const answerTags = [
       area && `area:${slug(area)}`,
       homeType && `type:${homeType}`,

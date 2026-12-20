@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import LeadForm from '../components/LeadForm.astro';
 import Disclaimer from '../components/Disclaimer.astro';
+import Testimonials from '../components/Testimonials.astro';
 import { GHL } from '../config/ghl';
 ---
 
@@ -14,10 +15,10 @@ import { GHL } from '../config/ghl';
     <div class="grid gap-10 lg:grid-cols-12 lg:gap-x-12">
       <div class="lg:col-span-5">
         <p class="section-label">VIP access</p>
-        <h1 class="mt-4 text-[1.95rem] leading-[1.1] font-semibold sm:text-[2.4rem]">
+        <h1 id="vip-heading" class="mt-4 text-[1.95rem] leading-[1.1] font-semibold sm:text-[2.4rem]">
           New low-rise releases, sent to you as they open.
         </h1>
-        <p class="lede mt-6">
+        <p id="vip-body" class="lede mt-6">
           Price lists, floor plans and deposits for new freehold releases across the GTA, sent as
           they open.
         </p>
@@ -63,7 +64,9 @@ import { GHL } from '../config/ghl';
         <div class="card p-5 sm:p-7">
           <p class="section-label">Register</p>
           <h2 class="mt-2 text-xl font-semibold">Get VIP access</h2>
-          <p class="mt-2 text-[14px] leading-relaxed text-ink/70">Takes 30 seconds.</p>
+          <p class="mt-2 text-[14px] leading-relaxed text-ink/70">
+            A few quick details, so I can actually reach you when something releases.
+          </p>
           <div class="mt-6">
             <LeadForm webhookUrl={GHL.vipWebhookUrl} />
           </div>
@@ -87,4 +90,30 @@ import { GHL } from '../config/ghl';
 
     <Disclaimer />
   </div>
+
+  <Testimonials limit={2} />
 </Base>
+
+<script is:inline>
+  // Dynamic keyword insertion for city-targeted ads: ?city=Milton swaps the
+  // generic "across the GTA" copy for that city, so one page serves every
+  // city-level ad without a dedicated landing page per campaign. Falls back
+  // silently to the default copy when the param is absent or unexpected.
+  (function () {
+    try {
+      var city = new URLSearchParams(window.location.search).get('city');
+      if (!city || city.length > 40 || /[<>]/.test(city)) return;
+      var h = document.getElementById('vip-heading');
+      var b = document.getElementById('vip-body');
+      if (h) h.textContent = 'New low-rise releases in ' + city + ', sent to you as they open.';
+      if (b) {
+        b.textContent =
+          'Price lists, floor plans and deposits for new freehold releases in ' +
+          city +
+          ', sent as they open.';
+      }
+    } catch (e) {
+      /* default copy stands */
+    }
+  })();
+</script>
