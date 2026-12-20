@@ -1,0 +1,41 @@
+---
+/**
+ * Floating, honey-filled CTA on project pages, pointing down at the
+ * registration section where the price list and floor plans are released.
+ *
+ * Every other button on the site is ink (see the "never gold" note on the
+ * .btn utility in global.css) because honey is reserved for decoration, not
+ * action. This is a deliberate, scoped exception: the one place that wants
+ * maximum visual urgency instead of the site's usual restraint, not a
+ * precedent for buttons generally.
+ *
+ * Offset above the generic mobile CTA bar (StickyMobileCta), which already
+ * occupies the very bottom of the screen on phones; sits lower on larger
+ * screens, where nothing else is pinned. Hides once #register itself
+ * scrolls into view, so it never floats on top of the form it points at.
+ */
+interface Props {
+  label: string;
+}
+const { label } = Astro.props;
+---
+
+<a
+  href="#register"
+  data-asset-cta
+  class="fixed right-4 bottom-24 z-30 flex items-center gap-2 bg-honey px-4 py-3 text-[13px] font-semibold text-ink shadow-[0_4px_16px_rgb(20_22_26/0.25)] ring-1 ring-black/10 transition-all duration-150 hover:-translate-y-0.5 hover:shadow-[0_6px_20px_rgb(20_22_26/0.3)] lg:bottom-6"
+>
+  <span aria-hidden="true">↓</span>
+  {label}
+</a>
+
+<script>
+  const cta = document.querySelector<HTMLElement>('[data-asset-cta]');
+  const target = document.getElementById('register');
+  if (cta && target && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(([entry]) => {
+      cta.style.display = entry.isIntersecting ? 'none' : '';
+    });
+    io.observe(target);
+  }
+</script>

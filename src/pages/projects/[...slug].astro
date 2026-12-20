@@ -7,6 +7,7 @@ import { getCollection, render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import ProjectGate from '../../components/ProjectGate.astro';
+import ProjectAssetCta from '../../components/ProjectAssetCta.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { GHL } from '../../config/ghl';
 import { BROKER } from '../../config/site';
@@ -53,6 +54,7 @@ const priceLabel =
       ? `${fmt(d.priceFrom)} – ${fmt(d.priceTo)}`
       : `From ${fmt(d.priceFrom)}`
     : 'TBA';
+const assetCtaLabel = d.priceFrom != null ? 'Get floor plans & pricing' : 'Get notified at launch';
 
 const specs: { k: string; v: string }[] = [
   { k: 'Builder', v: d.builder.join(', ') },
@@ -100,6 +102,8 @@ const specs: { k: string; v: string }[] = [
     priceTo: d.priceTo,
   }}
 >
+  <ProjectAssetCta label={assetCtaLabel} />
+
   <div class="mx-auto max-w-[1100px] px-4 pt-6 sm:px-6">
     {
       !d.heroImage && <BuilderPlate builders={d.builder} size="hero" />
@@ -333,7 +337,7 @@ const specs: { k: string; v: string }[] = [
 
           <!-- One form per page: the registration block in the article. -->
           <a href="#register" class="btn w-full text-sm">
-            {d.priceFrom != null ? 'Get floor plans & pricing' : 'Get notified at launch'}
+            {assetCtaLabel}
           </a>
 
           {
