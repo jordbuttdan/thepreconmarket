@@ -36,6 +36,21 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-lead-form]')) {
 
   const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
   const error = form.querySelector<HTMLElement>('[data-error]')!;
+  const consent = form.querySelector<HTMLInputElement>('[name="smsConsent"]')!;
+  const phone = form.querySelector<HTMLInputElement>('[name="phone"]')!;
+  const phoneRow = form.querySelector<HTMLElement>('[data-phone]')!;
+  const emailOnly = phoneRow.hidden;
+  const syncPhone = () => {
+    if (emailOnly) {
+      phoneRow.hidden = phone.disabled = !consent.checked;
+      phone.required = consent.checked;
+    }
+    phone.setCustomValidity('');
+  };
+  consent.addEventListener('change', syncPhone);
+  phone.addEventListener('input', () => phone.setCustomValidity(''));
+  window.addEventListener('pageshow', syncPhone);
+  syncPhone();
   const mountedAt = Date.now();
   let email = '';
   button.disabled = false;
@@ -53,36 +68,56 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-lead-form]')) {
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (button.disabled || form.hidden) return;
+    syncPhone();
     const data = new FormData(form);
     const show = () => {
       form.hidden = true;
       done.hidden = false;
     };
-    // Honeypot and time trap. Report success so a bot gets no signal.
-    if (String(data.get('company') ?? '') || Date.now() - mountedAt < MIN_FILL_MS) return show();
+    if (String(data.get('company') ?? '')) return show();
+
+    const sms = data.has('smsConsent');
+    const rawPhone = String(data.get('phone') ?? '').trim();
+    const digits = rawPhone.replace(/[\s().-]/g, '').replace(/^\+?1/, '');
+    if (sms && !/^[2-9]\d{2}[2-9]\d{6}$/.test(digits)) {
+      phone.setCustomValidity('Enter a Canadian or US mobile number, or uncheck the text option.');
+      phone.reportValidity();
+      return;
+    }
+    const submitted = base();
 
     const name = String(data.get('name') ?? '').trim();
     const [firstName, ...rest] = name.split(/\s+/);
     email = String(data.get('email') ?? '').trim();
     button.disabled = true;
+    error.hidden = true;
     button.textContent = 'Sending…';
     try {
+      // Fast autofill is a valid submission. Wait out the remaining interval instead of discarding it.
+      const remaining = mountedAt + MIN_FILL_MS - Date.now();
+      if (remaining > 0) await new Promise((resolve) => setTimeout(resolve, remaining));
       await post(cfg.webhookUrl, {
         firstName: firstName ?? '',
         lastName: rest.join(' '),
         name,
         email,
-        phone: String(data.get('phone') ?? '').trim(),
-        ...base(),
+        phone: sms ? `+1${digits}` : rawPhone,
+        ...submitted,
+        intent: cfg.intent,
+        smsConsent: sms ? 'Yes' : 'No',
+        smsConsentAt: sms ? submitted.submittedAt : '',
+        smsConsentVersion: 'TPM-confirmation-v1',
         tags: cfg.tags,
       });
-      track('generate_lead', { intent: cfg.tags[1], project: cfg.project, city: cfg.city, topic: cfg.topic });
-      show();
     } catch {
       error.hidden = false;
       button.disabled = false;
       button.textContent = 'Try again';
+      return;
     }
+    show();
+    track('generate_lead', { intent: cfg.intent, project: cfg.project, city: cfg.city, topic: cfg.topic });
   });
 
   details?.addEventListener('submit', async (e) => {
@@ -111,6 +146,7 @@ for (const root of document.querySelectorAll<HTMLElement>('[data-lead-form]')) {
         budget,
         timeline,
         ...base(),
+        intent: 'lead-details',
         tags: ['site:thepreconmarket', 'lead-details', ...answerTags],
       });
     } catch {
