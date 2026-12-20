@@ -9,6 +9,16 @@ export default defineConfig({
   site: 'https://thepreconmarket.ca',
   output: 'static',
   trailingSlash: 'never',
+  // "tap" (touchstart/mousedown, just ahead of the actual navigation) rather
+  // than the default "hover": most of this traffic is phones, and Astro's
+  // hover strategy has no touch equivalent, so it would do nothing for them.
+  // Tap covers both touch and mouse with near-zero wasted bandwidth, unlike
+  // "viewport", which would prefetch every link that scrolls past on a long
+  // listing page whether or not it's ever clicked.
+  prefetch: {
+    prefetchAll: true,
+    defaultStrategy: 'tap',
+  },
   integrations: [
     react(),
     sitemap({
