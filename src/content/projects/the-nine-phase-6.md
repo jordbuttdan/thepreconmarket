@@ -16,10 +16,10 @@ launchDate: "2026-10-17"
 occupancy: "November\u2013December 2027"
 shortAnswer: >-
   The Nine Phase 6 is a townhome community by Mattamy Homes at 6578 Ninth Line in Ninth Line,
-  Mississauga. Freehold homes from 1,793 to 2,420 sq ft priced $791,142 to $879,637 across the
+  Mississauga. Freehold homes from 1,793 to 2,420 sq ft priced $791,142 to $845,124 across the
   floor plans still available. Launched October 17th, 2026.
 priceFrom: 791142
-priceTo: 879637
+priceTo: 845124
 sizeFrom: 1793
 sizeTo: 2420
 floorPlanCount: 15
@@ -55,7 +55,7 @@ projectFaq:
       The Nine Phase 6 is being built by Mattamy Homes in Ninth Line, Mississauga.
   - q: "How much do homes at The Nine Phase 6 cost?"
     a: >-
-      Listed prices run $791,142 to $879,637 on the plans still available, covering 1,793 to 2,420 sq ft. In November the listed range was $869,990 to $969,990.
+      Listed prices run $791,142 to $845,124 on the plans still available, covering 1,793 to 2,420 sq ft. In November the listed range was $869,990 to $969,990.
       Lot premiums, elevation upgrades and optional layouts are quoted separately.
   - q: "What is the deposit structure at The Nine Phase 6?"
     a: >-
@@ -84,9 +84,9 @@ relatedFaq:
   - development-charges-levies-cap
   - lot-premiums-explained
 order: 30
-updated: 2026-12-10
+updated: 2026-12-21
 ---
-The Nine Phase 6 is Mattamy Homes's freehold townhome release at 6578 Ninth Line in Ninth Line, Mississauga, priced from $791,142 to $879,637 on the plans still available, as of December 10, 2026.
+The Nine Phase 6 is Mattamy Homes's freehold townhome release at 6578 Ninth Line in Ninth Line, Mississauga, priced from $791,142 to $845,124 on the plans still available, as of December 21, 2026.
 
 Worth noting the **levy cap** in the current incentives. On a closing years out an uncapped development charge clause is open-ended, so a cap is usually worth more than the décor credit sitting next to it.
 
@@ -98,12 +98,12 @@ At the entry end, $791,142 sits below $1,000,000, which is the full 8% Ontario r
 
 ## Pricing and your rebate position
 
-Listed prices run **$791,142 to $879,637** on the plans still available (the November list ran $869,990 to $969,990). Assuming you qualify, here is what the current programs are worth at each end:
+Listed prices run **$791,142 to $845,124** on the plans still available (the November list ran $869,990 to $969,990). Assuming you qualify, here is what the current programs are worth at each end:
 
-| | At $791,142 | At $879,637 |
+| | At $791,142 | At $845,124 |
 | --- | --- | --- |
-| Ontario ENHR (no first-time buyer test) | **$63,291** | **$70,371** |
-| Federal rebate (first-time buyers only) | **$39,557** | **$43,982** |
+| Ontario ENHR (no first-time buyer test) | **$63,291** | **$67,610** |
+| Federal rebate (first-time buyers only) | **$39,557** | **$42,256** |
 
 **Read the price list carefully.** The advertised prices are stated net of the enhanced HST rebate, meaning they assume you qualify and assign the rebate to the vendor at closing. If you do not qualify, or the rebate is reduced, you are responsible for the difference at closing in certified funds. [How net-of-rebate pricing works](/faq/price-net-of-hst-rebate-meaning).
 
