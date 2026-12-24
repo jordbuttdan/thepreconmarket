@@ -1,0 +1,209 @@
+[
+  {
+    "id": "2027-02-08-elms-thornhill-deep-dive",
+    "date": "2027-02-08T07:30:00-05:00",
+    "link": "https://thepreconmarket.ca/projects/the-elms-of-thornhill-woods",
+    "slides": [
+      {
+        "type": "launch",
+        "area": "Thornhill Woods, Vaughan",
+        "product": "Freehold townhomes",
+        "name": "The Elms of Thornhill Woods",
+        "builder": "Brightstone",
+        "stats": [
+          [
+            "From",
+            "$1.28M"
+          ],
+          [
+            "Sizes",
+            "2,048+ sf"
+          ],
+          [
+            "Beds",
+            "3 to 4"
+          ]
+        ],
+        "image": "src/assets/projects/the-elms-of-thornhill-woods/hero.jpg"
+      },
+      {
+        "type": "text",
+        "label": "The homes",
+        "headline": "*36 townhomes* beside the park and school.",
+        "body": "Three storeys, two-car garages. Plans available in December ran 2,048 to 2,117 sq ft."
+      },
+      {
+        "type": "text",
+        "label": "The prices",
+        "headline": "*$1,279,990* to $1,499,990.",
+        "body": "As listed in December 2026, with the enhanced HST rebate already counted. If you don't qualify, you pay the difference."
+      },
+      {
+        "type": "number",
+        "label": "Total deposit",
+        "figure": "15%",
+        "headline": "Part of it sits outside Tarion.",
+        "body": "10% over 120 days and 5% at occupancy. Tarion protects up to $100,000, so about $92,000 to $125,000 is not covered."
+      },
+      {
+        "type": "cta",
+        "headline": "Get the Elms *price list*.",
+        "body": "Plans, deposits and the rebate math.",
+        "button": "thepreconmarket.ca/vip"
+      }
+    ],
+    "caption": "📍 Thornhill Woods, Vaughan\n🏗️ Brightstone · The Elms of Thornhill Woods\n\nFreehold townhomes now selling, the numbers up close 👇\n\n🏡 36 three-storey townhomes, 2,048 to 2,117 sq ft, two-car garages\n💰 $1,279,990 to $1,499,990 as listed in December 2026\n🔐 15% deposit; Tarion covers up to $100,000, so about $92,000 to $125,000 sits outside it\n🧾 No POTL or common element fee published; ask in writing\n🚗 Thornhill Woods Drive and Elmway Court\n\n👉 Swipe for the deposit and rebate\n📲 Price list and floor plans: link in bio\n\nGeneral information, not tax advice.\n\n#vaughan #thornhillwoods #yorkregion #newhomes #preconstruction #townhomes #freehold"
+  },
+  {
+    "id": "2027-02-09-land-transfer-tax",
+    "date": "2027-02-09T12:00:00-05:00",
+    "link": "https://thepreconmarket.ca/faq/land-transfer-tax-new-home-ontario",
+    "slides": [
+      {
+        "type": "text",
+        "label": "Land transfer tax",
+        "headline": "The big cheque *due on closing day*.",
+        "body": "It's usually the largest single closing cost on a new low-rise home, and it can't be added to your mortgage."
+      },
+      {
+        "type": "number",
+        "label": "On a $1,100,000 home",
+        "figure": "$18,475",
+        "headline": "in Ontario land transfer tax.",
+        "body": "About $13,475 on an $850,000 home and $26,475 on a $1,500,000 home."
+      },
+      {
+        "type": "text",
+        "label": "Buying in Toronto",
+        "headline": "The city charges it *a second time*.",
+        "body": "A municipal tax applies on top, taking a $1,100,000 home to roughly $37,000. Most 905 cities charge only the provincial tax."
+      },
+      {
+        "type": "text",
+        "label": "First-time buyers",
+        "headline": "Up to *$4,000* back in Ontario.",
+        "body": "Toronto adds up to $4,475 on its own tax. The test differs from the federal GST rebate, so ask your lawyer about each."
+      },
+      {
+        "type": "cta",
+        "headline": "Budget it *from day one*.",
+        "body": "Land transfer tax on a new home.",
+        "button": "thepreconmarket.ca/faq"
+      }
+    ],
+    "caption": "The closing cost that catches buyers off guard. 🧾\n\n💰 About $18,475 on a $1,100,000 home\n🏙️ Toronto adds a second, municipal tax on top\n🔑 First-time buyers can claim up to $4,000 provincially\n📅 It's due in cash on closing day\n\n👉 Swipe for the numbers\n📲 Land transfer tax explained: link in bio\n\nGeneral information, not tax advice.\n\n#preconstruction #newhomes #freehold #ontariorealestate #homebuyingtips #closingcosts"
+  },
+  {
+    "id": "2027-02-10-view-pine-valley-deep-dive",
+    "date": "2027-02-10T07:30:00-05:00",
+    "link": "https://thepreconmarket.ca/projects/the-view-on-pine-valley",
+    "slides": [
+      {
+        "type": "launch",
+        "area": "Vellore Village, Vaughan",
+        "product": "Detached homes",
+        "name": "The View on Pine Valley",
+        "builder": "Mosaik Homes",
+        "stats": [
+          [
+            "From",
+            "$1.83M"
+          ],
+          [
+            "Plans",
+            "16"
+          ],
+          [
+            "Lots",
+            "40 to 50 ft"
+          ]
+        ],
+        "image": "src/assets/projects/the-view-on-pine-valley/hero.jpg"
+      },
+      {
+        "type": "text",
+        "label": "The homes",
+        "headline": "Bungalows and two-storeys, *1,650 to 4,400 sq ft*.",
+        "body": "39 detached homes with two or three-car garages. Thirteen of the 16 plans have four bedrooms."
+      },
+      {
+        "type": "text",
+        "label": "The rebate line",
+        "headline": "Above *$1.85M*, the enhanced rebate is gone.",
+        "body": "Only the standard $24,000 Ontario rebate remains. Lot premiums and upgrades can push a purchase over the line."
+      },
+      {
+        "type": "number",
+        "label": "Deposit on 40 and 42 ft homes",
+        "figure": "$200,000",
+        "headline": "over 180 days.",
+        "body": "Four payments of $50,000. Tarion protects up to $100,000, so about $100,000 is not covered."
+      },
+      {
+        "type": "cta",
+        "headline": "Get the Pine Valley *price list*.",
+        "body": "Plans, deposits and the rebate math.",
+        "button": "thepreconmarket.ca/vip"
+      }
+    ],
+    "caption": "📍 Vellore Village, Vaughan\n🏗️ Mosaik Homes · The View on Pine Valley\n\nDetached homes now selling, the numbers up close 👇\n\n🏡 39 homes on 40, 42 and 50 foot lots, 1,650 to 4,400 sq ft\n💰 $1,829,990 to $2,329,900 as listed in December 2026\n🔐 $200,000 on 40 and 42 foot homes; Tarion covers up to $100,000, so about $100,000 sits outside it\n🧾 No POTL or common element fee published; ask in writing\n🚗 Purple Creek Road and Antonietta Crescent\n\n👉 Swipe for the rebate line and deposit\n📲 Price list and floor plans: link in bio\n\nGeneral information, not tax advice.\n\n#vaughan #vellorevillage #yorkregion #newhomes #preconstruction #detachedhomes"
+  },
+  {
+    "id": "2027-02-11-myth-assignment",
+    "date": "2027-02-11T12:00:00-05:00",
+    "link": "https://thepreconmarket.ca/faq/assignment-sale-freehold-low-rise",
+    "slides": [
+      {
+        "type": "text",
+        "label": "Myth vs fact",
+        "headline": "Myth: I can always *assign it before closing*.",
+        "body": "Most freehold agreements prohibit assignment or require the builder's consent, often with a fee. Negotiate the right when you sign.",
+        "size": 78
+      }
+    ],
+    "caption": "An assignment isn't a guaranteed way out. ✍️\n\n🚫 Many freehold agreements prohibit it outright\n💸 Consent fees are often $5,000 to $25,000 or a share of the price\n📣 Public marketing, including MLS, is usually banned\n🤝 Ask for the right when you sign, not when you need it\n\n📲 How assignments work: link in bio\n\nGeneral information, not legal advice.\n\n#preconstruction #newhomes #freehold #ontariorealestate #homebuyingtips"
+  },
+  {
+    "id": "2027-02-12-claim-hst-rebate",
+    "date": "2027-02-12T07:30:00-05:00",
+    "link": "https://thepreconmarket.ca/faq/how-to-claim-hst-rebate-new-home",
+    "slides": [
+      {
+        "type": "text",
+        "label": "Claiming the rebate",
+        "headline": "Most buyers *never file the claim* themselves.",
+        "body": "If your agreement assigns the rebate to the builder, you sign the forms at closing and the builder claims what was already taken off your price."
+      }
+    ],
+    "caption": "How you claim the rebate is set when you sign the agreement. 🧾\n\n🏗️ Assigned: the builder claims it, you sign the forms at closing\n📮 Not assigned: you file with CRA after closing\n🏡 The forms swear the home will be your primary residence\n⚠️ A refused claim can be billed back to you\n\n📲 How to claim it: link in bio\n\nGeneral information, not tax advice.\n\n#hstrebate #preconstruction #newhomes #freehold #ontariorealestate"
+  },
+  {
+    "id": "2027-02-13-mortgage-pre-approval",
+    "date": "2027-02-13T12:00:00-05:00",
+    "link": "https://thepreconmarket.ca/faq/mortgage-pre-approval-pre-construction",
+    "slides": [
+      {
+        "type": "text",
+        "label": "Pre-approval",
+        "headline": "A pre-approval letter is *not a way out*.",
+        "body": "Builders usually want one within 15 to 30 days of signing. It is not a financing condition and no lender is bound to fund your closing years later."
+      }
+    ],
+    "caption": "The builder's pre-approval letter protects the builder's file, not you. 🏦\n\n📄 Usually due 15 to 30 days after signing, and missing it can be a default\n🚫 It is not a financing condition\n⏳ Final approval happens close to closing\n🔁 Recheck with your lender every year during the build\n\n📲 What a pre-approval really does: link in bio\n\nGeneral information, not legal advice.\n\n#preconstruction #newhomes #freehold #mortgage #homebuyingtips"
+  },
+  {
+    "id": "2027-02-14-rebate-countdown-45",
+    "date": "2027-02-14T19:00:00-05:00",
+    "link": "https://thepreconmarket.ca/faq/hst-rebate-deadline-march-2027",
+    "slides": [
+      {
+        "type": "number",
+        "label": "Ontario HST rebate",
+        "figure": "45 days",
+        "headline": "left to sign and still get up to $80,000 back.",
+        "body": "Agreements must be signed by March 31, 2027. Closing can be years later."
+      }
+    ],
+    "caption": "⏳ 45 days left.\n\n✍️ The signing date counts, not closing\n💰 Up to $80,000 back on the Ontario rebate\n🗓️ Deadline: March 31, 2027\n\n📲 How the deadline works: link in bio\n\nGeneral information, not tax advice.\n\n#hstrebate #preconstruction #newhomes #ontariorealestate #gtarealestate"
+  }
+]
