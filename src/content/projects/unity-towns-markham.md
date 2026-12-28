@@ -11,13 +11,17 @@ homeTypes:
   - townhome
 ownership: Freehold
 salesStatus: "Launching Soon"
-launchDate: "September 2026"
+launchDate: "2026-12-26"
 shortAnswer: >-
-  Unity Towns is an upcoming freehold townhome community by Starlane Home Corporation at Warden
-  Avenue & Elgin Mills Road East in Rural Markham, Markham. Pricing and floor plans have not been
-  released. Launching September 2026. Registration is open.
-floorPlanCount: 4
-bedBreakdown: "3 bed x1 \u00b7 4 bed x2 \u00b7 4.5 bed x1"
+  Unity Towns is an upcoming community of 272 freehold rear-lane and back-to-back townhomes by
+  Starlane Home Corporation at Warden Avenue & Elgin Mills Road East in Markham. Priced plans from
+  1,735 to 2,086 sq ft are listed at $809,900 to $869,900 as of December 2026.
+priceFrom: 809900
+priceTo: 869900
+sizeFrom: 1735
+sizeTo: 2086
+floorPlanCount: 12
+bedBreakdown: "3 bed x6 \u00b7 4 bed x5 \u00b7 4.5 bed x1"
 lat: 43.9102175
 lng: -79.347849
 heroImage: ../../assets/projects/unity-towns-markham/hero.png
@@ -37,18 +41,19 @@ projectFaq:
       Unity Towns is being built by Starlane Home Corporation in Rural Markham, Markham.
   - q: "How much do homes at Unity Towns cost?"
     a: >-
-      Pricing for Unity Towns has not been released. Builder price lists are normally issued to
-      registered buyers shortly before a launch.
+      Priced plans are listed at $809,900 to $869,900, covering 1,735 to 2,086 sq ft, as of December
+      2026. Some of the 12 plans do not have a price yet. Lot premiums and upgrades are quoted
+      separately.
   - q: "What is the deposit structure at Unity Towns?"
     a: >-
-      Deposit terms have not been published for this release yet.
+      Deposit terms have not been published yet. Whatever the schedule is, Tarion protects a freehold
+      deposit up to 10% of the price, capped at $100,000, on a home over $600,000. That is $80,990 at
+      $809,900 and $86,990 at $869,900.
   - q: "Does Unity Towns qualify for the Ontario HST rebate?"
     a: >-
-      An agreement signed at Unity Towns can qualify, provided it is signed inside the window. The
-      Ontario Enhanced New Housing Rebate covers agreements signed between April 1, 2026 and March
-      31, 2027, pays up to $80,000 of the provincial HST and has no first-time buyer test. Because
-      pricing has not been released, no estimate can be given yet. The home must be the primary
-      residence of the buyer or a relation, and CRA determines eligibility.
+      It can. The enhanced Ontario rebate covers agreements signed between April 1, 2026 and March
+      31, 2027, at up to 8% on homes up to $1M. Ask the builder in writing whether the listed price
+      already counts it. The home must be a primary residence, and CRA determines eligibility.
   - q: "Where is Unity Towns located?"
     a: >-
       Unity Towns is at Warden Avenue & Elgin Mills Road East in Rural Markham, Markham, Ontario.
@@ -59,20 +64,31 @@ relatedFaq:
   - development-charges-levies-cap
   - lot-premiums-explained
 order: 30
-updated: 2026-11-10
+updated: 2026-12-28
 ---
-**272 townhomes** by Starlane off Warden Avenue between Elgin Mills and Major Mackenzie. At that size this is a staged release rather than a single launch, which means several opportunities to buy but also several price increases between phases.
+**272 townhomes** by Starlane off Warden Avenue between Elgin Mills and Major Mackenzie, in rear-lane and back-to-back formats over three storeys. The community is listed as launching soon, and first pricing is now out.
 
-Pricing and floor plans are not yet published.
+## Pricing and plans
 
-## What registering gets you
+Priced plans run from **$809,900 to $869,900**, as of December 2026:
 
-Builder price lists, floor plans, lot availability and deposit structures are released to registered buyers before a public opening, not after. On low-rise that ordering matters more than it sounds, because lots are allocated in the order people register and the best ones go on the first day.
+- **Verona, three bedrooms:** 1,735 to 2,019 sq ft, $809,900 to $843,900
+- **Siena, four bedrooms:** 1,877 to 2,086 sq ft, $819,900 to $869,900
 
-Most builders also require your broker to be registered **at or before your first sales office visit** for representation to be recognised. Visit unrepresented and you usually cannot add it afterwards. [Why that matters](/faq/does-it-cost-more-to-use-a-realtor-precon).
+Twelve plans are listed in total. Some, including a 4.5-bedroom Verona, do not have a price or size yet. Homes have one-car garages and unfinished basement configurations are shown.
 
-The Ontario rebate window is the other reason timing matters here. Up to $80,000 of provincial HST relief applies to agreements signed before **March 31, 2027**, and it runs on the signing date rather than the closing date. [How the rebates work](/hst-rebate).
+## Deposit and Tarion
+
+The deposit schedule has not been published. On these prices Tarion's freehold deposit protection is 10% of the price, capped at $100,000, so **$80,990 to $86,990**. Anything paid beyond that is not covered by Tarion. [How freehold deposit protection works](/faq/is-my-deposit-protected-freehold-ontario).
+
+## HST rebate
+
+The Ontario rebate window covers agreements signed from April 1, 2026 to **March 31, 2027**, at up to 8% on homes up to $1M. Ask whether the listed price already counts it. [How the rebates work](/hst-rebate).
+
+## Monthly fees
+
+We have not seen a POTL or common element fee published. Rear-lane and back-to-back townhomes can sit on private lanes, so ask the builder in writing whether one applies. [What POTL fees cover](/faq/potl-common-elements-condo-fees).
 
 ## Location
 
-Unity Towns is at **Warden Avenue & Elgin Mills Road East** in Rural Markham, Markham.
+Unity Towns is at **Warden Avenue & Elgin Mills Road East** in Rural Markham, near Main Street Unionville, Angus Glen and Toogood Pond Park, with access to Highways 404 and 407.
